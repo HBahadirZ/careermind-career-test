@@ -1,0 +1,113 @@
+{
+  "@@locale": "en",
+  "appTitle": "Career Mind",
+  "chooseLanguageTitle": "Choose your language",
+  "chooseLanguageSubtitle": "You can change this anytime from the menu.",
+  "languageEnglish": "English",
+  "languageTurkish": "Turkish",
+  "languageSpanish": "Spanish",
+  "continueButton": "Continue",
+  "changeLanguage": "Language",
+  "splashTagline": "Powered by Holland RIASEC & Big Five methodology",
+  "welcomeHeadline": "Shape your future with scientific data.",
+  "welcomeBody": "This RIASEC-based career test analyzes your interests with data-driven insights to surface the career directions that fit you best.",
+  "metricDurationTitle": "15 Minutes",
+  "metricDurationSubtitle": "Average completion time",
+  "metricQuestionsTitle": "100 + 40 Questions",
+  "metricQuestionsSubtitle": "Gradual depth algorithm",
+  "metricAccuracyTitle": "94% Accuracy",
+  "metricAccuracySubtitle": "Scientific matching model",
+  "startCareerAnalysis": "Start Career Analysis",
+  "viewPastResults": "Past Results",
+  "pastResultsTitle": "Past Results",
+  "pastResultsEmpty": "No past results yet. Complete a career analysis to see it here.",
+  "viewCareerMatchFromHistory": "View Career Match",
+  "backButton": "Back",
+  "historyDeletedSnackbar": "Result removed",
+  "viewResult": "View Result",
+  "viewRecommendation": "View Recommendation",
+  "careerProfileTitle": "Your Career Profile",
+  "riasecRadarTitle": "RIASEC Profile Radar",
+  "mainDiagnosis": "Main Insight",
+  "youAreDigitalArchitect": "You are a Digital Architect",
+  "getSpecificCareerSuggestion": "Get a More Specific Career Match",
+  "restartTest": "Restart Test",
+  "specificCareerMatchTitle": "Specific Career Match",
+  "primaryField": "Primary field: {dimension}",
+  "@primaryField": {
+    "placeholders": {
+      "dimension": {"type": "String"}
+    }
+  },
+  "matchScore": "{code} • Match {percent}%",
+  "@matchScore": {
+    "placeholders": {
+      "code": {"type": "String"},
+      "percent": {"type": "String"}
+    }
+  },
+  "allCareerPaths": "All career paths",
+  "questionsLoadError": "Could not load questions: {error}",
+  "@questionsLoadError": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "secondaryQuestionsLoadError": "Could not load follow-up questions: {error}",
+  "@secondaryQuestionsLoadError": {
+    "placeholders": {
+      "error": {"type": "String"}
+    }
+  },
+  "secondaryIntro": "Your dominant type was identified: {dimension}.\nThe final 40 questions for pinpoint career matching are starting now...",
+  "@secondaryIntro": {
+    "placeholders": {
+      "dimension": {"type": "String"}
+    }
+  },
+  "likert1": "Not interested at all",
+  "likert2": "Slightly interested",
+  "likert3": "Neutral",
+  "likert4": "Interested",
+  "likert5": "Very interested",
+  "consistencyHigh": "High consistency",
+  "consistencyMedium": "Medium consistency",
+  "consistencyLow": "Low consistency",
+  "dimensionRealistic": "Realistic",
+  "dimensionInvestigative": "Investigative",
+  "dimensionArtistic": "Artistic",
+  "dimensionSocial": "Social",
+  "dimensionEnterprising": "Enterprising",
+  "dimensionConventional": "Conventional",
+  "riasecDescRealistic": "Hands-on work, tools, machines, and physical production stand out for you.",
+  "riasecDescInvestigative": "Analytical thinking, research, science, and complex problem solving stand out for you.",
+  "riasecDescArtistic": "Creativity, aesthetics, original expression, and independent work stand out for you.",
+  "riasecDescSocial": "Helping people, teaching, guidance, and social impact stand out for you.",
+  "riasecDescEnterprising": "Leadership, persuasion, risk taking, and business development stand out for you.",
+  "riasecDescConventional": "Order, systems, accuracy, and structured processes stand out for you.",
+  "insightDefault": "Specializing in this field accelerates with data-driven decisions and disciplined practice.",
+  "insight_R_MECH": "Robotic automation and sustainable manufacturing are growing rapidly.",
+  "insight_R_NET": "Cloud infrastructure and cybersecurity roles are in high global demand.",
+  "insight_R_CIV": "Demand is high due to seismic safety and infrastructure renewal.",
+  "insight_R_AGRI": "Smart agriculture and climate-focused solutions are gaining prominence.",
+  "insight_I_AI": "AI productization and model optimization are critical trends.",
+  "insight_I_MED": "Clinical data analytics and personalized treatment are rising.",
+  "insight_I_SCI": "Advanced materials and fundamental science lab careers are strengthening.",
+  "insight_I_QUANT": "Quantitative risk modeling and algorithmic finance roles are increasing.",
+  "insight_A_UIX": "UX research and accessibility are priorities on product teams.",
+  "insight_A_WRITE": "Brand storytelling and multi-platform content writing are in demand.",
+  "insight_A_DIR": "Digital video production and short-form storytelling are growing.",
+  "insight_A_ARCH": "Sustainable architecture and human-centered product design stand out.",
+  "insight_S_PSY": "Expert demand grows as access to mental health services expands.",
+  "insight_S_EDU": "Hybrid education and learning design skills are gaining value.",
+  "insight_S_NGO": "Field impact measurement and grant management are strong career areas.",
+  "insight_S_HR": "Talent management and employee experience HR roles are rising.",
+  "insight_E_FOUNDER": "Startups focused on niche problems continue to attract investment.",
+  "insight_E_CONSULT": "Corporate transformation and efficiency consulting remain strong.",
+  "insight_E_MKT": "Growth analytics and revenue-focused marketing roles are expanding fast.",
+  "insight_E_LAW": "Data, competition, and technology law specialties are becoming critical.",
+  "insight_C_FIN": "There is a shortage of trusted experts in regulation and financial control.",
+  "insight_C_DATA": "Data security and large-scale database management are front and center.",
+  "insight_C_ARCHIVE": "Digital archiving and information governance are strategic for organizations.",
+  "insight_C_QUAL": "Compliance and quality auditing are more critical with international standards."
+}

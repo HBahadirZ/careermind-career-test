@@ -1,0 +1,1160 @@
+[
+  {
+    "dimension": "realistic",
+    "paths": [
+      {
+        "pathCode": "R-MECH",
+        "pathTitle": "Mechanical and Mechatronics Engineering",
+        "pathDescription": "Machine design, automation, robotics, and physical systems.",
+        "questions": [
+          {
+            "id": 1,
+            "text": "Designing robotic arm joint mechanisms and performing torque calculations interests me."
+          },
+          {
+            "id": 2,
+            "text": "Physically disassembling and repairing motor gear systems, hydraulic units, and transmission parts suits me."
+          },
+          {
+            "id": 3,
+            "text": "I enjoy drawing engine parts in computer-aided three-dimensional solid modeling (CAD) programs."
+          },
+          {
+            "id": 4,
+            "text": "Fixing automation failures in conveyor belt systems, CNC machines, or production lines suits me."
+          },
+          {
+            "id": 5,
+            "text": "I want to work on the mechanical integration of hybrid or electric vehicle battery systems and electric motors."
+          },
+          {
+            "id": 6,
+            "text": "Designing schematics for pneumatic and hydraulic systems and setting up these systems interests me."
+          },
+          {
+            "id": 7,
+            "text": "Testing an automobile's aerodynamic drag coefficients with wind tunnel simulations excites me."
+          },
+          {
+            "id": 8,
+            "text": "I want to perform heating-cooling (HVAC) plumbing and fluid mechanics calculations on a computer."
+          },
+          {
+            "id": 9,
+            "text": "Performing kinematic calculations and motion trajectory optimizations for industrial robots suits me."
+          },
+          {
+            "id": 10,
+            "text": "I want to use thermal cameras to detect overheating and wear problems in machine bearings at an early stage."
+          }
+        ]
+      },
+      {
+        "pathCode": "R-NET",
+        "pathTitle": "Cloud, Network and Infrastructure Engineering / DevOps",
+        "pathDescription": "System architecture, network servers, and cyber hardware infrastructure.",
+        "questions": [
+          {
+            "id": 11,
+            "text": "I want to configure physical network switches and fiber optic cabling systems in server rooms."
+          },
+          {
+            "id": 12,
+            "text": "Managing uninterruptible power supplies and physical cooling infrastructure of a large data center interests me."
+          },
+          {
+            "id": 13,
+            "text": "I want to install physical firewall devices to secure a corporate company's wired and wireless network."
+          },
+          {
+            "id": 14,
+            "text": "I want to coordinate physical and systemic optimization of cloud computing infrastructure (such as AWS/Azure hardware)."
+          },
+          {
+            "id": 15,
+            "text": "I enjoy installing, maintaining, and configuring Linux-based physical servers and gateway configurations."
+          },
+          {
+            "id": 16,
+            "text": "I want to use industrial test devices such as OTDR to detect fiber optic connection breaks."
+          },
+          {
+            "id": 17,
+            "text": "I want to configure companies' core backbone routers (Cisco/Juniper router) and manage IP blocks."
+          },
+          {
+            "id": 18,
+            "text": "Setting up server backup units (SAN/NAS storage hardware) and managing RAID configurations suits me."
+          },
+          {
+            "id": 19,
+            "text": "I enjoy performing packet analysis (with Wireshark) during cyber attacks or heavy traffic on large-scale networks."
+          },
+          {
+            "id": 20,
+            "text": "Building DNS, DHCP, and email server physical and virtual network topologies from scratch suits me."
+          }
+        ]
+      },
+      {
+        "pathCode": "R-CIV",
+        "pathTitle": "Civil Engineering and Structural Analysis",
+        "pathDescription": "Large construction sites, reinforced concrete/steel structure design, and field supervision.",
+        "questions": [
+          {
+            "id": 21,
+            "text": "I enjoy performing earthquake resistance (structural) calculations for a skyscraper or bridge."
+          },
+          {
+            "id": 22,
+            "text": "I want to inspect workplace safety rules on construction sites and check concrete pour quality on site."
+          },
+          {
+            "id": 23,
+            "text": "Analyzing soil mechanics and geotechnical studies for highways, dams, or tunnel construction interests me."
+          },
+          {
+            "id": 24,
+            "text": "I want to conduct laboratory analyses of structural materials such as ready-mix concrete and steel strength tests."
+          },
+          {
+            "id": 25,
+            "text": "Managing on-site strengthening work for load-bearing walls in historical building restoration projects suits me."
+          },
+          {
+            "id": 26,
+            "text": "Reviewing static drawings of an architectural project and calculating rebar quantities and cost estimates suits me."
+          },
+          {
+            "id": 27,
+            "text": "Planning on-site assembly of prefabricated elements and coordinating crane operations suits me."
+          },
+          {
+            "id": 28,
+            "text": "I want to perform strength analyses of connection points (welding, bolts) in steel construction structures."
+          },
+          {
+            "id": 29,
+            "text": "I want to inspect operating parameters of tunnel boring machines (TBM) and safety of underground excavation operations."
+          },
+          {
+            "id": 30,
+            "text": "Designing hydraulic and structural designs for coastal structures such as ports, quays, or breakwaters interests me."
+          }
+        ]
+      },
+      {
+        "pathCode": "R-AGRI",
+        "pathTitle": "Agricultural Engineering, Environment and Smart Farming",
+        "pathDescription": "Agricultural technologies, ecological conservation, and biosystem management.",
+        "questions": [
+          {
+            "id": 31,
+            "text": "I want to conduct experimental work on soilless farming automation and smart irrigation systems."
+          },
+          {
+            "id": 32,
+            "text": "Developing biological control methods for agricultural pests and analyzing crop productivity in the field suits me."
+          },
+          {
+            "id": 33,
+            "text": "I want to work actively in the field on forest area rehabilitation and erosion control projects."
+          },
+          {
+            "id": 34,
+            "text": "Programming climate control devices in greenhouses and conducting research on plant physiology interests me."
+          },
+          {
+            "id": 35,
+            "text": "I want to map agricultural lands and water resources using geographic information systems (GIS)."
+          },
+          {
+            "id": 36,
+            "text": "I want to make crop yield forecasts by performing aerial image analysis of cultivated farmland using drone technology."
+          },
+          {
+            "id": 37,
+            "text": "Designing wastewater treatment plants and developing engineering solutions to minimize environmental pollution interests me."
+          },
+          {
+            "id": 38,
+            "text": "Designing waste management systems and biogas production units for sustainable livestock facilities interests me."
+          },
+          {
+            "id": 39,
+            "text": "Designing drainage projects to reduce soil salinity and implementing them in the field interests me."
+          },
+          {
+            "id": 40,
+            "text": "I want to work on breeding locally preserved seed genetics and producing new disease-resistant varieties."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dimension": "investigative",
+    "paths": [
+      {
+        "pathCode": "I-AI",
+        "pathTitle": "AI, Machine Learning and Data Science",
+        "pathDescription": "Algorithm design, predictive models, and deep learning.",
+        "questions": [
+          {
+            "id": 41,
+            "text": "Designing neural networks and performing hyperparameter optimization of AI models excites me."
+          },
+          {
+            "id": 42,
+            "text": "Developing Natural Language Processing (NLP) algorithms to enable computers to understand human language interests me."
+          },
+          {
+            "id": 43,
+            "text": "I want to write algorithms in Python/R to clean missing or noisy data in big data sets."
+          },
+          {
+            "id": 44,
+            "text": "Developing computer vision algorithms to enable autonomous vehicles to perceive their environment interests me."
+          },
+          {
+            "id": 45,
+            "text": "I want to use deep reinforcement learning to enable autonomous systems to make decisions on their own."
+          },
+          {
+            "id": 46,
+            "text": "Designing recommendation systems (like Netflix or Spotify algorithms) to predict user behavior interests me."
+          },
+          {
+            "id": 47,
+            "text": "I want to develop unsupervised learning methods to improve data quality for LLM (Large Language Model) training."
+          },
+          {
+            "id": 48,
+            "text": "I want to work on algorithms for generative AI models to produce artwork or realistic images."
+          },
+          {
+            "id": 49,
+            "text": "I want to work on model compression techniques to increase inference speeds of cloud-based AI models."
+          },
+          {
+            "id": 50,
+            "text": "I want to reduce the error margin to zero for object detection (YOLO, etc.) algorithms on security cameras at border regions."
+          }
+        ]
+      },
+      {
+        "pathCode": "I-MED",
+        "pathTitle": "Medicine, Pathology and Clinical Research",
+        "pathDescription": "Disease diagnosis, pharmacology, surgery, and immunology.",
+        "questions": [
+          {
+            "id": 51,
+            "text": "I want to diagnose the root cause of a patient's illness by analyzing lab results and biochemical values."
+          },
+          {
+            "id": 52,
+            "text": "I want to examine the spread mechanism (metastasis) of cancer cells at a molecular level and develop new treatment protocols."
+          },
+          {
+            "id": 53,
+            "text": "I want to scientifically analyze the anatomical and physiological effects of surgical interventions during medical operations."
+          },
+          {
+            "id": 54,
+            "text": "I want to predict the spread rate of epidemic diseases using mathematical-epidemiological models and develop preventive measures."
+          },
+          {
+            "id": 55,
+            "text": "Designing clinical trial processes (Phase 1-2-3) for new drugs and compiling side effect statistics into scientific reports suits me."
+          },
+          {
+            "id": 56,
+            "text": "I want to examine traces and anomalies of neurological diseases (Alzheimer's, Parkinson's) in brain imaging (fMRI) data."
+          },
+          {
+            "id": 57,
+            "text": "Researching the therapeutic effects of gene mapping and gene editing technologies such as CRISPR on hereditary diseases interests me."
+          },
+          {
+            "id": 58,
+            "text": "Examining blood flow dynamics in the cardiovascular system with hemodynamic principles and biophysical models interests me."
+          },
+          {
+            "id": 59,
+            "text": "I want to research at the cellular level why the immune system attacks its own healthy tissues in autoimmune diseases."
+          },
+          {
+            "id": 60,
+            "text": "I want to reveal through experimental research the effects of endocrine system hormones on metabolic rate and obesity."
+          }
+        ]
+      },
+      {
+        "pathCode": "I-SCI",
+        "pathTitle": "Theoretical and Basic Sciences Research",
+        "pathDescription": "Laboratory experiments, quantum physics, and molecular chemistry.",
+        "questions": [
+          {
+            "id": 61,
+            "text": "I want to perform mathematical proofs on the most fundamental laws of physics such as quantum entanglement or string theory."
+          },
+          {
+            "id": 62,
+            "text": "Analyzing molecular structures of chemical compounds with computer simulations and synthesizing a new polymer material interests me."
+          },
+          {
+            "id": 63,
+            "text": "I enjoy analyzing data from particle accelerators (such as CERN) to investigate the existence of new subatomic particles."
+          },
+          {
+            "id": 64,
+            "text": "I want to research the chemical structure of more efficient solar cell materials for use in renewable energy technologies."
+          },
+          {
+            "id": 65,
+            "text": "I want to determine the chemical composition of distant galaxies by analyzing spectral data from astrophysical observations."
+          },
+          {
+            "id": 66,
+            "text": "Analyzing surface behavior of nanotechnological materials under atomic force microscope (AFM) suits me."
+          },
+          {
+            "id": 67,
+            "text": "I want to test the resistance-free current conduction properties of superconducting materials in very low temperature laboratories."
+          },
+          {
+            "id": 68,
+            "text": "Step-by-step elucidating mechanisms of organic synthesis reactions with spectroscopic (NMR, IR) methods suits me."
+          },
+          {
+            "id": 69,
+            "text": "Measuring refraction behavior of optical light beams in nonlinear media in laser physics laboratories interests me."
+          },
+          {
+            "id": 70,
+            "text": "I want to analyze density fluctuations at the moment of the universe's initial formation by examining cosmic background radiation maps."
+          }
+        ]
+      },
+      {
+        "pathCode": "I-QUANT",
+        "pathTitle": "Quantitative Finance, Econometrics and Data Analytics",
+        "pathDescription": "Financial modeling, risk simulations, and statistical analysis.",
+        "questions": [
+          {
+            "id": 71,
+            "text": "I want to build stochastic mathematical models to predict price fluctuations in stock or cryptocurrency markets."
+          },
+          {
+            "id": 72,
+            "text": "Testing relationships between inflation, interest rates, and growth rates in a country's economy with econometric models suits me."
+          },
+          {
+            "id": 73,
+            "text": "I want to use advanced statistical methods such as Monte Carlo simulations for portfolio optimization."
+          },
+          {
+            "id": 74,
+            "text": "Making banks' credit risk scoring systems more accurate with machine learning models interests me."
+          },
+          {
+            "id": 75,
+            "text": "I want to apply mathematical formulas such as Black-Scholes to calculate the fair value of options and derivative financial products."
+          },
+          {
+            "id": 76,
+            "text": "I want to write code for algorithmic trading robots to execute trades in markets within milliseconds."
+          },
+          {
+            "id": 77,
+            "text": "I want to model the contagion effect (systemic risk) of macroeconomic crises on financial markets using network theory methods."
+          },
+          {
+            "id": 78,
+            "text": "I want to analyze large-scale market data to optimize consumer price indices (CPI) and basket weights."
+          },
+          {
+            "id": 79,
+            "text": "Building future cash flow forecasts and valuation models (DCF) for companies with financial data suits me."
+          },
+          {
+            "id": 80,
+            "text": "I want to test macro variables affecting parity movements of international exchange rates with VAR (Vector Autoregression) analysis."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dimension": "artistic",
+    "paths": [
+      {
+        "pathCode": "A-UIX",
+        "pathTitle": "UX/UI and Digital Art",
+        "pathDescription": "Interface design, user flows, digital drawing, and animation.",
+        "questions": [
+          {
+            "id": 81,
+            "text": "I want to design button placements, color palettes, and user transition flows between screens of a mobile app."
+          },
+          {
+            "id": 82,
+            "text": "Creating visual hierarchy (with Figma) on website home page designs to present information without boring users suits me."
+          },
+          {
+            "id": 83,
+            "text": "I enjoy making game characters and fantasy world drawings (Concept Art) using digital drawing tablets."
+          },
+          {
+            "id": 84,
+            "text": "Designing micro-interactions in mobile apps (such as the animation when pressing the like button) interests me."
+          },
+          {
+            "id": 85,
+            "text": "I want to identify and solve difficulties users face when paying on an e-commerce site through user testing."
+          },
+          {
+            "id": 86,
+            "text": "Giving realistic movements to digital characters using 2D and 3D animation software interests me."
+          },
+          {
+            "id": 87,
+            "text": "I enjoy creating aesthetic designs for websites in accordance with color theory and accessibility (W3C) standards."
+          },
+          {
+            "id": 88,
+            "text": "I want to design interfaces and HUD (Heads-Up Display) panels that keep users engaged in mobile games."
+          },
+          {
+            "id": 89,
+            "text": "Defining brands' visual languages (style guide) in the digital world and creating design templates suits me."
+          },
+          {
+            "id": 90,
+            "text": "I want to continuously optimize web interface designs by conducting user research surveys and heat map (Hotjar) analyses."
+          }
+        ]
+      },
+      {
+        "pathCode": "A-WRITE",
+        "pathTitle": "Creative Writing, Copywriting and Screenwriting",
+        "pathDescription": "Novels, ad scripts, creative content, and literature.",
+        "questions": [
+          {
+            "id": 91,
+            "text": "Writing a character's internal conflicts and dialogues as a compelling film screenplay interests me."
+          },
+          {
+            "id": 92,
+            "text": "I want to write creative slogans that emotionally capture the target audience for a brand's digital advertising campaign."
+          },
+          {
+            "id": 93,
+            "text": "I want to write a gripping mystery or science fiction novel that draws the reader in from the first page."
+          },
+          {
+            "id": 94,
+            "text": "I want to produce in-depth interviews, philosophical reviews, or literary essays for magazines and digital platforms."
+          },
+          {
+            "id": 95,
+            "text": "Preparing storytelling-focused video scripts that could go viral on social media platforms interests me."
+          },
+          {
+            "id": 96,
+            "text": "I am confident in writing fluid, realistic, and subtext-rich dialogues for theater plays or short films."
+          },
+          {
+            "id": 97,
+            "text": "Writing \"manifesto\" texts that tell a brand's corporate story with strong emotional connection suits me."
+          },
+          {
+            "id": 98,
+            "text": "Writing the story universe (lore), quest designs, and in-game character backstories of digital games suits me."
+          },
+          {
+            "id": 99,
+            "text": "I want to write children's books, create fairy tale plots, and produce stories that nourish children's imagination."
+          },
+          {
+            "id": 100,
+            "text": "Transforming complex technical concepts into fun and understandable blog posts for a technology company suits me."
+          }
+        ]
+      },
+      {
+        "pathCode": "A-DIR",
+        "pathTitle": "Film Direction, Stage Design and Theater",
+        "pathDescription": "Camera angles, dramatic editing, stage management, and acting direction.",
+        "questions": [
+          {
+            "id": 101,
+            "text": "I want to determine the dramatic effect (framing) that light, decor, and actors' positions will create in a film scene."
+          },
+          {
+            "id": 102,
+            "text": "Directing actors' gestures and facial expressions on stage and conveying the character's emotion interests me."
+          },
+          {
+            "id": 103,
+            "text": "Determining the rhythm of scenes and music harmony during the editing phase of a documentary project suits me."
+          },
+          {
+            "id": 104,
+            "text": "I want to craft an artistic concept with visual metaphors appropriate to a music video's rhythm and lyrics."
+          },
+          {
+            "id": 105,
+            "text": "Designing shocking visual sequences that capture the viewer's attention within 5 seconds in a commercial film suits me."
+          },
+          {
+            "id": 106,
+            "text": "I want to take artistic coordination of stage decor (scenography) to reflect the spirit of the period in which the play is set."
+          },
+          {
+            "id": 107,
+            "text": "Conducting character analyses with actors before performances to maximize their performance interests me."
+          },
+          {
+            "id": 108,
+            "text": "I want to take on cinematography for an independent film and decide which lens and camera angle to use."
+          },
+          {
+            "id": 109,
+            "text": "Managing the psychological effect of sound effects and music on scenes in a film interests me."
+          },
+          {
+            "id": 110,
+            "text": "I want to use camera movements (pan, tilt, dolly) to make the viewer feel tension or excitement in a scene."
+          }
+        ]
+      },
+      {
+        "pathCode": "A-ARCH",
+        "pathTitle": "Architecture and Industrial Product Design",
+        "pathDescription": "Building aesthetics, furniture design, urban fabric, and ergonomic products.",
+        "questions": [
+          {
+            "id": 111,
+            "text": "Designing an environmentally harmonious and aesthetic museum building that will change a city's skyline is my biggest dream."
+          },
+          {
+            "id": 112,
+            "text": "I want to design exterior case designs that make smartphones or wearable technologies both ergonomic and stylish."
+          },
+          {
+            "id": 113,
+            "text": "I want to design an office space with color, light, and furniture concepts (interior design) that increase employee productivity and energy."
+          },
+          {
+            "id": 114,
+            "text": "Designing the interior cabin ergonomics and dashboard aesthetics of future minimalist electric cars suits me."
+          },
+          {
+            "id": 115,
+            "text": "I want to plan pedestrian movement areas and social space aesthetics in an urban design project for a historic square."
+          },
+          {
+            "id": 116,
+            "text": "I want to draw villa projects integrated with nature using innovative and eco-friendly building materials (biocomposites)."
+          },
+          {
+            "id": 117,
+            "text": "I want to draw iconic and timeless designs of everyday objects such as chairs, tables, or lighting fixtures."
+          },
+          {
+            "id": 118,
+            "text": "Drawing technical and aesthetic details of passive house projects that produce their own energy within sustainable architecture interests me."
+          },
+          {
+            "id": 119,
+            "text": "I want to design adaptive reuse architectural projects to transform an old factory into an artistic and cultural center."
+          },
+          {
+            "id": 120,
+            "text": "I want to produce aesthetic solutions that maximize space efficiency in small homes (tiny house) through modular furniture designs."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dimension": "social",
+    "paths": [
+      {
+        "pathCode": "S-PSY",
+        "pathTitle": "Clinical Psychology and Mental Health",
+        "pathDescription": "Individual therapy, psychotherapy, anxiety and trauma management.",
+        "questions": [
+          {
+            "id": 121,
+            "text": "I want to provide therapy support through clinical sessions with individuals experiencing panic attacks, anxiety disorders, or depression."
+          },
+          {
+            "id": 122,
+            "text": "I want to improve people's thought patterns by applying scientific therapy methods such as Cognitive Behavioral Therapy (CBT)."
+          },
+          {
+            "id": 123,
+            "text": "Providing an emotionally safe therapy space for clients experiencing grief or post-traumatic stress disorder suits me."
+          },
+          {
+            "id": 124,
+            "text": "I want to help adolescents cope with identity seeking and peer bullying during adolescence."
+          },
+          {
+            "id": 125,
+            "text": "I want to guide resolution of communication blockages between spouses and drawing healthy boundaries in family counseling."
+          },
+          {
+            "id": 126,
+            "text": "Planning and managing psychological rehabilitation processes for victims of violence in shelters interests me."
+          },
+          {
+            "id": 127,
+            "text": "Applying acceptance and commitment therapy (ACT) to help patients with Obsessive-Compulsive Disorder (OCD) cope with their anxiety interests me."
+          },
+          {
+            "id": 128,
+            "text": "I want to diagnose damage to cognitive functions such as memory, attention, and perception by administering neuropsychological tests."
+          },
+          {
+            "id": 129,
+            "text": "I want to conduct in-depth psychodynamic psychotherapy processes with clients with personality disorders (such as Borderline personality)."
+          },
+          {
+            "id": 130,
+            "text": "Managing group therapies for patients undergoing addiction (alcohol, substance, gambling) treatment and supporting their social reintegration suits me."
+          }
+        ]
+      },
+      {
+        "pathCode": "S-EDU",
+        "pathTitle": "Education, Teaching and Academic Mentoring",
+        "pathDescription": "Pedagogy, lesson designs, educational technologies, and guidance.",
+        "questions": [
+          {
+            "id": 131,
+            "text": "Analyzing learning styles of youth preparing for high school or university and preparing personalized study programs interests me."
+          },
+          {
+            "id": 132,
+            "text": "I want to teach difficult subjects such as math, science, or literature enriched with fun digital educational tools (Gamification)."
+          },
+          {
+            "id": 133,
+            "text": "I want to design group activities that develop students' self-confidence and empathy through in-class pedagogical approaches."
+          },
+          {
+            "id": 134,
+            "text": "As a curriculum development specialist, designing modern school curricula aligned with future educational technologies interests me."
+          },
+          {
+            "id": 135,
+            "text": "I want to prepare individualized education plans (IEP) to facilitate education processes for children with special learning difficulties (Dyslexia, ADHD)."
+          },
+          {
+            "id": 136,
+            "text": "I want to increase student motivation using positive discipline methods instead of reward-punishment systems in classroom management."
+          },
+          {
+            "id": 137,
+            "text": "I want to establish volunteer networks that bring material support to teachers in village schools to ensure educational equality."
+          },
+          {
+            "id": 138,
+            "text": "Giving peer evaluation and in-class communication training to teachers to improve their pedagogical formation quality interests me."
+          },
+          {
+            "id": 139,
+            "text": "I want to design structures that optimize the balance of online and face-to-face education for students in hybrid education models (Flipped Classroom)."
+          },
+          {
+            "id": 140,
+            "text": "I want to reduce students' career anxieties by coordinating guidance and psychological counseling (PDR) services in educational institutions."
+          }
+        ]
+      },
+      {
+        "pathCode": "S-NGO",
+        "pathTitle": "Civil Society and Social Development",
+        "pathDescription": "Social responsibility, human rights advocacy, and community projects.",
+        "questions": [
+          {
+            "id": 141,
+            "text": "I want to work in civil society to improve living conditions for disadvantaged groups (homeless, refugees, orphans)."
+          },
+          {
+            "id": 142,
+            "text": "Organizing awareness campaigns to solve social problems such as violence against women or child labor interests me."
+          },
+          {
+            "id": 143,
+            "text": "Providing psychosocial support to people in natural disaster zones and organizing humanitarian aid logistics interests me."
+          },
+          {
+            "id": 144,
+            "text": "I want to manage as a social worker the legal follow-up of processes for reintegrating homeless individuals into society, housing, and finding employment."
+          },
+          {
+            "id": 145,
+            "text": "Conducting lobbying activities for environmental protection and climate justice and presenting reports to law-making institutions suits me."
+          },
+          {
+            "id": 146,
+            "text": "I want to serve as global coordinator on hunger-fighting projects in line with United Nations Sustainable Development Goals."
+          },
+          {
+            "id": 147,
+            "text": "I want to set up play therapy tents for refugee children who are victims of war and manage this operation in the field."
+          },
+          {
+            "id": 148,
+            "text": "Designing cooperativization projects for women in rural areas to gain economic independence suits me."
+          },
+          {
+            "id": 149,
+            "text": "Managing fund management and donor relations for well-digging projects in regions without access to clean water interests me."
+          },
+          {
+            "id": 150,
+            "text": "Establishing NGO coalitions calling for legal reforms to protect animal rights and inspecting shelter conditions interests me."
+          }
+        ]
+      },
+      {
+        "pathCode": "S-HR",
+        "pathTitle": "HR Talent Management and Corporate Coaching",
+        "pathDescription": "Talent acquisition, leadership coaching, employee engagement, and development.",
+        "questions": [
+          {
+            "id": 151,
+            "text": "Helping company employees define career goals and providing them individual leadership coaching suits me."
+          },
+          {
+            "id": 152,
+            "text": "I want to design teamwork activities that resolve internal conflicts and strengthen interdepartmental communication."
+          },
+          {
+            "id": 153,
+            "text": "I want to measure not only candidates' technical skills but also their fit with corporate culture and emotional intelligence in company recruitment interviews."
+          },
+          {
+            "id": 154,
+            "text": "Designing corporate wellness and mental health support programs to prevent employee burnout suits me."
+          },
+          {
+            "id": 155,
+            "text": "I want to organize corporate empathy and feedback training so company leaders approach employees more empathetically."
+          },
+          {
+            "id": 156,
+            "text": "Writing HR policies that make performance evaluation processes completely transparent and fair to increase employee satisfaction suits me."
+          },
+          {
+            "id": 157,
+            "text": "Establishing in-company training academies to ensure continuous learning and digital transformation adaptation of employees suits me."
+          },
+          {
+            "id": 158,
+            "text": "I want to discover and prepare high-potential employees (HiPo) for the future by creating companies' \"Talent Management\" strategies."
+          },
+          {
+            "id": 159,
+            "text": "I want to identify toxic management areas in the company and offer solutions by analyzing exit interviews."
+          },
+          {
+            "id": 160,
+            "text": "I want to ensure fair representation of employees from all backgrounds by designing corporate diversity, equity, and inclusion (DEI) programs."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dimension": "enterprising",
+    "paths": [
+      {
+        "pathCode": "E-FOUNDER",
+        "pathTitle": "Tech Entrepreneurship and Startup Founding",
+        "pathDescription": "Risk-taking, product-market fit, investment processes, and scaling.",
+        "questions": [
+          {
+            "id": 161,
+            "text": "I want to take risks by finding an undiscovered market gap and founding a technology startup (SaaS) to fill it."
+          },
+          {
+            "id": 162,
+            "text": "I enjoy securing million-dollar seed investments for my company by pitching to venture capital (VC) investors."
+          },
+          {
+            "id": 163,
+            "text": "Quickly launching a product with Minimum Viable Product (MVP) logic and measuring market response suits me perfectly."
+          },
+          {
+            "id": 164,
+            "text": "Building the organization chart during my startup's growth phase (Series A/B) and managing rapid growth (hypergrowth) excites me."
+          },
+          {
+            "id": 165,
+            "text": "Without fear of failure, trying several different business models a year to keep a finger on the market's pulse suits me perfectly."
+          },
+          {
+            "id": 166,
+            "text": "Selecting the right co-founders for my startup and designing equity sharing models (vesting) fairly interests me."
+          },
+          {
+            "id": 167,
+            "text": "Preparing landing pages for market validation of a mobile app idea and collecting pre-orders interests me."
+          },
+          {
+            "id": 168,
+            "text": "I want to personally lead my startup's sale (Exit) to a global technology company and company valuation negotiations."
+          },
+          {
+            "id": 169,
+            "text": "Founding a startup producing AI-powered hardware products and managing the hardware supply chain and prototype stages suits me."
+          },
+          {
+            "id": 170,
+            "text": "Calculating my startup's break-even point and keeping burn rate under control interests me."
+          }
+        ]
+      },
+      {
+        "pathCode": "E-CONSULT",
+        "pathTitle": "Management Consulting and Corporate Strategy",
+        "pathDescription": "Company turnaround, growth analysis, mergers and acquisitions.",
+        "questions": [
+          {
+            "id": 171,
+            "text": "I want to present radical downsizing and growth reports to turn a financially distressed major holding profitable again by analyzing it."
+          },
+          {
+            "id": 172,
+            "text": "Advising large companies on how to close or merge inefficient departments by examining their operational processes suits me."
+          },
+          {
+            "id": 173,
+            "text": "I want to present a 5-year digital transformation and market positioning roadmap to a company's CEO."
+          },
+          {
+            "id": 174,
+            "text": "I want to plan strategic steps to increase market value by auditing financial structures during companies' IPO processes."
+          },
+          {
+            "id": 175,
+            "text": "I want to prepare operational risk analysis reports to solve supply chain crises of global companies."
+          },
+          {
+            "id": 176,
+            "text": "I want to solve corporate problems with analytical \"case study\" methodologies of firms like McKinsey/BCG in management consulting."
+          },
+          {
+            "id": 177,
+            "text": "I want to coordinate organizational change management during an automotive giant's transition to electric vehicle production."
+          },
+          {
+            "id": 178,
+            "text": "Preparing green corporate strategies and ESG criteria reports for companies to reach \"Zero Carbon\" emission targets interests me."
+          },
+          {
+            "id": 179,
+            "text": "Providing \"Family Constitution\" consulting for family businesses to corporatize and transfer smoothly to subsequent generations interests me."
+          },
+          {
+            "id": 180,
+            "text": "I want to offer strategic solutions to automate company business processes with AI integration and reduce workforce costs."
+          }
+        ]
+      },
+      {
+        "pathCode": "E-MKT",
+        "pathTitle": "Growth Marketing and Global Sales Leadership",
+        "pathDescription": "Digital marketing, global market analysis, and aggressive sales closing.",
+        "questions": [
+          {
+            "id": 181,
+            "text": "Optimizing a brand's digital ad spend return (ROAS) to multiply web traffic and sales interests me."
+          },
+          {
+            "id": 182,
+            "text": "I want to manage the global Google Ads and Meta advertising strategy of an e-commerce brand entering a foreign market."
+          },
+          {
+            "id": 183,
+            "text": "I want to sit down with procurement directors and negotiate to close large-budget deals in B2B (business-to-business) sales processes."
+          },
+          {
+            "id": 184,
+            "text": "I want to build growth funnels that increase lifetime value (LTV) per user while reducing cost per install (CPI) of a mobile game."
+          },
+          {
+            "id": 185,
+            "text": "I want to design guerrilla marketing tactics to draw competitors' customer base to my brand by analyzing a brand's competitors."
+          },
+          {
+            "id": 186,
+            "text": "Managing brands' organic awareness and sales volume through influencer collaborations and content partnerships suits me."
+          },
+          {
+            "id": 187,
+            "text": "I want to solve bottlenecks with data by examining conversion rates at each stage of the sales funnel."
+          },
+          {
+            "id": 188,
+            "text": "I want to design creative sales campaigns that quickly translate viral social media trends into the brand's sales language."
+          },
+          {
+            "id": 189,
+            "text": "I want to experiment with subscription pricing models through A/B tests to increase a SaaS startup's monthly recurring revenue (MRR)."
+          },
+          {
+            "id": 190,
+            "text": "I want to make profitability-focused pricing accounting for local customs duties and logistics costs in global e-export processes."
+          }
+        ]
+      },
+      {
+        "pathCode": "E-LAW",
+        "pathTitle": "Corporate Law and International Arbitration",
+        "pathDescription": "Commercial contracts, corporate rights, and legal defense strategies.",
+        "questions": [
+          {
+            "id": 191,
+            "text": "I want to prepare complex international share transfer agreements to protect parties' rights in large-scale company mergers (M&A)."
+          },
+          {
+            "id": 192,
+            "text": "Aggressively defending my client's intellectual property rights in court in patent infringement lawsuits between companies interests me."
+          },
+          {
+            "id": 193,
+            "text": "Developing legal strategies to defend the company in London or Geneva Arbitration Courts in international commercial disputes suits me."
+          },
+          {
+            "id": 194,
+            "text": "Conducting in-depth corporate legal audits (due diligence) to detect internal corruption or legal irregularities interests me."
+          },
+          {
+            "id": 195,
+            "text": "Defending a global technology giant facing monopolization accusations in competition law (Anti-Trust) cases suits me."
+          },
+          {
+            "id": 196,
+            "text": "I want to establish legal infrastructure to prevent massive compensation risks companies may face in data breach situations (under KVKK/GDPR)."
+          },
+          {
+            "id": 197,
+            "text": "Preparing legal frameworks that protect brand rights and guarantee royalty payments in international franchise agreements suits me."
+          },
+          {
+            "id": 198,
+            "text": "I want to design legal procedures and tax aspects of stock option processes for granting company shares to employees as incentives."
+          },
+          {
+            "id": 199,
+            "text": "Representing local communities and environmental associations in court in compensation lawsuits against factories causing environmental pollution suits me."
+          },
+          {
+            "id": 200,
+            "text": "Defending creditors' rights and legally managing the liquidation board in bankruptcy postponement or company liquidation processes suits me."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dimension": "conventional",
+    "paths": [
+      {
+        "pathCode": "C-FIN",
+        "pathTitle": "Accounting, Independent Audit and Financial Controllership",
+        "pathDescription": "Tax laws, balance sheet analysis, budget auditing, and financial reporting.",
+        "questions": [
+          {
+            "id": 201,
+            "text": "I want to audit companies' year-end income statements, balance sheets, and cash flow statements according to international financial reporting standards (IFRS)."
+          },
+          {
+            "id": 202,
+            "text": "Preparing companies' tax returns and making financial plans to maximize benefits from legal tax advantages suits me."
+          },
+          {
+            "id": 203,
+            "text": "I want to track budget realization rates (Variance Analysis) of an investment project monthly and report deviations to management."
+          },
+          {
+            "id": 204,
+            "text": "I want to work in cost accounting, calculating and reporting the unit cost of each product produced down to the penny."
+          },
+          {
+            "id": 205,
+            "text": "I want to uncover fraud, irregularities, or intentional errors in companies' financial records with evidence as an independent external auditor."
+          },
+          {
+            "id": 206,
+            "text": "I want to audit compliance of inter-company trade with tax laws by preparing transfer pricing reports."
+          },
+          {
+            "id": 207,
+            "text": "I want to prevent department budget overruns by comparing companies' annual budget targets with actual expenditures."
+          },
+          {
+            "id": 208,
+            "text": "I want to audit corporate approval systems that control invoice approval chains and spending authority limits in company procurement processes."
+          },
+          {
+            "id": 209,
+            "text": "I want to clarify assets, debts, and creditor lists of companies in bankruptcy or composition proceedings legally and financially."
+          },
+          {
+            "id": 210,
+            "text": "I want to execute employee payroll calculations, social security premium deductions, and income tax withholding without errors."
+          }
+        ]
+      },
+      {
+        "pathCode": "C-DATA",
+        "pathTitle": "Database Architecture and Data Security Auditing",
+        "pathDescription": "SQL, data schema design, information security standards, and enterprise data management.",
+        "questions": [
+          {
+            "id": 211,
+            "text": "I want to optimize query performance and write data indexing schemas for databases with millions of rows (PostgreSQL/Oracle)."
+          },
+          {
+            "id": 212,
+            "text": "I want to establish role-based access control (RBAC) authorization structures that determine who can access sensitive data within the company."
+          },
+          {
+            "id": 213,
+            "text": "Designing automatic backup and disaster recovery scenarios to prevent data loss in databases interests me."
+          },
+          {
+            "id": 214,
+            "text": "Writing SQL queries to extract fast and consistent reports from complex databases and normalizing data types suits me."
+          },
+          {
+            "id": 215,
+            "text": "Designing replication structures that ensure large databases work synchronized across different servers interests me."
+          },
+          {
+            "id": 216,
+            "text": "Designing NoSQL databases (MongoDB, Redis) to coordinate consistent storage of non-relational dynamic data interests me."
+          },
+          {
+            "id": 217,
+            "text": "I want to mask/encrypt customer phone numbers and national ID numbers stored in databases under personal data protection (KVKK/GDPR)."
+          },
+          {
+            "id": 218,
+            "text": "Continuously monitoring CPU, memory, and disk usage performance metrics of database servers and preventing possible crashes suits me."
+          },
+          {
+            "id": 219,
+            "text": "I want to audit transaction consistency (ACID rules) in cart and payment databases of large-scale e-commerce sites."
+          },
+          {
+            "id": 220,
+            "text": "I want to audit data consistency and query performance of financial module integrations in corporate ERP systems."
+          }
+        ]
+      },
+      {
+        "pathCode": "C-ARCHIVE",
+        "pathTitle": "Digital Archives and Records Management",
+        "pathDescription": "Librarianship, digital archiving, metadata indexing, and corporate memory systems.",
+        "questions": [
+          {
+            "id": 221,
+            "text": "Scanning historical documents, manuscripts, or official state papers with digital scanners and archiving according to metadata standards interests me."
+          },
+          {
+            "id": 222,
+            "text": "Cataloging all printed and digital resources of a university library according to the Dewey Decimal Classification System and setting up the system suits me."
+          },
+          {
+            "id": 223,
+            "text": "I want to archive board of directors decisions, official correspondence, and legal documents of companies in a document management system (DMS)."
+          },
+          {
+            "id": 224,
+            "text": "I want to manage digitization of patient history files in large medical faculty archives and labeling with ICD-10 coding standards."
+          },
+          {
+            "id": 225,
+            "text": "I want to design a museum's digital inventory system and record location, period, material, and condition information of historical artifacts on digital cards."
+          },
+          {
+            "id": 226,
+            "text": "I want to classify past physical correspondence and archive in acid-free protective boxes to preserve companies' corporate memory."
+          },
+          {
+            "id": 227,
+            "text": "I want to manage legal copyright, ISBN registration processes of all published books in the publishing sector and delivery of mandatory archive copies to official institutions."
+          },
+          {
+            "id": 228,
+            "text": "I want to track archival follow-up of case files, court minutes, and evidence folders in law firms according to legal retention periods."
+          },
+          {
+            "id": 229,
+            "text": "Preparing restoration and digital transfer metadata plans for worn books in national libraries' rare works departments interests me."
+          },
+          {
+            "id": 230,
+            "text": "I want to manage updating of search indexes and auditing of access logs in digital document management."
+          }
+        ]
+      },
+      {
+        "pathCode": "C-QUAL",
+        "pathTitle": "Quality Control Engineering and Regulatory Compliance Auditing",
+        "pathDescription": "ISO standards, process audits, quality assurance, and regulatory compliance.",
+        "questions": [
+          {
+            "id": 231,
+            "text": "I want to inspect and report on site that a factory's production processes comply with ISO 9001 Quality Management System standards."
+          },
+          {
+            "id": 232,
+            "text": "I want to periodically audit compliance of hygiene and sterilization processes in pharmaceutical or food production facilities with Ministry of Health regulations."
+          },
+          {
+            "id": 233,
+            "text": "Conducting regulatory compliance (AML Compliance) audits to detect money laundering or fraud suspicions in financial institutions suits me."
+          },
+          {
+            "id": 234,
+            "text": "Auditing with millimetric tests that part production processes in the aviation sector comply with international aviation standards (AS9100) interests me."
+          },
+          {
+            "id": 235,
+            "text": "Performing paint thickness, door gap, and leak tests on every vehicle coming off the assembly line at an automotive factory according to quality control standards suits me."
+          },
+          {
+            "id": 236,
+            "text": "Checking full compliance of ingredient information on cosmetic product packaging labels with European Union (EC) regulations suits me."
+          },
+          {
+            "id": 237,
+            "text": "Examining factories' carbon emission and chemical waste disposal records legally under Environmental Management System (ISO 14001) audits interests me."
+          },
+          {
+            "id": 238,
+            "text": "I want to audit that fabric tear, abrasion, and colorfastness tests in textile production are performed according to international laboratory standards."
+          },
+          {
+            "id": 239,
+            "text": "Reviewing workplace accident risk analysis reports and inspecting physical measures at the factory under occupational health and safety (ISO 45001) suits me."
+          },
+          {
+            "id": 240,
+            "text": "I want to audit compliance of quality control samples in production processes with statistical sampling standards."
+          }
+        ]
+      }
+    ]
+  }
+]

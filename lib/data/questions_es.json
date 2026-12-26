@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "dimension": "realistic",
+    "text": "Detectar y reparar averías mecánicas o del motor de un automóvil."
+  },
+  {
+    "id": 2,
+    "dimension": "realistic",
+    "text": "Fabricar muebles o herramientas funcionales utilizando materiales de madera, metal o plástico."
+  },
+  {
+    "id": 3,
+    "dimension": "realistic",
+    "text": "Reparar los mecanismos internos o circuitos de electrodomésticos averiados."
+  },
+  {
+    "id": 4,
+    "dimension": "realistic",
+    "text": "Trabajar en tareas físicas al aire libre o en campo, en lugar de permanecer sentado todo el día en oficinas cerradas."
+  },
+  {
+    "id": 5,
+    "dimension": "realistic",
+    "text": "Utilizar maquinaria de producción industrial, tornos o grandes dispositivos mecánicos."
+  },
+  {
+    "id": 6,
+    "dimension": "realistic",
+    "text": "Participar activamente en obras de construcción, restauración, carpintería o montaje de estructuras."
+  },
+  {
+    "id": 7,
+    "dimension": "realistic",
+    "text": "Instalar sistemas de calefacción, ventilación, aire acondicionado o fontanería."
+  },
+  {
+    "id": 8,
+    "dimension": "realistic",
+    "text": "Cultivar productos agrícolas, plantas o árboles; trabajar con la tierra y la naturaleza."
+  },
+  {
+    "id": 9,
+    "dimension": "realistic",
+    "text": "Conducir o utilizar vehículos pesados, maquinaria de obra, camiones o vehículos logísticos."
+  },
+  {
+    "id": 10,
+    "dimension": "realistic",
+    "text": "Montar una estructura física de piezas a conjunto siguiendo planos técnicos o planos de construcción."
+  },
+  {
+    "id": 11,
+    "dimension": "realistic",
+    "text": "Operar instrumentos de medición de precisión, equipos de calibración o material de laboratorio."
+  },
+  {
+    "id": 12,
+    "dimension": "realistic",
+    "text": "Participar en actividades como acampada o montañismo, o gestionar operaciones de campo al aire libre."
+  },
+  {
+    "id": 13,
+    "dimension": "realistic",
+    "text": "Ensamblar y montar físicamente componentes de hardware informático (placa base, procesador, tarjeta gráfica)."
+  },
+  {
+    "id": 14,
+    "dimension": "realistic",
+    "text": "Supervisar físicamente procesos operativos y líneas de producción en plantas industriales o fábricas."
+  },
+  {
+    "id": 15,
+    "dimension": "realistic",
+    "text": "Recopilar datos en campo con cartografía catastral, medición de terrenos o equipos geodésicos."
+  },
+  {
+    "id": 16,
+    "dimension": "realistic",
+    "text": "Dedicarse al cuidado de ganado, operaciones veterinarias de campo o apicultura."
+  },
+  {
+    "id": 17,
+    "dimension": "realistic",
+    "text": "Realizar trabajos de conformado de precisión utilizando herramientas manuales (taladro, soldadora, cortadora láser)."
+  },
+  {
+    "id": 18,
+    "dimension": "investigative",
+    "text": "Analizar estadísticamente patrones ocultos y correlaciones en conjuntos de datos complejos y de gran volumen."
+  },
+  {
+    "id": 19,
+    "dimension": "investigative",
+    "text": "Investigar a nivel microscópico en laboratorio las causas de enfermedades crónicas o anomalías biológicas."
+  },
+  {
+    "id": 20,
+    "dimension": "investigative",
+    "text": "Resolver ecuaciones matemáticas avanzadas, algoritmos o teoremas abstractos."
+  },
+  {
+    "id": 21,
+    "dimension": "investigative",
+    "text": "Leer artículos académicos sobre física cuántica, astronomía o la estructura del universo."
+  },
+  {
+    "id": 22,
+    "dimension": "investigative",
+    "text": "Analizar líneas de código durante horas para encontrar errores lógicos profundos (bugs) en un programa."
+  },
+  {
+    "id": 23,
+    "dimension": "investigative",
+    "text": "Probar componentes químicos para desarrollar nuevas formulaciones de medicamentos, productos cosméticos o materiales industriales."
+  },
+  {
+    "id": 24,
+    "dimension": "investigative",
+    "text": "Investigar con métodos experimentales los orígenes psicológicos, neurológicos y evolutivos del comportamiento humano."
+  },
+  {
+    "id": 25,
+    "dimension": "investigative",
+    "text": "Construir modelos econométricos para predecir datos macroeconómicos y tendencias de mercado."
+  },
+  {
+    "id": 26,
+    "dimension": "investigative",
+    "text": "Examinar hallazgos de excavaciones arqueológicas mediante pruebas de carbono y métodos científicos."
+  },
+  {
+    "id": 27,
+    "dimension": "investigative",
+    "text": "Trabajar en los fundamentos matemáticos de la inteligencia artificial, el aprendizaje profundo y las redes neuronales."
+  },
+  {
+    "id": 28,
+    "dimension": "investigative",
+    "text": "Analizar datos de imagen médica (fMRI, ecografía o radiografía) con métodos de procesamiento de señales digitales."
+  },
+  {
+    "id": 29,
+    "dimension": "investigative",
+    "text": "Debatir en profundidad teorías filosóficas, epistemología y reglas de razonamiento lógico."
+  },
+  {
+    "id": 30,
+    "dimension": "investigative",
+    "text": "Modelar con simulaciones informáticas datos sobre cambio climático, emisiones de carbono o contaminación ambiental."
+  },
+  {
+    "id": 31,
+    "dimension": "investigative",
+    "text": "Profundizar en criptografía, seguridad de datos y teorías de inteligencia cibernética."
+  },
+  {
+    "id": 32,
+    "dimension": "investigative",
+    "text": "Examinar en laboratorio pruebas forenses, muestras de ADN y evidencias de escenas del crimen."
+  },
+  {
+    "id": 33,
+    "dimension": "investigative",
+    "text": "Analizar datos de encuestas con SPSS, R o Python para comprender cambios sociológicos y sociales."
+  },
+  {
+    "id": 34,
+    "dimension": "investigative",
+    "text": "Simular los principios teóricos de funcionamiento de un nuevo sistema tecnológico o motor antes de construir su prototipo."
+  },
+  {
+    "id": 35,
+    "dimension": "artistic",
+    "text": "Diseñar una identidad visual y un logotipo completamente originales para una marca o concepto."
+  },
+  {
+    "id": 36,
+    "dimension": "artistic",
+    "text": "Escribir un guion cinematográfico, obra de teatro, escenario publicitario o historia de ficción."
+  },
+  {
+    "id": 37,
+    "dimension": "artistic",
+    "text": "Crear ilustraciones y diseños conceptuales con tabletas de dibujo digital o pinturas tradicionales."
+  },
+  {
+    "id": 38,
+    "dimension": "artistic",
+    "text": "Realizar manipulaciones avanzadas de luz, color, composición y retoque arquitectónico en fotografías."
+  },
+  {
+    "id": 39,
+    "dimension": "artistic",
+    "text": "Tocar un instrumento musical, componer obras originales o trabajar con software de producción de audio."
+  },
+  {
+    "id": 40,
+    "dimension": "artistic",
+    "text": "Diseñar desde cero la estética interior, la paleta de colores y el concepto de mobiliario de un edificio o habitación."
+  },
+  {
+    "id": 41,
+    "dimension": "artistic",
+    "text": "Interpretar un personaje dramático en escena en teatro, cine o artes escénicas."
+  },
+  {
+    "id": 42,
+    "dimension": "artistic",
+    "text": "Desarrollar creaciones originales y diseños de tejidos para moda, textil o prendas de vestir."
+  },
+  {
+    "id": 43,
+    "dimension": "artistic",
+    "text": "Escribir poemas, ensayos, críticas o capítulos de novela con valor literario."
+  },
+  {
+    "id": 44,
+    "dimension": "artistic",
+    "text": "Crear espectáculos que combinen música y movimiento mediante danza moderna, ballet o coreografía."
+  },
+  {
+    "id": 45,
+    "dimension": "artistic",
+    "text": "Diseñar la estética y el flujo visual de la interfaz de usuario (UI) de aplicaciones móviles o sitios web."
+  },
+  {
+    "id": 46,
+    "dimension": "artistic",
+    "text": "Dibujar el mundo, los diseños de entorno (environment design) y los conceptos de personajes de un videojuego."
+  },
+  {
+    "id": 47,
+    "dimension": "artistic",
+    "text": "Trabajar con horarios totalmente flexibles, sin depender de reglas rígidas ni procedimientos corporativos predefinidos."
+  },
+  {
+    "id": 48,
+    "dimension": "artistic",
+    "text": "Ejercer como curador definiendo conceptos para exposiciones de arte, museos o galerías."
+  },
+  {
+    "id": 49,
+    "dimension": "artistic",
+    "text": "Crear eslóganes creativos, llamativos y metafóricos para campañas de publicidad y marketing."
+  },
+  {
+    "id": 50,
+    "dimension": "artistic",
+    "text": "Diseñar mensajes visuales experimentando con tipografía, caligrafía y diseño de fuentes."
+  },
+  {
+    "id": 51,
+    "dimension": "social",
+    "text": "Ofrecer terapia profesional o apoyo de consejería psicológica a personas con dificultades emocionales o psicológicas."
+  },
+  {
+    "id": 52,
+    "dimension": "social",
+    "text": "Enseñar con paciencia a estudiantes de un aula un tema complejo y difícil de entender, simplificándolo."
+  },
+  {
+    "id": 53,
+    "dimension": "social",
+    "text": "Trabajar en el tercer sector para mejorar las condiciones de vida de grupos socialmente desfavorecidos (personas sin hogar, refugiados, huérfanos)."
+  },
+  {
+    "id": 54,
+    "dimension": "social",
+    "text": "Atender de cerca los procesos médicos, físicos y emocionales de pacientes en hospitales o residencias."
+  },
+  {
+    "id": 55,
+    "dimension": "social",
+    "text": "Realizar mentoría a largo plazo en el desarrollo personal y profesional de niños, jóvenes o estudiantes."
+  },
+  {
+    "id": 56,
+    "dimension": "social",
+    "text": "Mediar en conflictos intensos entre dos partes para crear un terreno común de acuerdo."
+  },
+  {
+    "id": 57,
+    "dimension": "social",
+    "text": "Orientar a nuevos empleados en procesos de adaptación, acogida y socialización en las organizaciones."
+  },
+  {
+    "id": 58,
+    "dimension": "social",
+    "text": "Llevar a cabo proyectos de servicios sociales que aumenten la participación de personas mayores o con discapacidad en la vida comunitaria."
+  },
+  {
+    "id": 59,
+    "dimension": "social",
+    "text": "Participar activamente en plataformas de defensa de los derechos humanos, los derechos del niño o los derechos de las mujeres."
+  },
+  {
+    "id": 60,
+    "dimension": "social",
+    "text": "Organizar charlas, seminarios y eventos para aumentar la motivación interna de una comunidad o equipo."
+  },
+  {
+    "id": 61,
+    "dimension": "social",
+    "text": "Ofrecer orientación para resolver crisis de comunicación familiares o problemas de vínculo entre parejas."
+  },
+  {
+    "id": 62,
+    "dimension": "social",
+    "text": "Escuchar con profunda empatía las insatisfacciones de clientes, calmarlos y ofrecer soluciones constructivas."
+  },
+  {
+    "id": 63,
+    "dimension": "social",
+    "text": "Apoyar a personas con lesiones físicas o parálisis en procesos de rehabilitación y fisioterapia."
+  },
+  {
+    "id": 64,
+    "dimension": "social",
+    "text": "Orientar a estudiantes extranjeros en programas de intercambio internacional y ayudarlos en su adaptación."
+  },
+  {
+    "id": 65,
+    "dimension": "social",
+    "text": "Detectar cuando compañeros de equipo muestran agotamiento (burnout) y ofrecerles apoyo emocional."
+  },
+  {
+    "id": 66,
+    "dimension": "social",
+    "text": "Educar a la comunidad organizando campañas de salud pública, lucha contra la obesidad o prevención de adicciones."
+  },
+  {
+    "id": 67,
+    "dimension": "social",
+    "text": "Garantizar la seguridad y coordinación de niños en campamentos juveniles, clubes de scouts o campamentos educativos."
+  },
+  {
+    "id": 68,
+    "dimension": "enterprising",
+    "text": "Asumir todos los riesgos financieros y operativos creando tu propio negocio, startup o empresa."
+  },
+  {
+    "id": 69,
+    "dimension": "enterprising",
+    "text": "Orientar con técnicas de persuasión a clientes difíciles o indecisos para que compren un producto o servicio."
+  },
+  {
+    "id": 70,
+    "dimension": "enterprising",
+    "text": "Asumir la dirección ejecutiva de proyectos de gran presupuesto con múltiples socios y distribuir tareas en los equipos."
+  },
+  {
+    "id": 71,
+    "dimension": "enterprising",
+    "text": "Planear estrategias de marketing agresivas y de gran presupuesto para aumentar la cuota de mercado de una marca."
+  },
+  {
+    "id": 72,
+    "dimension": "enterprising",
+    "text": "Presentar (pitching) una idea de negocio ante inversores y gestores de fondos para obtener capital."
+  },
+  {
+    "id": 73,
+    "dimension": "enterprising",
+    "text": "Negociar duramente en acuerdos comerciales para proteger los intereses financieros de la empresa o reducir costes."
+  },
+  {
+    "id": 74,
+    "dimension": "enterprising",
+    "text": "Asumir responsabilidad como director general (CEO) o responsable de una organización, empresa o gran departamento."
+  },
+  {
+    "id": 75,
+    "dimension": "enterprising",
+    "text": "Desarrollar movimientos estratégicos para superar a la competencia en un mercado muy intenso."
+  },
+  {
+    "id": 76,
+    "dimension": "enterprising",
+    "text": "Planificar campañas políticas, gestionar la estrategia electoral de un candidato o convencer a masas de una idea."
+  },
+  {
+    "id": 77,
+    "dimension": "enterprising",
+    "text": "Gestionar procesos de compra, venta y comercio de activos de alto valor (inmuebles, vehículos de lujo, acciones de empresas)."
+  },
+  {
+    "id": 78,
+    "dimension": "enterprising",
+    "text": "Tomar decisiones rápidas y radicales en momentos de crisis inesperada (choques financieros, colapsos operativos) para salvar la situación."
+  },
+  {
+    "id": 79,
+    "dimension": "enterprising",
+    "text": "Expandir un modelo de negocio exitoso mediante franquicias a nivel nacional o internacional, abriendo sucursales."
+  },
+  {
+    "id": 80,
+    "dimension": "enterprising",
+    "text": "Construir una red sólida (network) con altos ejecutivos, inversores y funcionarios en el mundo empresarial."
+  },
+  {
+    "id": 81,
+    "dimension": "enterprising",
+    "text": "Defender casos legales en tribunales y desarrollar estrategias retóricas para convencer al jurado o al juez."
+  },
+  {
+    "id": 82,
+    "dimension": "enterprising",
+    "text": "Gestionar la carrera y los contratos de deportistas profesionales, artistas o influencers."
+  },
+  {
+    "id": 83,
+    "dimension": "enterprising",
+    "text": "Realizar inversiones de alto riesgo pero alto rendimiento en mercados de acciones, criptomonedas o materias primas."
+  },
+  {
+    "id": 84,
+    "dimension": "enterprising",
+    "text": "Aumentar la rentabilidad trimestral mejorando la eficiencia operativa de una empresa."
+  },
+  {
+    "id": 85,
+    "dimension": "conventional",
+    "text": "Llevar los libros contables revisando al céntimo ingresos, gastos, facturas e impuestos de una empresa."
+  },
+  {
+    "id": 86,
+    "dimension": "conventional",
+    "text": "Organizar sin errores correspondencia oficial, documentos legales y archivos corporativos con un sistema de indexación específico."
+  },
+  {
+    "id": 87,
+    "dimension": "conventional",
+    "text": "Comprobar la exactitud de información en grandes bases de datos e introducir con rigor los datos faltantes en el sistema."
+  },
+  {
+    "id": 88,
+    "dimension": "conventional",
+    "text": "Preparar declaraciones fiscales de empresas y auditar que todos los procesos financieros cumplan la normativa legal vigente."
+  },
+  {
+    "id": 89,
+    "dimension": "conventional",
+    "text": "Organizar complejas hojas de planificación presupuestaria (Excel, Google Sheets) con fórmulas avanzadas."
+  },
+  {
+    "id": 90,
+    "dimension": "conventional",
+    "text": "Comprobar que los productos de la línea de producción cumplan los estándares de calidad y medidas milimétricas establecidas."
+  },
+  {
+    "id": 91,
+    "dimension": "conventional",
+    "text": "Realizar análisis de riesgo crediticio en operaciones bancarias y gestionar los procedimientos legales de aprobación de créditos."
+  },
+  {
+    "id": 92,
+    "dimension": "conventional",
+    "text": "Gestionar procesos de secretaría médica, historiales de pacientes y sistemas de facturación/codificación hospitalaria (códigos CIE)."
+  },
+  {
+    "id": 93,
+    "dimension": "conventional",
+    "text": "Archivar copias digitales/físicas de contratos, acuerdos de confidencialidad y decisiones oficiales internas de la empresa."
+  },
+  {
+    "id": 94,
+    "dimension": "conventional",
+    "text": "Establecer sistemas sistemáticos de catalogación e indexación para bibliotecas, museos o grandes bancos de datos digitales."
+  },
+  {
+    "id": 95,
+    "dimension": "conventional",
+    "text": "Revisar las condiciones detalladas de pólizas de seguros y auditar la conformidad legal de expedientes de siniestros."
+  },
+  {
+    "id": 96,
+    "dimension": "conventional",
+    "text": "Controlar el seguimiento de stock en almacenes, inventarios y la exactitud de registros de entradas y salidas logísticas."
+  },
+  {
+    "id": 97,
+    "dimension": "conventional",
+    "text": "Cumplir estrictamente manuales corporativos, guías de flujo de trabajo y procedimientos operativos claramente definidos."
+  },
+  {
+    "id": 98,
+    "dimension": "conventional",
+    "text": "Preparar de forma completa documentos aduaneros, formularios de permisos de importación/exportación y documentación de transporte internacional."
+  },
+  {
+    "id": 99,
+    "dimension": "conventional",
+    "text": "Elaborar la documentación de usuario y técnica (manual) de un software, dispositivo o sistema industrial."
+  },
+  {
+    "id": 100,
+    "dimension": "conventional",
+    "text": "Procesar sin errores nóminas, horas extras, días de vacaciones y expedientes de RR. HH. de los empleados de la empresa."
+  }
+]

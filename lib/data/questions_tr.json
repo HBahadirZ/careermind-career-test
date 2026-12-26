@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "dimension": "realistic",
+    "text": "Bir otomobilin mekanik veya motor arızasını tespit edip tamir etmek."
+  },
+  {
+    "id": 2,
+    "dimension": "realistic",
+    "text": "Ahşap, metal veya plastik malzemeler kullanarak mobilya ya da işlevsel araçlar üretmek."
+  },
+  {
+    "id": 3,
+    "dimension": "realistic",
+    "text": "Arızalı elektrikli ev aletlerinin iç mekanizmalarını veya devrelerini onarmak."
+  },
+  {
+    "id": 4,
+    "dimension": "realistic",
+    "text": "Gün boyu kapalı ofislerde oturmak yerine, açık havada veya sahada fiziksel güç gerektiren işlerde çalışmak."
+  },
+  {
+    "id": 5,
+    "dimension": "realistic",
+    "text": "Endüstriyel üretim makinelerini, torna tezgahlarını veya büyük mekanik cihazları kullanmak."
+  },
+  {
+    "id": 6,
+    "dimension": "realistic",
+    "text": "İnşaat, restorasyon, marangozluk veya yapı montaj işlerinde aktif rol oynamak."
+  },
+  {
+    "id": 7,
+    "dimension": "realistic",
+    "text": "Isıtma, havalandırma, klima veya sıhhi tesisat sistemlerinin kurulumunu yapmak."
+  },
+  {
+    "id": 8,
+    "dimension": "realistic",
+    "text": "Tarım ürünleri, bitkiler veya ağaçlar yetiştirmek; toprak ve doğa işleriyle uğraşmak."
+  },
+  {
+    "id": 9,
+    "dimension": "realistic",
+    "text": "Ağır vasıtalar, iş makineleri, kamyonlar veya lojistik araçları kullanmak."
+  },
+  {
+    "id": 10,
+    "dimension": "realistic",
+    "text": "Teknik çizimlere, mavi planlara (blueprints) bakarak fiziksel bir yapıyı parçadan bütüne monte etmek."
+  },
+  {
+    "id": 11,
+    "dimension": "realistic",
+    "text": "Hassas ölçüm cihazları, kalibrasyon aletleri veya laboratuvar donanımları işletmek."
+  },
+  {
+    "id": 12,
+    "dimension": "realistic",
+    "text": "Kampçılık, dağcılık gibi aktivitelerde bulunmak veya açık hava saha operasyonlarını yönetmek."
+  },
+  {
+    "id": 13,
+    "dimension": "realistic",
+    "text": "Bilgisayar donanım parçalarını (anakart, işlemci, ekran kartı) fiziksel olarak bir araya getirmek ve montajlamak."
+  },
+  {
+    "id": 14,
+    "dimension": "realistic",
+    "text": "Üretim tesislerinde veya fabrikalarda operasyonel süreçleri ve bant hatlarını fiziksel olarak izlemek."
+  },
+  {
+    "id": 15,
+    "dimension": "realistic",
+    "text": "Harita kadastro, arazi ölçümü veya jeodezik cihazlarla sahada veri toplamak."
+  },
+  {
+    "id": 16,
+    "dimension": "realistic",
+    "text": "Çiftlik hayvanlarının bakımı, veterinerlik saha operasyonları veya arıcılık gibi işlerle ilgilenmek."
+  },
+  {
+    "id": 17,
+    "dimension": "realistic",
+    "text": "El aletleri (matkap, kaynak makinesi, lazer kesici) kullanarak hassas şekillendirme işleri yapmak."
+  },
+  {
+    "id": 18,
+    "dimension": "investigative",
+    "text": "Karmaşık ve büyük veri setleri arasındaki gizli örüntüleri, korelasyonları istatistiksel olarak incelemek."
+  },
+  {
+    "id": 19,
+    "dimension": "investigative",
+    "text": "Kronik hastalıkların veya biyolojik anomalilerin nedenlerini laboratuvar ortamında mikroskobik düzeyde araştırmak."
+  },
+  {
+    "id": 20,
+    "dimension": "investigative",
+    "text": "İleri düzey matematiksel denklemleri, algoritmaları veya soyut teoremleri çözmek."
+  },
+  {
+    "id": 21,
+    "dimension": "investigative",
+    "text": "Kuantum fiziği, astronomi veya evrenin yapısı üzerine yazılmış akademik makaleleri okumak."
+  },
+  {
+    "id": 22,
+    "dimension": "investigative",
+    "text": "Bir yazılım kodundaki derin mantık hatalarını (bug) bulmak için satırlarca kodu saatlerce analiz etmek."
+  },
+  {
+    "id": 23,
+    "dimension": "investigative",
+    "text": "Kimyasal bileşenleri test ederek yeni ilaç formülleri, kozmetik ürünler veya endüstriyel malzemeler geliştirmek."
+  },
+  {
+    "id": 24,
+    "dimension": "investigative",
+    "text": "İnsan davranışlarının psikolojik, nörolojik ve evrimsel kökenlerini deneysel yöntemlerle araştırmak."
+  },
+  {
+    "id": 25,
+    "dimension": "investigative",
+    "text": "Makroekonomik verileri ve piyasa trendlerini tahmin etmek için ekonometrik modeller kurmak."
+  },
+  {
+    "id": 26,
+    "dimension": "investigative",
+    "text": "Arkeolojik kazılardan elde edilen bulguları karbon testleri ve bilimsel yöntemlerle incelemek."
+  },
+  {
+    "id": 27,
+    "dimension": "investigative",
+    "text": "Yapay zeka, derin öğrenme ve nöral ağların matematiksel arka planı üzerine çalışmak."
+  },
+  {
+    "id": 28,
+    "dimension": "investigative",
+    "text": "fMRI, ultrason veya röntgen gibi tıbbi görüntüleme verilerini dijital sinyal işleme yöntemleriyle analiz etmek."
+  },
+  {
+    "id": 29,
+    "dimension": "investigative",
+    "text": "Felsefi teorileri, epistemolojiyi (bilgi felsefesi) ve mantık yürütme kurallarını derinlemesine tartışmak."
+  },
+  {
+    "id": 30,
+    "dimension": "investigative",
+    "text": "İklim değişikliği, karbon emisyonu veya çevre kirliliği verilerini bilgisayar simülasyonları ile modellemek."
+  },
+  {
+    "id": 31,
+    "dimension": "investigative",
+    "text": "Kriptografi (şifreleme bilimi), veri güvenliği ve siber istihbarat teorileri üzerine kafa yormak."
+  },
+  {
+    "id": 32,
+    "dimension": "investigative",
+    "text": "Adli tıp kanıtlarını, DNA örneklerini ve suç mahalli bulgularını laboratuvarda incelemek."
+  },
+  {
+    "id": 33,
+    "dimension": "investigative",
+    "text": "Sosyolojik ve toplumsal değişimleri anlamak için anket verilerini SPSS, R veya Python ile analiz etmek."
+  },
+  {
+    "id": 34,
+    "dimension": "investigative",
+    "text": "Yeni bir teknolojik sistemin veya motorun prototipini yapmadan önce teorik çalışma prensiplerini simüle etmek."
+  },
+  {
+    "id": 35,
+    "dimension": "artistic",
+    "text": "Bir marka veya konsept için tamamen özgün, daha önce yapılmamış bir görsel kimlik ve logo tasarlamak."
+  },
+  {
+    "id": 36,
+    "dimension": "artistic",
+    "text": "Bir sinema filmi, tiyatro oyunu, reklam senaryosu veya kurgusal hikaye kaleme almak."
+  },
+  {
+    "id": 37,
+    "dimension": "artistic",
+    "text": "Dijital çizim tabletleri veya geleneksel boyalar kullanarak illüstrasyon, konsept tasarımlar üretmek."
+  },
+  {
+    "id": 38,
+    "dimension": "artistic",
+    "text": "Fotoğraflar üzerinde ileri düzey ışık, renk, kompozisyon manipülasyonları ve mimari retuşlar yapmak."
+  },
+  {
+    "id": 39,
+    "dimension": "artistic",
+    "text": "Bir müzik enstrümanı çalmak, özgün besteler üretmek veya ses prodüksiyon yazılımlarıyla uğraşmak."
+  },
+  {
+    "id": 40,
+    "dimension": "artistic",
+    "text": "Bir binanın veya odanın iç mekan estetiğini, renk paletini ve mobilya konseptini (iç mimari) sıfırdan kurgulamak."
+  },
+  {
+    "id": 41,
+    "dimension": "artistic",
+    "text": "Tiyatro, sinema veya performans sanatlarında dramatik bir karakteri sahnede canlandırmak."
+  },
+  {
+    "id": 42,
+    "dimension": "artistic",
+    "text": "Moda, tekstil veya giyim ürünleri için özgün kreasyonlar ve kumaş tasarımları geliştirmek."
+  },
+  {
+    "id": 43,
+    "dimension": "artistic",
+    "text": "Edebi değeri olan şiirler, denemeler, eleştiri yazıları veya roman bölümleri yazmak."
+  },
+  {
+    "id": 44,
+    "dimension": "artistic",
+    "text": "Modern dans, bale veya koreografi süreçleriyle müzik ile hareketi birleştiren şovlar üretmek."
+  },
+  {
+    "id": 45,
+    "dimension": "artistic",
+    "text": "Mobil uygulamaların veya web sitelerinin kullanıcı arayüzü (UI) estetiğini ve görsel akışını kurgulamak."
+  },
+  {
+    "id": 46,
+    "dimension": "artistic",
+    "text": "Bir video oyununun dünyasını, çevre tasarımlarını (environment design) ve karakter konseptlerini çizmek."
+  },
+  {
+    "id": 47,
+    "dimension": "artistic",
+    "text": "Önceden belirlenmiş katı kurallara ve kurumsal prosedürlere bağlı kalmadan, tamamen esnek saatlerle çalışmak."
+  },
+  {
+    "id": 48,
+    "dimension": "artistic",
+    "text": "Sanat sergileri, müzeler veya galeriler için konseptler belirleyerek küratörlük yapmak."
+  },
+  {
+    "id": 49,
+    "dimension": "artistic",
+    "text": "Reklam pazarlama kampanyaları için dikkat çekici, yaratıcı ve metaforik sloganlar üretmek."
+  },
+  {
+    "id": 50,
+    "dimension": "artistic",
+    "text": "Tipografi (yazı sanatı), kaligrafi ve font tasarımlarıyla oynayarak görsel mesajlar kurgulamak."
+  },
+  {
+    "id": 51,
+    "dimension": "social",
+    "text": "Duygusal veya psikolojik zorluklar yaşayan bireylere profesyonel terapi, psikolojik danışmanlık desteği vermek."
+  },
+  {
+    "id": 52,
+    "dimension": "social",
+    "text": "Bir sınıftaki öğrencilere karmaşık, anlaşılması zor bir konuyu basitleştirerek ve sabırla öğretmek."
+  },
+  {
+    "id": 53,
+    "dimension": "social",
+    "text": "Sosyal dezavantajlı grupların (evsizler, mülteciler, yetimler) yaşam koşullarını iyileştirmek için sivil toplumda çalışmak."
+  },
+  {
+    "id": 54,
+    "dimension": "social",
+    "text": "Hastanelerde veya bakım evlerinde hastaların tıbbi, fiziksel ve moral süreçleriyle yakından ilgilenmek."
+  },
+  {
+    "id": 55,
+    "dimension": "social",
+    "text": "Çocukların, gençlerin veya öğrencilerin kişisel ve kariyer gelişimlerine uzun vadeli mentorluk yapmak."
+  },
+  {
+    "id": 56,
+    "dimension": "social",
+    "text": "İki taraf arasında çıkan şiddetli anlaşmazlıklarda arabuluculuk yaparak ortak bir uzlaşı zemini yaratmak."
+  },
+  {
+    "id": 57,
+    "dimension": "social",
+    "text": "Kurumlara yeni katılan çalışanların adaptasyon, oryantasyon ve sosyalleşme süreçlerine rehberlik etmek."
+  },
+  {
+    "id": 58,
+    "dimension": "social",
+    "text": "Yaşlı veya engelli bireylerin toplumsal hayata katılımını artıracak sosyal hizmet projelerini yürütmek."
+  },
+  {
+    "id": 59,
+    "dimension": "social",
+    "text": "İnsan hakları ihlalleri, çocuk hakları veya kadın hakları savunuculuğu yapan platformlarda aktif görev almak."
+  },
+  {
+    "id": 60,
+    "dimension": "social",
+    "text": "Bir topluluğun veya ekibin içsel motivasyonunu artırmak için konuşmalar, seminerler ve etkinlikler düzenlemek."
+  },
+  {
+    "id": 61,
+    "dimension": "social",
+    "text": "Aile içi iletişim krizlerini, çiftler arasındaki bağ problemlerini çözmek adına rehberlik sunmak."
+  },
+  {
+    "id": 62,
+    "dimension": "social",
+    "text": "Müşteri memnuniyetsizliklerini derin bir empatiyle dinleyip, onları sakinleştirerek yapıcı çözümler sunmak."
+  },
+  {
+    "id": 63,
+    "dimension": "social",
+    "text": "Fiziksel yaralanma veya felç geçiren kişilerin rehabilitasyon ve fizik tedavi süreçlerinde onlara destek olmak."
+  },
+  {
+    "id": 64,
+    "dimension": "social",
+    "text": "Uluslararası değişim programlarında yabancı öğrencilere rehberlik etmek ve adaptasyonlarına yardım etmek."
+  },
+  {
+    "id": 65,
+    "dimension": "social",
+    "text": "Takım üyelerinin veya iş arkadaşlarının tükenmişlik (burnout) hissettiğini fark edip onlara duygusal destek sağlamak."
+  },
+  {
+    "id": 66,
+    "dimension": "social",
+    "text": "Halk sağlığı, obeziteyle mücadele veya bağımlılık karşıtı kampanyalar organize ederek toplumu eğitmek."
+  },
+  {
+    "id": 67,
+    "dimension": "social",
+    "text": "Gençlik kamplarında, izcilik kulüplerinde veya eğitim kamplarında çocukların güvenliğini ve koordinasyonunu sağlamak."
+  },
+  {
+    "id": 68,
+    "dimension": "enterprising",
+    "text": "Kendi işini, startup'ını veya şirketini kurarak tüm finansal ve operasyonel riskleri üstlenmek."
+  },
+  {
+    "id": 69,
+    "dimension": "enterprising",
+    "text": "Zorlu veya kararsız müşterileri bir ürünü ya da hizmeti satın almaları için ikna teknikleriyle yönlendirmek."
+  },
+  {
+    "id": 70,
+    "dimension": "enterprising",
+    "text": "Yüksek bütçeli, çok ortaklı projelerin tepe yönetimini üstlenmek, ekiplere görev dağıtımı yapmak."
+  },
+  {
+    "id": 71,
+    "dimension": "enterprising",
+    "text": "Bir markanın pazar payını artırmak amacıyla büyük bütçeli, agresif pazarlama stratejileri planlamak."
+  },
+  {
+    "id": 72,
+    "dimension": "enterprising",
+    "text": "Yatırımcıların ve fon yöneticilerinin karşısına geçerek bir iş fikrini sermaye almaları için sunmak (Pitching)."
+  },
+  {
+    "id": 73,
+    "dimension": "enterprising",
+    "text": "Şirketin mali çıkarlarını korumak veya maliyetleri düşürmek adına ticari anlaşmalarda sert pazarlıklar yapmak."
+  },
+  {
+    "id": 74,
+    "dimension": "enterprising",
+    "text": "Bir kurumun, şirketin veya büyük bir departmanın genel müdürü (CEO) ya da yöneticisi olarak sorumluluk almak."
+  },
+  {
+    "id": 75,
+    "dimension": "enterprising",
+    "text": "Rekabetin çok yoğun olduğu bir piyasada rakipleri geride bırakacak stratejik hamleler geliştirmek."
+  },
+  {
+    "id": 76,
+    "dimension": "enterprising",
+    "text": "Siyasi kampanyaları planlamak, bir adayın seçim stratejisini yönetmek veya kitleleri bir fikre ikna etmek."
+  },
+  {
+    "id": 77,
+    "dimension": "enterprising",
+    "text": "Emlak, lüks araç, şirket hissesi gibi yüksek değerli varlıkların alım-satım ve ticaret süreçlerini yönetmek."
+  },
+  {
+    "id": 78,
+    "dimension": "enterprising",
+    "text": "Beklenmedik kriz anlarında (finansal şoklar, operasyonel çökmeler) hızlı ve radikal kararlar alarak gemiyi kurtarmak."
+  },
+  {
+    "id": 79,
+    "dimension": "enterprising",
+    "text": "Başarılı bir iş modelini franchise (bayilik) sistemiyle ulusal veya uluslararası düzeyde büyüterek şubeler açmak."
+  },
+  {
+    "id": 80,
+    "dimension": "enterprising",
+    "text": "İş dünyasında üst düzey yöneticilerle, yatırımcılarla ve bürokratlarla güçlü bir network (bağlantı ağı) kurmak."
+  },
+  {
+    "id": 81,
+    "dimension": "enterprising",
+    "text": "Mahkeme salonlarında yasal davaları savunmak, jüriyi veya hakimi ikna edecek hitabet stratejileri geliştirmek."
+  },
+  {
+    "id": 82,
+    "dimension": "enterprising",
+    "text": "Profesyonel sporcuların, sanatçıların ya da influencer'ların kariyer ve sözleşme menajerliğini üstlenmek."
+  },
+  {
+    "id": 83,
+    "dimension": "enterprising",
+    "text": "Hisse senedi, kripto paralar veya emtia piyasalarında yüksek risk içeren ancak yüksek getiri vadeden yatırımlar yapmak."
+  },
+  {
+    "id": 84,
+    "dimension": "enterprising",
+    "text": "Bir şirketin operasyonel verimliliğini artırarak çeyrek dönem sonu kârlılık grafiklerini yukarı taşımak."
+  },
+  {
+    "id": 85,
+    "dimension": "conventional",
+    "text": "Bir şirketin tüm gelir, gider, fatura ve vergi kayıtlarını tutarak muhasebe defterlerini kuruşu kuruşuna incelemek."
+  },
+  {
+    "id": 86,
+    "dimension": "conventional",
+    "text": "Resmi yazışmaları, yasal evrakları ve kurumsal arşivleri belirli bir indeksleme sistemiyle hatasız düzenlemek."
+  },
+  {
+    "id": 87,
+    "dimension": "conventional",
+    "text": "Büyük veri tabanlarındaki (database) bilgilerin doğruluğunu kontrol etmek, eksik verileri sisteme titizlikle girmek."
+  },
+  {
+    "id": 88,
+    "dimension": "conventional",
+    "text": "Şirketlerin vergi beyannamelerini hazırlamak ve tüm mali süreçlerin güncel yasal mevzuatlara uygunluğunu denetlemek."
+  },
+  {
+    "id": 89,
+    "dimension": "conventional",
+    "text": "Karmaşık bütçe planlama tablolarını (Excel, Google Sheets) ileri düzey formüller kullanarak organize etmek."
+  },
+  {
+    "id": 90,
+    "dimension": "conventional",
+    "text": "Üretim bandından çıkan ürünlerin, belirlenmiş kalite standartlarına ve milimetrik ölçülere uygunluğunu test etmek."
+  },
+  {
+    "id": 91,
+    "dimension": "conventional",
+    "text": "Bankacılık işlemlerinde kredi risk analizleri yapmak, kredi onay süreçlerinin yasal prosedürlerini işletmek."
+  },
+  {
+    "id": 92,
+    "dimension": "conventional",
+    "text": "Tıbbi sekreterlik süreçlerini, hasta dosyalarını ve hastane faturalandırma/kodlama (ICD kodları) sistemini yönetmek."
+  },
+  {
+    "id": 93,
+    "dimension": "conventional",
+    "text": "Sözleşmelerin, gizlilik anlaşmalarının ve şirket içi resmi kararların dijital/fiziksel kopyalarını arşivlemek."
+  },
+  {
+    "id": 94,
+    "dimension": "conventional",
+    "text": "Kütüphaneler, müzeler veya büyük dijital veri bankaları için sistematik kataloglama ve indeksleme sistemleri kurmak."
+  },
+  {
+    "id": 95,
+    "dimension": "conventional",
+    "text": "Sigorta poliçelerinin detaylı şartlarını incelemek, hasar dosyalarının yasal kurallara uygunluğunu denetlemek."
+  },
+  {
+    "id": 96,
+    "dimension": "conventional",
+    "text": "Depolardaki stok takibini, envanter sayımlarını ve lojistik girdi-çıktı kayıtlarının doğruluğunu kontrol etmek."
+  },
+  {
+    "id": 97,
+    "dimension": "conventional",
+    "text": "Önceden net olarak tanımlanmış kurumsal el kitaplarına, iş akış kılavuzlarına ve operasyonel prosedürlere harfiyen uymak."
+  },
+  {
+    "id": 98,
+    "dimension": "conventional",
+    "text": "Gümrük belgelerini, ithalat-ihracat izin formlarını ve uluslararası nakliye evraklarını eksiksiz şekilde hazırlamak."
+  },
+  {
+    "id": 99,
+    "dimension": "conventional",
+    "text": "Bir yazılımın, cihazın veya endüstriyel sistemin kullanıcı ve teknik dökümantasyonunu (kılavuzunu) düzenlemek."
+  },
+  {
+    "id": 100,
+    "dimension": "conventional",
+    "text": "Şirket çalışanlarının maaş bordrolarını, mesai saatlerini, izin günlerini ve İK özlük dosyalarını sisteme hatasız işlemek."
+  }
+]

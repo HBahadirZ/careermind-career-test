@@ -1,0 +1,1160 @@
+[
+  {
+    "dimension": "realistic",
+    "paths": [
+      {
+        "pathCode": "R-MECH",
+        "pathTitle": "Mekanik ve Mekatronik Mühendisliği",
+        "pathDescription": "Makine tasarımı, otomasyon, robotik ve fiziksel sistemler.",
+        "questions": [
+          {
+            "id": 1,
+            "text": "Bir robotik kolun eklem mekanizmalarını tasarlamak ve tork hesaplamalarını yapmak ilgimi çeker."
+          },
+          {
+            "id": 2,
+            "text": "Motorların dişli sistemlerini, hidrolik ünitelerini ve şanzıman parçalarını fiziksel olarak söküp onarmak bana uygundur."
+          },
+          {
+            "id": 3,
+            "text": "Bilgisayar destekli üç boyutlu katı modelleme (CAD) programlarında motor parçası çizimleri yapmak hoşuma gider."
+          },
+          {
+            "id": 4,
+            "text": "Konveyör bant sistemleri, CNC tezgahları veya üretim hatlarındaki otomasyon arızalarını gidermek bana uygundur."
+          },
+          {
+            "id": 5,
+            "text": "Hibrit veya elektrikli araç batarya sistemlerinin ve elektrik motorlarının mekanik entegrasyonu üzerinde çalışmak isterim."
+          },
+          {
+            "id": 6,
+            "text": "Pnömatik (hava basınçlı) ve hidrolik sistemlerin şemalarını çizmek ve bu sistemleri kurmak ilgimi çeker."
+          },
+          {
+            "id": 7,
+            "text": "Bir otomobilin aerodinamik sürtünme katsayılarını rüzgar tüneli simülasyonlarıyla test etmek beni heyecanlandırır."
+          },
+          {
+            "id": 8,
+            "text": "Isıtma-soğutma (HVAC) tesisatlarının borulama ve akışkanlar mekaniği hesaplamalarını bilgisayarda yapmak isterim."
+          },
+          {
+            "id": 9,
+            "text": "Endüstriyel robotların kinematik hesaplamalarını ve hareket yörünge optimizasyonlarını yapmak bana uygundur."
+          },
+          {
+            "id": 10,
+            "text": "Termal kameralar kullanarak makine rulmanlarındaki aşırı ısınma ve aşınma problemlerini erken aşamada tespit etmek isterim."
+          }
+        ]
+      },
+      {
+        "pathCode": "R-NET",
+        "pathTitle": "Bulut, Ağ ve Altyapı Mühendisliği / DevOps",
+        "pathDescription": "Sistem mimarisi, ağ sunucuları ve siber donanım altyapısı.",
+        "questions": [
+          {
+            "id": 11,
+            "text": "Sunucu odalarındaki fiziksel ağ anahtarlarını (switch) ve fiber optik kablolama sistemlerini yapılandırmak isterim."
+          },
+          {
+            "id": 12,
+            "text": "Büyük bir veri merkezinin (Data Center) kesintisiz güç kaynaklarını ve fiziksel soğutma altyapısını yönetmek ilgimi çeker."
+          },
+          {
+            "id": 13,
+            "text": "Kurumsal bir şirketin kablolu ve kablosuz ağ güvenliğini sağlamak için fiziksel firewall cihazlarını kurmak isterim."
+          },
+          {
+            "id": 14,
+            "text": "Bulut bilişim altyapısının (AWS/Azure donanımları gibi) fiziksel ve sistemsel optimizasyonunu koordine etmek isterim."
+          },
+          {
+            "id": 15,
+            "text": "Linux tabanlı fiziksel sunucuların kurulumunu, bakımını ve ağ geçidi (gateway) yapılandırmalarını yapmaktan keyif alırım."
+          },
+          {
+            "id": 16,
+            "text": "Fiber optik bağlantı kopukluklarını tespit etmek için OTDR gibi endüstriyel test cihazlarını kullanmak isterim."
+          },
+          {
+            "id": 17,
+            "text": "Şirketlerin ana omurga yönlendiricilerini (Cisco/Juniper router) konfigüre etmek ve IP bloklarını yönetmek isterim."
+          },
+          {
+            "id": 18,
+            "text": "Sunucuların yedekleme ünitelerini (SAN/NAS depolama donanımları) kurmak ve RAID yapılandırmalarını yönetmek bana göredir."
+          },
+          {
+            "id": 19,
+            "text": "Büyük ölçekli ağlarda siber saldırı veya yoğun trafik anında paket analizi (Wireshark ile) yapmaktan keyif alırım."
+          },
+          {
+            "id": 20,
+            "text": "DNS, DHCP ve e-posta sunucularının fiziksel ve sanal ağ topolojilerini sıfırdan inşa etmek bana göredir."
+          }
+        ]
+      },
+      {
+        "pathCode": "R-CIV",
+        "pathTitle": "İnşaat Mühendisliği ve Statik Yapı Uzmanlığı",
+        "pathDescription": "Büyük şantiyeler, betonarme/çelik yapı tasarımı ve saha denetimi.",
+        "questions": [
+          {
+            "id": 21,
+            "text": "Bir gökdelenin veya köprünün depreme dayanıklılık (statik) hesaplamalarını yapmaktan keyif alırım."
+          },
+          {
+            "id": 22,
+            "text": "Şantiye sahasında iş güvenliği kurallarını denetlemek ve beton döküm kalitesini yerinde kontrol etmek isterim."
+          },
+          {
+            "id": 23,
+            "text": "Karayolları, barajlar veya tünel inşaatlarının zemin mekaniği ve zemin etüdü analizlerini yapmak ilgimi çeker."
+          },
+          {
+            "id": 24,
+            "text": "Hazır beton, demir-çelik mukavemet testleri gibi yapı malzemelerinin laboratuvar analizlerini yürütmek isterim."
+          },
+          {
+            "id": 25,
+            "text": "Tarihi binaların restorasyon projelerinde taşıyıcı duvarların güçlendirilmesi çalışmalarını sahada yönetmek bana göredir."
+          },
+          {
+            "id": 26,
+            "text": "Bir mimari projenin statik çizimlerini inceleyerek demir donatı miktarını ve maliyet hesaplarını çıkarmak bana uygundur."
+          },
+          {
+            "id": 27,
+            "text": "Prefabrik elemanların şantiyede montaj planlamasını ve vinç operasyonlarının koordinasyonunu yapmak bana uygundur."
+          },
+          {
+            "id": 28,
+            "text": "Çelik konstrüksiyon yapıların birleşim noktalarının (kaynak, bulon) mukavemet analizlerini yapmak isterim."
+          },
+          {
+            "id": 29,
+            "text": "Tünel açma makinelerinin (TBM) çalışma parametrelerini ve yeraltı kazı operasyonlarının güvenliğini denetlemek isterim."
+          },
+          {
+            "id": 30,
+            "text": "Liman, rıhtım veya dalgakıran gibi kıyı yapılarının hidrolik ve statik tasarımlarını yapmak ilgimi çeker."
+          }
+        ]
+      },
+      {
+        "pathCode": "R-AGRI",
+        "pathTitle": "Ziraat Mühendisliği, Çevre ve Akıllı Tarım Uzmanlığı",
+        "pathDescription": "Tarım teknolojileri, ekolojik koruma ve biyosistem yönetimi.",
+        "questions": [
+          {
+            "id": 31,
+            "text": "Topraksız tarım otomasyonları ve akıllı sulama sistemleri üzerinde deneysel çalışmalar yapmak isterim."
+          },
+          {
+            "id": 32,
+            "text": "Tarım zararlılarıyla biyolojik mücadele yöntemleri geliştirmek ve ürün verimliliğini sahada analiz etmek bana göredir."
+          },
+          {
+            "id": 33,
+            "text": "Ormanlık alanların rehabilitasyonu ve erozyon kontrolü projelerinde aktif olarak sahada çalışmak isterim."
+          },
+          {
+            "id": 34,
+            "text": "Seralarda iklimlendirme kontrol cihazlarını programlamak ve bitki fizyolojisi üzerine araştırmalar yapmak ilgimi çeker."
+          },
+          {
+            "id": 35,
+            "text": "Coğrafi bilgi sistemleri (CBS/GIS) kullanarak tarım arazilerinin ve su kaynaklarının haritalandırılmasını yapmak isterim."
+          },
+          {
+            "id": 36,
+            "text": "Drone teknolojileri ile ekili tarım arazilerinin havadan görüntü analizini yaparak rekolte tahmini yapmak isterim."
+          },
+          {
+            "id": 37,
+            "text": "Atık su arıtma tesislerinin tasarımı ve çevre kirliliğini minimize edecek mühendislik çözümleri üretmek ilgimi çeker."
+          },
+          {
+            "id": 38,
+            "text": "Sürdürülebilir hayvancılık tesislerinin atık yönetim sistemlerini ve biyogaz üretim ünitelerini tasarlamak ilgimi çeker."
+          },
+          {
+            "id": 39,
+            "text": "Toprak tuzluluk oranını düşürecek drenaj projelerini tasarlamak ve sahada uygulamasını yapmak ilgimi çeker."
+          },
+          {
+            "id": 40,
+            "text": "Genetiği korunmuş yerel tohumların ıslahı ve hastalıklara dirençli yeni varyetelerin üretimi üzerine çalışmak isterim."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dimension": "investigative",
+    "paths": [
+      {
+        "pathCode": "I-AI",
+        "pathTitle": "Yapay Zeka, Makine Öğrenmesi ve Veri Bilimi",
+        "pathDescription": "Algoritma tasarımı, tahmine dayalı modeller ve derin öğrenme.",
+        "questions": [
+          {
+            "id": 41,
+            "text": "Sinir ağları (Neural Networks) tasarlamak ve yapay zeka modellerinin hiperparametre optimizasyonlarını yapmak beni heyecanlandırır."
+          },
+          {
+            "id": 42,
+            "text": "Doğal Dil İşleme (NLP) algoritmaları geliştirerek bilgisayarların insan dilini anlamasını sağlamak ilgimi çeker."
+          },
+          {
+            "id": 43,
+            "text": "Büyük veri (Big Data) setleri içindeki kayıp veya gürültülü verileri temizlemek için Python/R dillerinde algoritmalar yazmak isterim."
+          },
+          {
+            "id": 44,
+            "text": "Bilgisayarlı görü (Computer Vision) algoritmaları geliştirerek otonom araçların çevreyi algılamasını sağlamak ilgimi çeker."
+          },
+          {
+            "id": 45,
+            "text": "Derin pekiştirmeli öğrenme (Reinforcement Learning) kullanarak otonom sistemlerin kendi kendine karar vermesini sağlamak isterim."
+          },
+          {
+            "id": 46,
+            "text": "Tavsiye sistemleri (Netflix veya Spotify algoritması gibi) tasarlayarak kullanıcı davranışlarını tahmin etmek ilgimi çeker."
+          },
+          {
+            "id": 47,
+            "text": "LLM (Büyük Dil Modelleri) eğitimi için veri kalitesini artıracak denetimsiz öğrenme (unsupervised learning) yöntemleri geliştirmek isterim."
+          },
+          {
+            "id": 48,
+            "text": "Üretken yapay zeka (Generative AI) modellerinin sanat eseri veya gerçekçi görüntüler üretme algoritmaları üzerinde çalışmak isterim."
+          },
+          {
+            "id": 49,
+            "text": "Bulut tabanlı yapay zeka modellerinin çıkarım (inference) hızlarını artırmak için model sıkıştırma teknikleri üzerinde çalışmak isterim."
+          },
+          {
+            "id": 50,
+            "text": "Nesne tespiti (YOLO vb.) algoritmalarının sınır bölgelerindeki güvenlik kameralarında hata payını sıfıra indirmek isterim."
+          }
+        ]
+      },
+      {
+        "pathCode": "I-MED",
+        "pathTitle": "Tıp Doktorluğu, Patoloji ve Klinik Araştırmalar",
+        "pathDescription": "Hastalık tanıları, farmakoloji, cerrahi ve immünoloji.",
+        "questions": [
+          {
+            "id": 51,
+            "text": "Bir hastanın tahlil sonuçlarını ve biyokimyasal değerlerini analiz ederek hastalığının kök nedenini teşhis etmek isterim."
+          },
+          {
+            "id": 52,
+            "text": "Kanser hücrelerinin yayılma mekanizmasını (metastaz) moleküler düzeyde incelemek ve yeni tedavi protokolleri geliştirmek isterim."
+          },
+          {
+            "id": 53,
+            "text": "Tıbbi ameliyatlar sırasında cerrahi müdahalelerin anatomik ve fizyolojik etkilerini bilimsel olarak analiz etmek isterim."
+          },
+          {
+            "id": 54,
+            "text": "Salgın hastalıkların yayılma hızını matematiksel-epidemiolojik modeller kullanarak tahmin etmek ve önlemler geliştirmek isterim."
+          },
+          {
+            "id": 55,
+            "text": "Yeni ilaçların klinik deneme süreçlerini (Faz 1-2-3) tasarlamak ve yan etki istatistiklerini bilimsel rapor haline getirmek bana göredir."
+          },
+          {
+            "id": 56,
+            "text": "Nörolojik hastalıkların (Alzheimer, Parkinson) beyin görüntüleme (fMRI) verilerindeki izlerini ve anomalilerini incelemek isterim."
+          },
+          {
+            "id": 57,
+            "text": "Gen haritalama ve CRISPR gibi gen düzenleme teknolojilerinin kalıtsal hastalıklar üzerindeki tedavi edici etkilerini araştırmak ilgimi çeker."
+          },
+          {
+            "id": 58,
+            "text": "Kardiyovasküler sistemdeki kan akış dinamiklerini hemodinamik prensipler ve biyofiziksel modellerle incelemek ilgimi çeker."
+          },
+          {
+            "id": 59,
+            "text": "Bağışıklık sisteminin otoimmün hastalıklarda kendi sağlıklı dokularına saldırma nedenlerini hücresel düzeyde araştırmak isterim."
+          },
+          {
+            "id": 60,
+            "text": "Endokrin sistem hormonlarının metabolizma hızı ve obezite üzerindeki etkilerini deneysel araştırmalarla ortaya koymak isterim."
+          }
+        ]
+      },
+      {
+        "pathCode": "I-SCI",
+        "pathTitle": "Teorik ve Temel Bilimler Araştırmacısı",
+        "pathDescription": "Laboratuvar deneyleri, kuantum fiziği ve moleküler kimya.",
+        "questions": [
+          {
+            "id": 61,
+            "text": "Kuantum dolanıklığı veya sicim teorisi gibi evrenin en temel fizik yasaları üzerine matematiksel ispatlar yapmak isterim."
+          },
+          {
+            "id": 62,
+            "text": "Kimyasal bileşiklerin moleküler yapılarını bilgisayarlı simülasyonlarla analiz edip yeni bir polimer malzeme sentezlemek ilgimi çeker."
+          },
+          {
+            "id": 63,
+            "text": "Parçacık hızlandırıcılardan (CERN gibi) elde edilen verileri analiz ederek yeni atom altı parçacıkların varlığını araştırmaktan keyif alırım."
+          },
+          {
+            "id": 64,
+            "text": "Yenilenebilir enerji teknolojilerinde kullanılmak üzere daha yüksek verimli güneş pili hücrelerinin kimyasal yapısını araştırmak isterim."
+          },
+          {
+            "id": 65,
+            "text": "Astrofizik gözlemlerinden elde edilen spektral verileri analiz ederek uzak galaksilerin kimyasal bileşimini belirlemek isterim."
+          },
+          {
+            "id": 66,
+            "text": "Nanoteknolojik malzemelerin atomik kuvvet mikroskobu (AFM) altındaki yüzey davranışlarını analiz etmek bana göredir."
+          },
+          {
+            "id": 67,
+            "text": "Süperiletken malzemelerin dirençsiz akım iletme özelliklerini çok düşük sıcaklık laboratuvarlarında test etmek isterim."
+          },
+          {
+            "id": 68,
+            "text": "Organik sentez reaksiyonlarının mekanizmalarını spektroskopik (NMR, IR) yöntemlerle adım adım aydınlatmak bana uygundur."
+          },
+          {
+            "id": 69,
+            "text": "Lazer fiziği laboratuvarlarında optik ışın demetlerinin doğrusal olmayan ortamlardaki kırılma davranışlarını ölçmek ilgimi çeker."
+          },
+          {
+            "id": 70,
+            "text": "Kozmik arka plan radyasyonunun haritalarını inceleyerek evrenin ilk oluşum anındaki yoğunluk dalgalanmalarını analiz etmek isterim."
+          }
+        ]
+      },
+      {
+        "pathCode": "I-QUANT",
+        "pathTitle": "Kantitatif Finans, Ekonometri ve Veri Analitiği",
+        "pathDescription": "Finansal modelleme, risk simülasyonları ve istatistiksel analiz.",
+        "questions": [
+          {
+            "id": 71,
+            "text": "Hisse senedi veya kripto para piyasalarındaki fiyat dalgalanmalarını öngörmek için stokastik matematiksel modeller kurmak isterim."
+          },
+          {
+            "id": 72,
+            "text": "Ülke ekonomisindeki enflasyon, faiz ve büyüme oranları arasındaki ilişkileri ekonometrik modellerle test etmek bana göredir."
+          },
+          {
+            "id": 73,
+            "text": "Portföy optimizasyonu için Monte Carlo simülasyonları gibi ileri düzey istatistiksel yöntemleri kullanmak isterim."
+          },
+          {
+            "id": 74,
+            "text": "Bankaların kredi risk puanlama (credit scoring) sistemlerini makine öğrenimi modelleriyle daha doğru hale getirmek ilgimi çeker."
+          },
+          {
+            "id": 75,
+            "text": "Opsiyon ve türev finansal ürünlerin adil değerini hesaplamak için Black-Scholes gibi matematiksel formülleri uygulamak isterim."
+          },
+          {
+            "id": 76,
+            "text": "Algoritmik ticaret (algorithmic trading) robotları tasarlayarak milisaniyeler içinde piyasalarda işlem yapacak kodlar yazmak isterim."
+          },
+          {
+            "id": 77,
+            "text": "Makroekonomik krizlerin finansal piyasalar üzerindeki bulaşma etkisini (systemic risk) ağ teorisi yöntemleriyle modellemek isterim."
+          },
+          {
+            "id": 78,
+            "text": "Tüketici fiyat endeksleri (TÜFE) ve sepet ağırlıklarını optimize etmek için büyük ölçekli pazar verilerini analiz etmek isterim."
+          },
+          {
+            "id": 79,
+            "text": "Şirketlerin geleceğe yönelik nakit akış tahminlerini ve değerleme modellerini (DCF) finansal verilerle inşa etmek bana uygundur."
+          },
+          {
+            "id": 80,
+            "text": "Uluslararası döviz kurlarının parite hareketlerini etkileyen makro değişkenleri VAR (Vector Autoregression) analizi ile test etmek isterim."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dimension": "artistic",
+    "paths": [
+      {
+        "pathCode": "A-UIX",
+        "pathTitle": "Kullanıcı Deneyimi / UI-UX ve Dijital Sanat",
+        "pathDescription": "Arayüz tasarımı, kullanıcı akışları, dijital çizim ve animasyon.",
+        "questions": [
+          {
+            "id": 81,
+            "text": "Mobil bir uygulamanın buton yerleşimlerini, renk paletini ve kullanıcının ekranlar arasındaki geçiş akışlarını tasarlamak isterim."
+          },
+          {
+            "id": 82,
+            "text": "Web sitelerinin ana sayfa tasarımlarında kullanıcıyı sıkmadan bilgiyi sunacak görsel hiyerarşiyi (Figma ile) oluşturmak bana uygundur."
+          },
+          {
+            "id": 83,
+            "text": "Dijital çizim tabletleri kullanarak oyun karakterleri ve fantastik evren çizimleri (Concept Art) yapmaktan keyif alırım."
+          },
+          {
+            "id": 84,
+            "text": "Mobil uygulamalardaki mikro etkileşimleri (örneğin beğeni butonuna basınca çıkan animasyonu) tasarlamak ilgimi çeker."
+          },
+          {
+            "id": 85,
+            "text": "Kullanıcıların bir e-ticaret sitesinde ödeme yaparken yaşadıkları zorlukları (pain points) kullanıcı testleriyle tespit edip çözmek isterim."
+          },
+          {
+            "id": 86,
+            "text": "2D ve 3D animasyon yazılımları kullanarak dijital karakterlere gerçekçi hareketler kazandırmak ilgimi çeker."
+          },
+          {
+            "id": 87,
+            "text": "Web sitelerinin renk teorisine ve erişilebilirlik (W3C) standartlarına uygun şekilde estetik tasarımlarını yapmaktan keyif alırım."
+          },
+          {
+            "id": 88,
+            "text": "Mobil oyunların kullanıcıyı oyunun içinde tutan arayüzlerini ve HUD (Heads-Up Display) panellerini tasarlamak isterim."
+          },
+          {
+            "id": 89,
+            "text": "Markaların dijital dünyadaki görsel dillerini (styleguide) belirlemek ve tasarım şablonları oluşturmak bana göredir."
+          },
+          {
+            "id": 90,
+            "text": "Kullanıcı araştırma anketleri ve ısı haritaları (hotjar) analizleri yaparak web arayüz tasarımlarını sürekli optimize etmek isterim."
+          }
+        ]
+      },
+      {
+        "pathCode": "A-WRITE",
+        "pathTitle": "Yaratıcı Yazarlık, Metin Yazarlığı ve Senaryo",
+        "pathDescription": "Roman, reklam senaryosu, yaratıcı içerik ve edebiyat.",
+        "questions": [
+          {
+            "id": 91,
+            "text": "Bir karakterin içsel çatışmalarını ve diyaloglarını etkileyici bir film senaryosu olarak kaleme almak ilgimi çeker."
+          },
+          {
+            "id": 92,
+            "text": "Bir markanın dijital reklam kampanyası için hedef kitleyi duygusal olarak yakalayacak yaratıcı sloganlar yazmak isterim."
+          },
+          {
+            "id": 93,
+            "text": "Okuyucuyu ilk sayfadan itibaren içine çekecek sürükleyici bir polisiye veya bilimkurgu romanı yazmak isterim."
+          },
+          {
+            "id": 94,
+            "text": "Dergi ve dijital platformlar için derinliği olan röportajlar, felsefi incelemeler veya edebi deneme yazıları üretmek isterim."
+          },
+          {
+            "id": 95,
+            "text": "Sosyal medya platformlarında viral olabilecek hikaye anlatıcılığı (storytelling) odaklı video metinleri hazırlamak ilgimi çeker."
+          },
+          {
+            "id": 96,
+            "text": "Tiyatro oyunları veya kısa filmler için akıcı, gerçekçi ve alt metni güçlü diyaloglar yazmak konusunda iddialıyım."
+          },
+          {
+            "id": 97,
+            "text": "Bir markanın kurumsal hikayesini anlatan, duygusal bağı güçlü \"manifesto\" metinleri kaleme almak bana göredir."
+          },
+          {
+            "id": 98,
+            "text": "Dijital oyunların hikaye evrenini (lore), görev tasarımlarını ve oyun içi karakter geçmişlerini (backstory) yazmak bana uygundur."
+          },
+          {
+            "id": 99,
+            "text": "Çocuk kitapları yazmak, masal kurguları oluşturmak ve çocukların hayal gücünü besleyecek hikayeler üretmek isterim."
+          },
+          {
+            "id": 100,
+            "text": "Bir teknoloji şirketi için karmaşık teknik kavramları eğlenceli ve anlaşılır blog yazılarına dönüştürmek bana göredir."
+          }
+        ]
+      },
+      {
+        "pathCode": "A-DIR",
+        "pathTitle": "Sinema Yönetmenliği, Sahne Tasarımı ve Tiyatro",
+        "pathDescription": "Kamera açıları, dramatik kurgu, sahne yönetimi ve oyunculuk yönetimi.",
+        "questions": [
+          {
+            "id": 101,
+            "text": "Bir film sahnesinde ışığın, dekorun ve oyuncuların konumunun yaratacağı dramatik etkiyi (kadrajı) belirlemek isterim."
+          },
+          {
+            "id": 102,
+            "text": "Tiyatro oyuncularının sahnedeki jest ve mimiklerini yönetmek, onlara karakterin duygusunu aktarmak ilgimi çeker."
+          },
+          {
+            "id": 103,
+            "text": "Bir belgesel projesinin kurgu (kurgu odası) aşamasında, sahnelerin ritmini ve müzik uyumunu belirlemek bana uygundur."
+          },
+          {
+            "id": 104,
+            "text": "Bir müzik klibinde şarkının ritmine ve sözlerine uygun görsel metaforlar içeren sanatsal bir konsept kurgulamak isterim."
+          },
+          {
+            "id": 105,
+            "text": "Bir reklam filminde izleyicinin 5 saniye içinde dikkatini çekecek şok edici görsel sekanslar tasarlamak bana uygundur."
+          },
+          {
+            "id": 106,
+            "text": "Sahne dekorlarının (scenography) oyunun geçtiği dönemin ruhunu birebir yansıtacak şekilde sanatsal koordinasyonunu üstlenmek isterim."
+          },
+          {
+            "id": 107,
+            "text": "Oyuncuların performansını en üst düzeye çıkarmak için sahne öncesinde onlarla karakter analizleri yapmak ilgimi çeker."
+          },
+          {
+            "id": 108,
+            "text": "Bir bağımsız filmin görüntü yönetmenliğini üstlenerek hangi lens ve kamera açısının kullanılacağına karar vermek isterim."
+          },
+          {
+            "id": 109,
+            "text": "Bir sinema filminde ses efektlerinin ve müziklerin sahneler üzerindeki psikolojik etkisini yönetmek ilgimi çeker."
+          },
+          {
+            "id": 110,
+            "text": "Kamera hareketlerini (pan, tilt, şaryo) kullanarak sahnedeki gerilim veya coşku duygusunu izleyiciye hissettirmek isterim."
+          }
+        ]
+      },
+      {
+        "pathCode": "A-ARCH",
+        "pathTitle": "Mimarlık ve Endüstriyel Ürün Tasarımı",
+        "pathDescription": "Bina estetiği, mobilya tasarımı, kentsel doku ve ergonomik ürünler.",
+        "questions": [
+          {
+            "id": 111,
+            "text": "Bir şehrin siluetini değiştirecek, çevreyle uyumlu ve estetik bir müze binası tasarlamak en büyük hayalimdir."
+          },
+          {
+            "id": 112,
+            "text": "Akıllı telefonların veya giyilebilir teknolojilerin hem ergonomik hem de şık görünmesini sağlayacak dış kasa tasarımları yapmak isterim."
+          },
+          {
+            "id": 113,
+            "text": "Bir ofis alanını, çalışanların verimliliğini ve enerjisini artıracak renk, ışık ve mobilya konseptleriyle (iç mimari) tasarlamak isterim."
+          },
+          {
+            "id": 114,
+            "text": "Geleceğin minimalist elektrikli otomobillerinin iç kabin ergonomisini ve gösterge paneli estetiğini tasarlamak bana göredir."
+          },
+          {
+            "id": 115,
+            "text": "Tarihi bir meydanın kentsel tasarım projesinde, yayaların hareket alanlarını ve sosyal alan estetiğini planlamak isterim."
+          },
+          {
+            "id": 116,
+            "text": "Yenilikçi ve çevre dostu yapı malzemeleri (biyokompozitler) kullanarak doğayla entegre villa projeleri çizmek isterim."
+          },
+          {
+            "id": 117,
+            "text": "Sandalye, masa veya aydınlatma armatürleri gibi günlük nesnelerin ikonik ve zamansız tasarımlarını çizmek isterim."
+          },
+          {
+            "id": 118,
+            "text": "Sürdürülebilir mimari kapsamında, kendi enerjisini üreten pasif ev projelerinin teknik ve estetik detaylarını çizmek ilgimi çeker."
+          },
+          {
+            "id": 119,
+            "text": "Eski bir fabrikayı sanatsal ve kültürel bir merkeze dönüştürecek yeniden işlevlendirme mimari projeleri tasarlamak isterim."
+          },
+          {
+            "id": 120,
+            "text": "Modüler mobilya tasarımları yaparak küçük evlerde (tiny house) maksimum alan verimliliği sağlayacak estetik çözümler üretmek isterim."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dimension": "social",
+    "paths": [
+      {
+        "pathCode": "S-PSY",
+        "pathTitle": "Klinik Psikoloji ve Ruh Sağlığı",
+        "pathDescription": "Bireysel terapi, psikoterapi, kaygı ve travma yönetimi.",
+        "questions": [
+          {
+            "id": 121,
+            "text": "Panik atak, kaygı bozukluğu veya depresyon yaşayan bireylerle klinik görüşmeler yaparak onlara terapi desteği sağlamak isterim."
+          },
+          {
+            "id": 122,
+            "text": "Bilişsel Davranışçı Terapi (BDT) gibi bilimsel terapi yöntemlerini uygulayarak insanların düşünce kalıplarını iyileştirmek isterim."
+          },
+          {
+            "id": 123,
+            "text": "Yas veya travma sonrası stres bozukluğu yaşayan danışanlarıma duygusal olarak güvenli bir terapi alanı sunmak bana göredir."
+          },
+          {
+            "id": 124,
+            "text": "Ergenlik dönemindeki gençlerin kimlik arayışları ve akran zorbalığı gibi sorunlarıyla baş etmelerine yardımcı olmak isterim."
+          },
+          {
+            "id": 125,
+            "text": "Aile danışmanlığı kapsamında eşler arasındaki iletişim tıkanıklıklarını çözmek ve sağlıklı sınırların çizilmesine rehberlik etmek isterim."
+          },
+          {
+            "id": 126,
+            "text": "Şiddet mağduru bireylerin sığınma evlerindeki psikolojik rehabilitasyon süreçlerini planlamak ve yönetmek ilgimi çeker."
+          },
+          {
+            "id": 127,
+            "text": "Obsesif Kompulsif Bozukluk (OKB) hastalarının kaygılarıyla baş etmelerinde kabul ve kararlılık terapisi (ACT) uygulamak ilgimi çeker."
+          },
+          {
+            "id": 128,
+            "text": "Nöropsikoloji testleri uygulayarak danışanların hafıza, dikkat ve algı gibi bilişsel işlevlerindeki hasarları teşhis etmek isterim."
+          },
+          {
+            "id": 129,
+            "text": "Kişilik bozuklukları (Sınırda/Borderline kişilik gibi) olan danışanlarla derinlemesine psikodinamik psikoterapi süreçleri yürütmek isterim."
+          },
+          {
+            "id": 130,
+            "text": "Bağımlılık (alkol, madde, kumar) tedavisi gören hastaların grup terapilerini yönetmek ve sosyal hayata uyumlarını desteklemek bana uygundur."
+          }
+        ]
+      },
+      {
+        "pathCode": "S-EDU",
+        "pathTitle": "Eğitim, Öğretmenlik ve Akademik Mentorluk",
+        "pathDescription": "Pedagoji, ders tasarımları, öğretim teknolojileri ve rehberlik.",
+        "questions": [
+          {
+            "id": 131,
+            "text": "Lise veya üniversiteye hazırlanan gençlerin öğrenme stillerini analiz ederek onlara özel çalışma programları hazırlamak ilgimi çeker."
+          },
+          {
+            "id": 132,
+            "text": "Matematik, fen veya edebiyat gibi zor dersleri, eğlenceli dijital eğitim araçlarıyla (Gamification) zenginleştirerek anlatmak isterim."
+          },
+          {
+            "id": 133,
+            "text": "Sınıf içi pedagojik yaklaşımlarla öğrencilerin özgüvenini ve empati yeteneğini geliştirecek grup aktiviteleri kurgulamak isterim."
+          },
+          {
+            "id": 134,
+            "text": "Müfredat geliştirme uzmanı olarak, geleceğin eğitim teknolojilerine uygun modern okul müfredatları tasarlamak ilgimi çeker."
+          },
+          {
+            "id": 135,
+            "text": "Özel öğrenme güçlüğü (Disleksi, DEHB) olan çocukların eğitim süreçlerini kolaylaştıracak bireyselleştirilmiş eğitim planları (BEP) hazırlamak isterim."
+          },
+          {
+            "id": 136,
+            "text": "Sınıf yönetiminde ödül-ceza sistemleri yerine pozitif disiplin yöntemlerini kullanarak öğrencilerin motivasyonunu artırmak isterim."
+          },
+          {
+            "id": 137,
+            "text": "Eğitimde fırsat eşitliği sağlamak amacıyla köy okullarındaki öğretmenlere materyal desteği götüren gönüllü ağları kurmak isterim."
+          },
+          {
+            "id": 138,
+            "text": "Eğitmenlerin pedagojik formasyon kalitesini artırmak için onlara akran değerlendirmesi ve sınıf içi iletişim eğitimleri vermek ilgimi çeker."
+          },
+          {
+            "id": 139,
+            "text": "Hibrit eğitim modellerinde (Flipped Classroom) öğrencilerin çevrimiçi ve yüz yüze eğitim dengesini optimize eden tasarımlar yapmak isterim."
+          },
+          {
+            "id": 140,
+            "text": "Eğitim kurumlarındaki rehberlik ve psikolojik danışmanlık (PDR) servislerini koordine ederek öğrencilerin kariyer kaygılarını azaltmak isterim."
+          }
+        ]
+      },
+      {
+        "pathCode": "S-NGO",
+        "pathTitle": "Sivil Toplum ve Sosyal Gelişim",
+        "pathDescription": "Sosyal sorumluluk, insan hakları savunuculuğu ve toplumsal projeler.",
+        "questions": [
+          {
+            "id": 141,
+            "text": "Dezavantajlı grupların (evsizler, mülteciler, yetimler) yaşam koşullarını iyileştirmek için sivil toplumda çalışmak isterim."
+          },
+          {
+            "id": 142,
+            "text": "Kadına yönelik şiddet veya çocuk işçiliği gibi toplumsal sorunları çözmek için farkındalık kampanyaları organize etmek ilgimi çeker."
+          },
+          {
+            "id": 143,
+            "text": "Doğal afet bölgelerindeki insanlara psikososyal destek sağlamak ve insani yardım lojistiğini organize etmek ilgimi çeker."
+          },
+          {
+            "id": 144,
+            "text": "Evsiz bireylerin topluma yeniden kazandırılması, barınma ve iş bulma süreçlerinin yasal takibini sosyal hizmet uzmanı olarak yönetmek isterim."
+          },
+          {
+            "id": 145,
+            "text": "Çevre koruma ve iklim adaleti için lobicilik faaliyetleri yürütmek, yasa yapıcı kurumlara raporlar sunmak bana göredir."
+          },
+          {
+            "id": 146,
+            "text": "Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları doğrultusunda açlıkla mücadele projelerinde küresel koordinatörlük yapmak isterim."
+          },
+          {
+            "id": 147,
+            "text": "Savaş mağduru mülteci çocukların entegrasyonu için oyun terapisi çadırları kurmak ve bu operasyonu sahada yönetmek isterim."
+          },
+          {
+            "id": 148,
+            "text": "Kırsal kesimdeki kadınların ekonomik özgürlüklerini kazanması için kooperatifleşme projeleri kurgulamak bana göredir."
+          },
+          {
+            "id": 149,
+            "text": "Temiz suya erişimi olmayan bölgelerde kuyu açılması projelerinin fon yönetimini ve bağışçı ilişkilerini yönetmek ilgimi çeker."
+          },
+          {
+            "id": 150,
+            "text": "Hayvan haklarını korumaya yönelik yasal reform çağrıları yapan ve barınak koşullarını denetleyen STK koalisyonları kurmak ilgimi çeker."
+          }
+        ]
+      },
+      {
+        "pathCode": "S-HR",
+        "pathTitle": "İK Yetenek Yönetimi ve Kurumsal Koçluk",
+        "pathDescription": "Yetenek kazanımı, liderlik koçluğu, çalışan bağlılığı ve gelişim.",
+        "questions": [
+          {
+            "id": 151,
+            "text": "Şirket çalışanlarının kariyer hedeflerini belirlemelerine yardımcı olmak ve onlara bireysel liderlik koçluğu yapmak bana uygundur."
+          },
+          {
+            "id": 152,
+            "text": "Kurum içi çatışmaları çözmek ve departmanlar arasındaki iletişimi güçlendirecek takım çalışması etkinlikleri tasarlamak isterim."
+          },
+          {
+            "id": 153,
+            "text": "Şirketlerin işe alım mülakatlarında adayların sadece teknik becerilerini değil, kurumsal kültüre uyumunu ve duygusal zekasını ölçmek isterim."
+          },
+          {
+            "id": 154,
+            "text": "Çalışanların tükenmişlik (burnout) yaşamalarını engellemek için kurumsal esenlik (wellness) ve ruh sağlığı destek programları kurgulamak bana uygundur."
+          },
+          {
+            "id": 155,
+            "text": "Şirket liderlerinin çalışanlarına daha empatik yaklaşmasını sağlamak amacıyla kurumsal empati ve geri bildirim eğitimleri düzenlemek isterim."
+          },
+          {
+            "id": 156,
+            "text": "Performans değerlendirme süreçlerini tamamen şeffaf ve adil bir yapıya kavuşturarak çalışan memnuniyetini artıracak İK politikaları yazmak bana göredir."
+          },
+          {
+            "id": 157,
+            "text": "Şirket içi eğitim akademileri kurarak çalışanların sürekli öğrenmesini ve dijital dönüşüme ayak uydurmasını sağlamak bana uygundur."
+          },
+          {
+            "id": 158,
+            "text": "Şirketlerin \"Yetenek Yönetimi\" stratejilerini oluşturarak yüksek potansiyelli çalışanları (HiPo) keşfetmek ve geleceğe hazırlamak isterim."
+          },
+          {
+            "id": 159,
+            "text": "İşten ayrılma mülakatlarını (Exit Interview) analiz ederek şirketteki toksik yönetim alanlarını belirlemek ve çözüm önerileri sunmak isterim."
+          },
+          {
+            "id": 160,
+            "text": "Kurumsal çeşitlilik, eşitlik ve kapsayıcılık (DEI) programları tasarlayarak her kökenden çalışanın şirkette adil temsilini sağlamak isterim."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dimension": "enterprising",
+    "paths": [
+      {
+        "pathCode": "E-FOUNDER",
+        "pathTitle": "Teknoloji Girişimciliği ve Startup Kuruculuğu",
+        "pathDescription": "Risk alma, ürün-pazar uyumu, yatırım süreçleri ve ölçeklenme.",
+        "questions": [
+          {
+            "id": 161,
+            "text": "Henüz keşfedilmemiş bir pazar açığı bulup, bu açığı kapatacak bir teknoloji girişimi (SaaS) kurarak risk almak isterim."
+          },
+          {
+            "id": 162,
+            "text": "Risk sermayesi (VC) yatırımcılarına sunum (pitching) yaparak şirketim için milyon dolarlık tohum yatırımlar almaktan keyif alırım."
+          },
+          {
+            "id": 163,
+            "text": "Minimum Viable Product (MVP) mantığıyla hızlıca bir ürün çıkarıp pazarın tepkisini ölçmek tam bana göredir."
+          },
+          {
+            "id": 164,
+            "text": "Girişimimin büyüme aşamasında (Series A/B) organizasyon şemasını kurmak ve hızlı büyümeyi (hypergrowth) yönetmek beni heyecanlandırır."
+          },
+          {
+            "id": 165,
+            "text": "Başarısız olmaktan korkmadan, yılda birkaç farklı iş modeli deneyerek pazarın nabzını tutmak tam bana uygundur."
+          },
+          {
+            "id": 166,
+            "text": "Girişimim için doğru kurucu ortakları (Co-founder) seçmek ve hisse paylaşım modellerini (vesting) adil şekilde kurgulamak ilgimi çeker."
+          },
+          {
+            "id": 167,
+            "text": "Bir mobil uygulama fikrinin pazar doğrulaması (validation) için iniş sayfaları (landing page) hazırlayıp ön talep toplamak ilgimi çeker."
+          },
+          {
+            "id": 168,
+            "text": "Startup'ımı küresel bir teknoloji şirketine satma (Exit) süreçlerini ve şirket değerleme pazarlıklarını bizzat yürütmek isterim."
+          },
+          {
+            "id": 169,
+            "text": "Yapay zeka destekli donanım ürünleri üreten bir startup kurup, donanım tedarik zincirini ve prototip aşamalarını yönetmek bana uygundur."
+          },
+          {
+            "id": 170,
+            "text": "Girişimimin kârlılığa geçiş (break-even) noktasını hesaplamak ve finansal yakma hızını (burn rate) kontrol altında tutmak ilgimi çeker."
+          }
+        ]
+      },
+      {
+        "pathCode": "E-CONSULT",
+        "pathTitle": "Yönetim Danışmanlığı ve Kurumsal Strateji",
+        "pathDescription": "Şirket kurtarma, büyüme analizi, birleşmeler ve satın almalar.",
+        "questions": [
+          {
+            "id": 171,
+            "text": "Finansal darboğazda olan dev bir holdingi analiz ederek, onu tekrar kârlı hale getirecek radikal küçülme ve büyüme raporları sunmak isterim."
+          },
+          {
+            "id": 172,
+            "text": "Büyük şirketlerin operasyonel süreçlerini inceleyerek verimsiz departmanları nasıl kapatacaklarını veya birleştireceklerini danışman olarak söylemek bana uygundur."
+          },
+          {
+            "id": 173,
+            "text": "Bir şirketin CEO'suna geleceğe yönelik 5 yıllık dijital dönüşüm ve pazarda konumlanma yol haritasını sunmak isterim."
+          },
+          {
+            "id": 174,
+            "text": "Şirketlerin halka arz (IPO) süreçlerinde finansal yapılarını denetleyip pazar değerlerini artıracak stratejik adımları planlamak isterim."
+          },
+          {
+            "id": 175,
+            "text": "Küresel şirketlerin tedarik zinciri krizlerini çözmek için operasyonel risk analiz raporları hazırlamak isterim."
+          },
+          {
+            "id": 176,
+            "text": "Yönetim danışmanlığında McKinsey/BCG gibi firmaların analitik \"vaka analizleri\" (case study) metodolojileri ile kurumsal sorunları çözmek isterim."
+          },
+          {
+            "id": 177,
+            "text": "Bir otomotiv devinin elektrikli araç üretimine geçiş sürecinde organizasyonel değişim yönetimini (Change Management) koordine etmek isterim."
+          },
+          {
+            "id": 178,
+            "text": "Şirketlerin \"Sıfır Karbon\" emisyonu hedeflerine ulaşmaları için yeşil kurumsal stratejiler ve ESG kriterleri raporları hazırlamak ilgimi çeker."
+          },
+          {
+            "id": 179,
+            "text": "Aile şirketlerinin kurumsallaşması ve sonraki nesillere sancısız devredilmesi için \"Aile Anayasası\" danışmanlığı yapmak ilgimi çeker."
+          },
+          {
+            "id": 180,
+            "text": "Şirketlerin iş süreçlerini yapay zeka entegrasyonuyla otomatize ederek iş gücü maliyetlerini düşürecek stratejik çözümler sunmak isterim."
+          }
+        ]
+      },
+      {
+        "pathCode": "E-MKT",
+        "pathTitle": "Growth Marketing ve Global Satış Liderliği",
+        "pathDescription": "Dijital pazarlama, küresel pazar analizi ve agresif satış kapatma.",
+        "questions": [
+          {
+            "id": 181,
+            "text": "Bir markanın dijital reklam harcamalarının geri dönüşünü (ROAS) optimize ederek web trafiğini ve satışlarını katlamak ilgimi çeker."
+          },
+          {
+            "id": 182,
+            "text": "Yabancı bir pazara girmek isteyen bir e-ticaret markasının global Google Ads ve Meta reklam stratejisini yönetmek isterim."
+          },
+          {
+            "id": 183,
+            "text": "B2B (şirketler arası) satış süreçlerinde, büyük bütçeli anlaşmaları kapatmak için satın alma direktörleriyle masaya oturup pazarlık yapmak isterim."
+          },
+          {
+            "id": 184,
+            "text": "Bir mobil oyunun indirme başına maliyetini (CPI) düşürürken, kullanıcı başına getirisini (LTV) artıracak büyüme (growth) hunileri kurmak isterim."
+          },
+          {
+            "id": 185,
+            "text": "Bir markanın rakip analizini yaparak, rakiplerin müşteri tabanını kendi markamıza çekecek gerilla pazarlama taktikleri kurgulamak isterim."
+          },
+          {
+            "id": 186,
+            "text": "Influencer iş birlikleri ve içerik ortaklıkları üzerinden markaların organik bilinirliğini ve satış hacmini yönetmek bana uygundur."
+          },
+          {
+            "id": 187,
+            "text": "Satış hunisinin (Sales Funnel) her aşamasındaki dönüşüm oranlarını (conversion rate) inceleyerek tıkanıklıkları veriyle çözmek isterim."
+          },
+          {
+            "id": 188,
+            "text": "Virall sosyal medya trendlerini yakından takip ederek bunları hızlıca markanın satış diline çevirecek kreatif satış kampanyaları tasarlamak isterim."
+          },
+          {
+            "id": 189,
+            "text": "Bir SaaS girişiminin aylık tekrarlayan gelirini (MRR) artırmak için abonelik fiyatlandırma modellerini A/B testleriyle denemek isterim."
+          },
+          {
+            "id": 190,
+            "text": "Global e-ihracat süreçlerinde, yerel gümrük vergilerini ve lojistik maliyetlerini hesaba katarak karlılık odaklı fiyatlandırma yapmak isterim."
+          }
+        ]
+      },
+      {
+        "pathCode": "E-LAW",
+        "pathTitle": "Kurumsal Hukuk ve Uluslararası Tahkim Avukatlığı",
+        "pathDescription": "Ticari sözleşmeler, şirket hakları ve hukuki savunma stratejileri.",
+        "questions": [
+          {
+            "id": 191,
+            "text": "Büyük ölçekli şirket birleşmelerinde (M&A) tarafların haklarını koruyacak karmaşık uluslararası hisse devri sözleşmelerini hazırlamak isterim."
+          },
+          {
+            "id": 192,
+            "text": "Şirketler arasındaki patent ihlali davalarında, müvekkilimin fikri mülkiyet haklarını mahkemede agresif şekilde savunmak ilgimi çeker."
+          },
+          {
+            "id": 193,
+            "text": "Uluslararası ticari uyuşmazlıklarda, Londra veya Cenevre Tahkim Mahkemelerinde şirketi savunacak hukuk stratejileri geliştirmek bana uygundur."
+          },
+          {
+            "id": 194,
+            "text": "Şirket içi yolsuzlukları veya yasal usulsüzlükleri tespit etmek amacıyla derinlemesine kurumsal hukuk denetimleri (due diligence) yapmak ilgimi çeker."
+          },
+          {
+            "id": 195,
+            "text": "Rekabet hukuku (Anti-Trust) davalarında, tekelleşme suçlamasıyla karşı karşıya kalan küresel bir teknoloji devini savunmak bana göredir."
+          },
+          {
+            "id": 196,
+            "text": "Şirketlerin veri ihlali durumlarında (KVKK/GDPR kapsamında) karşılaşabilecekleri devasa tazminat risklerini önleyecek hukuki altyapıyı kurmak isterim."
+          },
+          {
+            "id": 197,
+            "text": "Uluslararası franchise (bayilik) sözleşmelerinde marka haklarını koruyacak ve telif ödemelerini garanti altına alacak yasal çerçeveyi hazırlamak bana göredir."
+          },
+          {
+            "id": 198,
+            "text": "Şirket hisselerinin çalışanlara teşvik olarak verilmesi (Stock Options) süreçlerinin hukuki prosedürlerini ve vergi boyutunu kurgulamak isterim."
+          },
+          {
+            "id": 199,
+            "text": "Çevre kirliliğine neden olan fabrikalara karşı açılan tazminat davalarında yerel halkı ve çevre derneklerini mahkemede temsil etmek bana uygundur."
+          },
+          {
+            "id": 200,
+            "text": "İflasın ertelenmesi veya şirket tasfiyesi süreçlerinde alacaklıların haklarını savunmak ve tasfiye masasını yasal olarak yönetmek bana uygundur."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dimension": "conventional",
+    "paths": [
+      {
+        "pathCode": "C-FIN",
+        "pathTitle": "Mali Müşavirlik, Bağımsız Denetim ve Finansal Kontrolörlük",
+        "pathDescription": "Vergi yasaları, bilanço analizi, bütçe denetimi ve finansal raporlama.",
+        "questions": [
+          {
+            "id": 201,
+            "text": "Şirketlerin yıl sonu gelir tablosu, bilanço ve nakit akış tablolarını uluslararası finansal raporlama standartlarına (UFRS) göre denetlemek isterim."
+          },
+          {
+            "id": 202,
+            "text": "Şirketin vergi beyannamelerini hazırlamak ve yasal vergi avantajlarından maksimum düzeyde yararlanmasını sağlayacak mali planlamalar yapmak bana göredir."
+          },
+          {
+            "id": 203,
+            "text": "Bir yatırım projesinin bütçe gerçekleşme oranlarını (Varyans Analizi) aylık olarak takip edip sapmaları yönetime raporlamak isterim."
+          },
+          {
+            "id": 204,
+            "text": "Maliyet muhasebesi alanında çalışarak, üretilen her bir ürünün birim maliyetini kuruşu kuruşuna hesaplamak ve raporlamak isterim."
+          },
+          {
+            "id": 205,
+            "text": "Bağımsız dış denetçi olarak, şirketlerin finansal kayıtlarında hile, usulsüzlük veya kasıtlı hata olup olmadığını kanıtlarıyla ortaya çıkarmak isterim."
+          },
+          {
+            "id": 206,
+            "text": "Şirket içi transfer fiyatlandırması raporlarını hazırlayarak, ilişkili şirketler arasındaki ticaretin vergi kanunlarına uygunluğunu denetlemek isterim."
+          },
+          {
+            "id": 207,
+            "text": "Şirketin yıllık bütçe hedefleri ile gerçekleşen harcamalarını karşılaştırarak departmanların bütçe aşımlarını engellemek isterim."
+          },
+          {
+            "id": 208,
+            "text": "Şirketlerin satın alma süreçlerindeki fatura onay zincirlerini ve harcama yetki limitlerini kontrol eden kurumsal onay sistemlerini denetlemek isterim."
+          },
+          {
+            "id": 209,
+            "text": "İflas veya konkordato sürecindeki şirketlerin varlıklarını, borçlarını ve alacaklı listelerini yasal ve finansal olarak netleştirmek isterim."
+          },
+          {
+            "id": 210,
+            "text": "Şirket çalışanlarının bordro hesaplamalarını, sosyal güvenlik prim kesintilerini ve gelir vergisi stopaj işlemlerini hatasız yürütmek isterim."
+          }
+        ]
+      },
+      {
+        "pathCode": "C-DATA",
+        "pathTitle": "Veri Tabanı Mimarlığı ve Veri Güvenliği Denetçiliği",
+        "pathDescription": "SQL, veri şemaları tasarımı, bilgi güvenliği standartları ve kurumsal veri yönetimi.",
+        "questions": [
+          {
+            "id": 211,
+            "text": "Milyonlarca satırdan oluşan veritabanlarının (PostgreSQL/Oracle) sorgu performansını optimize etmek ve veri indeksleme şemaları yazmak isterim."
+          },
+          {
+            "id": 212,
+            "text": "Şirket içindeki hassas verilere kimlerin erişebileceğini belirleyen rol tabanlı erişim kontrolü (RBAC) yetkilendirme yapılarını kurmak isterim."
+          },
+          {
+            "id": 213,
+            "text": "Veritabanlarında veri kaybını önlemek amacıyla otomatik yedekleme (backup) ve felaket kurtarma (disaster recovery) senaryoları tasarlamak ilgimi çeker."
+          },
+          {
+            "id": 214,
+            "text": "SQL sorguları yazarak karmaşık veritabanlarından hızlı ve tutarlı raporlar çekmek, veri tiplerini (data types) normalize etmek bana göredir."
+          },
+          {
+            "id": 215,
+            "text": "Büyük veri tabanlarının farklı sunucular üzerinde senkronize çalışmasını sağlayan replikasyon (replication) yapılarını kurgulamak ilgimi çeker."
+          },
+          {
+            "id": 216,
+            "text": "NoSQL veritabanları (MongoDB, Redis) tasarlayarak ilişkisel olmayan dinamik verilerin tutarlı şekilde saklanmasını koordine etmek ilgimi çeker."
+          },
+          {
+            "id": 217,
+            "text": "Kişisel verilerin korunması (KVKK/GDPR) kapsamında veri tabanlarında tutulan müşteri telefon ve T.C. kimlik numaralarını maskelemek/şifrelemek isterim."
+          },
+          {
+            "id": 218,
+            "text": "Veri tabanı sunucularının CPU, bellek ve disk kullanımı performans metriklerini sürekli izlemek (monitoring) ve olası çökmeleri önlemek bana göredir."
+          },
+          {
+            "id": 219,
+            "text": "Büyük ölçekli e-ticaret sitelerinin sepet ve ödeme veritabanlarındaki işlem (transaction) tutarlılığını (ACID kurallarını) denetlemek isterim."
+          },
+          {
+            "id": 220,
+            "text": "Kurumsal ERP sistemlerindeki mali modül entegrasyonlarının veri tutarlılığını ve sorgu performansını denetlemek isterim."
+          }
+        ]
+      },
+      {
+        "pathCode": "C-ARCHIVE",
+        "pathTitle": "Dijital Arşiv ve Bilgi-Belge Yönetim Uzmanlığı",
+        "pathDescription": "Kütüphanecilik, dijital arşivleme, metadata indeksleme ve kurumsal hafıza sistemleri.",
+        "questions": [
+          {
+            "id": 221,
+            "text": "Tarihi belgeleri, el yazmalarını veya resmi devlet evraklarını dijital tarayıcılarla tarayıp metadata standartlarına göre arşivlemek ilgimi çeker."
+          },
+          {
+            "id": 222,
+            "text": "Bir üniversite kütüphanesinin tüm basılı ve dijital kaynaklarını Dewey Onlu Sınıflama Sistemi'ne göre kataloglamak ve sistem kurmak bana uygundur."
+          },
+          {
+            "id": 223,
+            "text": "Şirketlerin yönetim kurulu kararlarını, resmi yazışmalarını ve yasal dökümanlarını dijital bir döküman yönetim sisteminde (DYS) arşivlemek isterim."
+          },
+          {
+            "id": 224,
+            "text": "Büyük tıp fakültesi arşivlerindeki hasta anamnez dosyalarının dijital ortama aktarılması ve ICD-10 kodlama standartlarıyla etiketlenmesini yönetmek isterim."
+          },
+          {
+            "id": 225,
+            "text": "Bir müzenin dijital envanter sistemini tasarlayarak tarihi eserlerin konum, dönem, malzeme ve kondisyon bilgilerini dijital karta işlemek isterim."
+          },
+          {
+            "id": 226,
+            "text": "Şirketlerin kurumsal hafızasını korumak amacıyla geçmişe yönelik fiziki yazışmaları tasnif etmek ve asitsiz koruyucu kutularda arşivlemek isterim."
+          },
+          {
+            "id": 227,
+            "text": "Yayıncılık sektöründe basılan tüm kitapların yasal telif, ISBN kayıt süreçlerini ve zorunlu arşiv kopyalarının resmi kurumlara teslimini yönetmek isterim."
+          },
+          {
+            "id": 228,
+            "text": "Hukuk bürolarındaki dava dosyalarının, mahkeme tutanaklarının ve delil klasörlerinin yasal saklama sürelerine uygun olarak arşiv takibini yapmak isterim."
+          },
+          {
+            "id": 229,
+            "text": "Ulusal kütüphanelerin nadir eserler dairesinde, yıpranmış kitapların restorasyon ve dijital ortama aktarım metadata planlarını hazırlamak ilgimi çeker."
+          },
+          {
+            "id": 230,
+            "text": "Dijital belge yönetiminde arama indekslerinin güncelliğini ve erişim loglarının denetimini yürütmek isterim."
+          }
+        ]
+      },
+      {
+        "pathCode": "C-QUAL",
+        "pathTitle": "Kalite Kontrol Mühendisliği ve Regülasyon Standartları Denetçiliği",
+        "pathDescription": "ISO standartları, süreç denetimleri, kalite güvence ve mevzuat uyumluluğu (compliance).",
+        "questions": [
+          {
+            "id": 231,
+            "text": "Bir fabrikanın üretim süreçlerinin ISO 9001 Kalite Yönetim Sistemi standartlarına uygunluğunu yerinde denetlemek ve raporlamak isterim."
+          },
+          {
+            "id": 232,
+            "text": "İlaç veya gıda üretim tesislerinin hijyen ve sterilizasyon süreçlerinin Sağlık Bakanlığı regülasyonlarına uygunluğunu periyodik denetlemek isterim."
+          },
+          {
+            "id": 233,
+            "text": "Finansal kurumlarda para aklama veya dolandırıcılık şüphelerini tespit etmek için mevzuat uyumluluk (AML Compliance) denetimleri yapmak bana uygundur."
+          },
+          {
+            "id": 234,
+            "text": "Havacılık sektöründe parça üretim süreçlerinin uluslararası havacılık standartlarına (AS9100) uygunluğunu milimetrik testlerle denetlemek ilgimi çeker."
+          },
+          {
+            "id": 235,
+            "text": "Otomotiv fabrikasında montaj hattından çıkan her aracın boya kalınlığı, kapı aralığı ve sızdırmazlık testlerini kalite kontrol standartlarına göre yapmak bana uygundur."
+          },
+          {
+            "id": 236,
+            "text": "Kozmetik ürünlerin ambalaj etiketlerindeki içerik bilgilerinin Avrupa Birliği (EC) regülasyonlarına tam uygunluğunu kontrol etmek bana göredir."
+          },
+          {
+            "id": 237,
+            "text": "Çevre Yönetim Sistemi (ISO 14001) denetimleri kapsamında, fabrikaların karbon emisyonu ve kimyasal atık bertaraf kayıtlarını yasal olarak incelemek ilgimi çeker."
+          },
+          {
+            "id": 238,
+            "text": "Tekstil üretiminde kumaşların kopma, yırtılma ve renk haslığı testlerinin uluslararası laboratuvar standartlarına göre yapılmasını denetlemek isterim."
+          },
+          {
+            "id": 239,
+            "text": "İş sağlığı ve güvenliği (ISO 45001) kapsamında iş kazası risk analiz raporlarını incelemek ve fabrikadaki fiziksel önlemleri denetlemek bana uygundur."
+          },
+          {
+            "id": 240,
+            "text": "Üretim süreçlerinde kalite kontrol numunelerinin istatistiksel örnekleme standartlarına uygunluğunu denetlemek isterim."
+          }
+        ]
+      }
+    ]
+  }
+]

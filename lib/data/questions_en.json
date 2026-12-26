@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "dimension": "realistic",
+    "text": "Diagnosing and repairing a car's mechanical or engine faults."
+  },
+  {
+    "id": 2,
+    "dimension": "realistic",
+    "text": "Making furniture or functional tools using wood, metal, or plastic materials."
+  },
+  {
+    "id": 3,
+    "dimension": "realistic",
+    "text": "Repairing the internal mechanisms or circuits of faulty electrical appliances."
+  },
+  {
+    "id": 4,
+    "dimension": "realistic",
+    "text": "Working in physically demanding jobs outdoors or in the field rather than sitting in closed offices all day."
+  },
+  {
+    "id": 5,
+    "dimension": "realistic",
+    "text": "Operating industrial production machines, lathes, or large mechanical devices."
+  },
+  {
+    "id": 6,
+    "dimension": "realistic",
+    "text": "Playing an active role in construction, restoration, carpentry, or building assembly work."
+  },
+  {
+    "id": 7,
+    "dimension": "realistic",
+    "text": "Installing heating, ventilation, air conditioning, or plumbing systems."
+  },
+  {
+    "id": 8,
+    "dimension": "realistic",
+    "text": "Growing agricultural products, plants, or trees; working with soil and nature."
+  },
+  {
+    "id": 9,
+    "dimension": "realistic",
+    "text": "Operating heavy vehicles, construction machinery, trucks, or logistics vehicles."
+  },
+  {
+    "id": 10,
+    "dimension": "realistic",
+    "text": "Assembling a physical structure from parts to whole by following technical drawings and blueprints."
+  },
+  {
+    "id": 11,
+    "dimension": "realistic",
+    "text": "Operating precision measuring instruments, calibration tools, or laboratory equipment."
+  },
+  {
+    "id": 12,
+    "dimension": "realistic",
+    "text": "Engaging in activities such as camping or mountaineering, or managing open-air field operations."
+  },
+  {
+    "id": 13,
+    "dimension": "realistic",
+    "text": "Physically assembling and mounting computer hardware components (motherboard, processor, graphics card)."
+  },
+  {
+    "id": 14,
+    "dimension": "realistic",
+    "text": "Physically monitoring operational processes and assembly lines in production facilities or factories."
+  },
+  {
+    "id": 15,
+    "dimension": "realistic",
+    "text": "Collecting data in the field using cadastral mapping, land surveying, or geodetic instruments."
+  },
+  {
+    "id": 16,
+    "dimension": "realistic",
+    "text": "Working with farm animal care, veterinary field operations, or beekeeping."
+  },
+  {
+    "id": 17,
+    "dimension": "realistic",
+    "text": "Using hand tools (drill, welding machine, laser cutter) for precision shaping work."
+  },
+  {
+    "id": 18,
+    "dimension": "investigative",
+    "text": "Examining hidden patterns and correlations among complex and large datasets statistically."
+  },
+  {
+    "id": 19,
+    "dimension": "investigative",
+    "text": "Researching the causes of chronic diseases or biological anomalies at a microscopic level in laboratory settings."
+  },
+  {
+    "id": 20,
+    "dimension": "investigative",
+    "text": "Solving advanced mathematical equations, algorithms, or abstract theorems."
+  },
+  {
+    "id": 21,
+    "dimension": "investigative",
+    "text": "Reading academic papers on quantum physics, astronomy, or the structure of the universe."
+  },
+  {
+    "id": 22,
+    "dimension": "investigative",
+    "text": "Analyzing lines of code for hours to find deep logic errors (bugs) in software code."
+  },
+  {
+    "id": 23,
+    "dimension": "investigative",
+    "text": "Testing chemical components to develop new drug formulas, cosmetic products, or industrial materials."
+  },
+  {
+    "id": 24,
+    "dimension": "investigative",
+    "text": "Researching the psychological, neurological, and evolutionary origins of human behavior using experimental methods."
+  },
+  {
+    "id": 25,
+    "dimension": "investigative",
+    "text": "Building econometric models to forecast macroeconomic data and market trends."
+  },
+  {
+    "id": 26,
+    "dimension": "investigative",
+    "text": "Examining findings from archaeological excavations using carbon dating and scientific methods."
+  },
+  {
+    "id": 27,
+    "dimension": "investigative",
+    "text": "Working on the mathematical foundations of artificial intelligence, deep learning, and neural networks."
+  },
+  {
+    "id": 28,
+    "dimension": "investigative",
+    "text": "Analyzing medical imaging data (fMRI, ultrasound, X-ray) using digital signal processing methods."
+  },
+  {
+    "id": 29,
+    "dimension": "investigative",
+    "text": "Deeply discussing philosophical theories, epistemology, and rules of logical reasoning."
+  },
+  {
+    "id": 30,
+    "dimension": "investigative",
+    "text": "Modeling climate change, carbon emissions, or environmental pollution data using computer simulations."
+  },
+  {
+    "id": 31,
+    "dimension": "investigative",
+    "text": "Pondering cryptography, data security, and cyber intelligence theories."
+  },
+  {
+    "id": 32,
+    "dimension": "investigative",
+    "text": "Examining forensic evidence, DNA samples, and crime scene findings in the laboratory."
+  },
+  {
+    "id": 33,
+    "dimension": "investigative",
+    "text": "Analyzing survey data with SPSS, R, or Python to understand sociological and social change."
+  },
+  {
+    "id": 34,
+    "dimension": "investigative",
+    "text": "Simulating the theoretical operating principles of a new technological system or engine before building a prototype."
+  },
+  {
+    "id": 35,
+    "dimension": "artistic",
+    "text": "Designing a completely original visual identity and logo for a brand or concept that has never been done before."
+  },
+  {
+    "id": 36,
+    "dimension": "artistic",
+    "text": "Writing a screenplay for a film, theater play, ad campaign, or fictional story."
+  },
+  {
+    "id": 37,
+    "dimension": "artistic",
+    "text": "Producing illustrations and concept designs using digital drawing tablets or traditional paints."
+  },
+  {
+    "id": 38,
+    "dimension": "artistic",
+    "text": "Performing advanced light, color, and composition manipulation and architectural retouching on photographs."
+  },
+  {
+    "id": 39,
+    "dimension": "artistic",
+    "text": "Playing a musical instrument, composing original music, or working with audio production software."
+  },
+  {
+    "id": 40,
+    "dimension": "artistic",
+    "text": "Conceiving from scratch the interior aesthetics, color palette, and furniture concept (interior design) of a building or room."
+  },
+  {
+    "id": 41,
+    "dimension": "artistic",
+    "text": "Portraying a dramatic character on stage in theater, film, or performance arts."
+  },
+  {
+    "id": 42,
+    "dimension": "artistic",
+    "text": "Developing original creations and fabric designs for fashion, textiles, or apparel products."
+  },
+  {
+    "id": 43,
+    "dimension": "artistic",
+    "text": "Writing poetry, essays, critical writing, or novel chapters with literary value."
+  },
+  {
+    "id": 44,
+    "dimension": "artistic",
+    "text": "Producing shows that combine music and movement through modern dance, ballet, or choreography processes."
+  },
+  {
+    "id": 45,
+    "dimension": "artistic",
+    "text": "Designing the user interface (UI) aesthetics and visual flow of mobile apps or websites."
+  },
+  {
+    "id": 46,
+    "dimension": "artistic",
+    "text": "Drawing the world, environment designs, and character concepts of a video game."
+  },
+  {
+    "id": 47,
+    "dimension": "artistic",
+    "text": "Working with fully flexible hours without being bound by predetermined rigid rules and corporate procedures."
+  },
+  {
+    "id": 48,
+    "dimension": "artistic",
+    "text": "Curating by setting concepts for art exhibitions, museums, or galleries."
+  },
+  {
+    "id": 49,
+    "dimension": "artistic",
+    "text": "Creating attention-grabbing, creative, and metaphorical slogans for advertising marketing campaigns."
+  },
+  {
+    "id": 50,
+    "dimension": "artistic",
+    "text": "Crafting visual messages through typography, calligraphy, and font design."
+  },
+  {
+    "id": 51,
+    "dimension": "social",
+    "text": "Providing professional therapy and psychological counseling support to individuals experiencing emotional or psychological difficulties."
+  },
+  {
+    "id": 52,
+    "dimension": "social",
+    "text": "Teaching a complex, difficult-to-understand topic to students in a classroom by simplifying it patiently."
+  },
+  {
+    "id": 53,
+    "dimension": "social",
+    "text": "Working in civil society to improve living conditions for socially disadvantaged groups (homeless, refugees, orphans)."
+  },
+  {
+    "id": 54,
+    "dimension": "social",
+    "text": "Closely attending to patients' medical, physical, and moral processes in hospitals or care homes."
+  },
+  {
+    "id": 55,
+    "dimension": "social",
+    "text": "Providing long-term mentorship for the personal and career development of children, youth, or students."
+  },
+  {
+    "id": 56,
+    "dimension": "social",
+    "text": "Mediating in violent disputes between two parties to create common ground for agreement."
+  },
+  {
+    "id": 57,
+    "dimension": "social",
+    "text": "Guiding new employees' adaptation, orientation, and socialization processes in organizations."
+  },
+  {
+    "id": 58,
+    "dimension": "social",
+    "text": "Running social service projects to increase participation of elderly or disabled individuals in community life."
+  },
+  {
+    "id": 59,
+    "dimension": "social",
+    "text": "Taking an active role on platforms advocating for human rights, children's rights, or women's rights."
+  },
+  {
+    "id": 60,
+    "dimension": "social",
+    "text": "Organizing speeches, seminars, and events to increase the intrinsic motivation of a community or team."
+  },
+  {
+    "id": 61,
+    "dimension": "social",
+    "text": "Providing guidance to resolve family communication crises and relationship problems between couples."
+  },
+  {
+    "id": 62,
+    "dimension": "social",
+    "text": "Listening to customer dissatisfaction with deep empathy, calming them down, and offering constructive solutions."
+  },
+  {
+    "id": 63,
+    "dimension": "social",
+    "text": "Supporting people who have suffered physical injury or paralysis during rehabilitation and physical therapy processes."
+  },
+  {
+    "id": 64,
+    "dimension": "social",
+    "text": "Guiding foreign students in international exchange programs and helping them adapt."
+  },
+  {
+    "id": 65,
+    "dimension": "social",
+    "text": "Noticing when team members or colleagues feel burnout and providing emotional support."
+  },
+  {
+    "id": 66,
+    "dimension": "social",
+    "text": "Educating the public by organizing public health, anti-obesity, or anti-addiction campaigns."
+  },
+  {
+    "id": 67,
+    "dimension": "social",
+    "text": "Ensuring children's safety and coordination at youth camps, scouting clubs, or educational camps."
+  },
+  {
+    "id": 68,
+    "dimension": "enterprising",
+    "text": "Starting your own business, startup, or company and taking on all financial and operational risks."
+  },
+  {
+    "id": 69,
+    "dimension": "enterprising",
+    "text": "Using persuasion techniques to guide difficult or indecisive customers to purchase a product or service."
+  },
+  {
+    "id": 70,
+    "dimension": "enterprising",
+    "text": "Taking top management of high-budget, multi-stakeholder projects and delegating tasks to teams."
+  },
+  {
+    "id": 71,
+    "dimension": "enterprising",
+    "text": "Planning large-budget, aggressive marketing strategies to increase a brand's market share."
+  },
+  {
+    "id": 72,
+    "dimension": "enterprising",
+    "text": "Presenting (pitching) a business idea to investors and fund managers to secure capital."
+  },
+  {
+    "id": 73,
+    "dimension": "enterprising",
+    "text": "Conducting tough negotiations in commercial agreements to protect the company's financial interests or reduce costs."
+  },
+  {
+    "id": 74,
+    "dimension": "enterprising",
+    "text": "Taking responsibility as general manager (CEO) or executive of an institution, company, or large department."
+  },
+  {
+    "id": 75,
+    "dimension": "enterprising",
+    "text": "Developing strategic moves to outpace competitors in a highly competitive market."
+  },
+  {
+    "id": 76,
+    "dimension": "enterprising",
+    "text": "Planning political campaigns, managing a candidate's election strategy, or persuading masses toward an idea."
+  },
+  {
+    "id": 77,
+    "dimension": "enterprising",
+    "text": "Managing the buying, selling, and trading processes of high-value assets such as real estate, luxury vehicles, or company shares."
+  },
+  {
+    "id": 78,
+    "dimension": "enterprising",
+    "text": "Making quick and radical decisions in unexpected crisis moments (financial shocks, operational collapses) to save the ship."
+  },
+  {
+    "id": 79,
+    "dimension": "enterprising",
+    "text": "Expanding a successful business model nationally or internationally through a franchise system by opening branches."
+  },
+  {
+    "id": 80,
+    "dimension": "enterprising",
+    "text": "Building a strong network with top executives, investors, and bureaucrats in the business world."
+  },
+  {
+    "id": 81,
+    "dimension": "enterprising",
+    "text": "Defending legal cases in courtrooms and developing rhetoric strategies to persuade juries or judges."
+  },
+  {
+    "id": 82,
+    "dimension": "enterprising",
+    "text": "Managing the career and contract management of professional athletes, artists, or influencers."
+  },
+  {
+    "id": 83,
+    "dimension": "enterprising",
+    "text": "Making high-risk investments promising high returns in stock markets, cryptocurrencies, or commodity markets."
+  },
+  {
+    "id": 84,
+    "dimension": "enterprising",
+    "text": "Improving a company's operational efficiency to push quarterly profitability charts upward."
+  },
+  {
+    "id": 85,
+    "dimension": "conventional",
+    "text": "Keeping accounting ledgers by meticulously tracking all income, expenses, invoices, and tax records of a company."
+  },
+  {
+    "id": 86,
+    "dimension": "conventional",
+    "text": "Organizing official correspondence, legal documents, and corporate archives flawlessly with a specific indexing system."
+  },
+  {
+    "id": 87,
+    "dimension": "conventional",
+    "text": "Checking the accuracy of information in large databases and meticulously entering missing data into the system."
+  },
+  {
+    "id": 88,
+    "dimension": "conventional",
+    "text": "Preparing companies' tax returns and auditing that all financial processes comply with current legal regulations."
+  },
+  {
+    "id": 89,
+    "dimension": "conventional",
+    "text": "Organizing complex budget planning spreadsheets (Excel, Google Sheets) using advanced formulas."
+  },
+  {
+    "id": 90,
+    "dimension": "conventional",
+    "text": "Testing that products coming off the production line comply with defined quality standards and millimetric measurements."
+  },
+  {
+    "id": 91,
+    "dimension": "conventional",
+    "text": "Performing credit risk analysis in banking operations and executing credit approval processes per legal procedures."
+  },
+  {
+    "id": 92,
+    "dimension": "conventional",
+    "text": "Managing medical secretarial processes, patient files, and hospital billing/coding (ICD codes) systems."
+  },
+  {
+    "id": 93,
+    "dimension": "conventional",
+    "text": "Archiving digital/physical copies of contracts, confidentiality agreements, and official internal company decisions."
+  },
+  {
+    "id": 94,
+    "dimension": "conventional",
+    "text": "Setting up systematic cataloging and indexing systems for libraries, museums, or large digital data banks."
+  },
+  {
+    "id": 95,
+    "dimension": "conventional",
+    "text": "Examining insurance policy details in detail and auditing compliance of claims files with legal rules."
+  },
+  {
+    "id": 96,
+    "dimension": "conventional",
+    "text": "Checking warehouse stock tracking, inventory counts, and accuracy of logistics input-output records."
+  },
+  {
+    "id": 97,
+    "dimension": "conventional",
+    "text": "Strictly adhering to predefined corporate handbooks, workflow guides, and operational procedures."
+  },
+  {
+    "id": 98,
+    "dimension": "conventional",
+    "text": "Preparing customs documents, import-export permit forms, and international shipping documents completely."
+  },
+  {
+    "id": 99,
+    "dimension": "conventional",
+    "text": "Organizing user and technical documentation (manuals) for software, devices, or industrial systems."
+  },
+  {
+    "id": 100,
+    "dimension": "conventional",
+    "text": "Processing company employees' payroll, overtime hours, leave days, and HR personnel files into the system without errors."
+  }
+]

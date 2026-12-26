@@ -1,0 +1,1160 @@
+[
+  {
+    "dimension": "realistic",
+    "paths": [
+      {
+        "pathCode": "R-MECH",
+        "pathTitle": "Ingeniería Mecánica y Mecatrónica",
+        "pathDescription": "Diseño de maquinaria, automatización, robótica y sistemas físicos.",
+        "questions": [
+          {
+            "id": 1,
+            "text": "Me interesa diseñar los mecanismos articulados de un brazo robótico y realizar cálculos de par."
+          },
+          {
+            "id": 2,
+            "text": "Desmontar y reparar físicamente los sistemas de engranajes, unidades hidráulicas y piezas de transmisión de motores me conviene."
+          },
+          {
+            "id": 3,
+            "text": "Me gusta dibujar piezas de motor en programas de modelado sólido tridimensional asistido por ordenador (CAD)."
+          },
+          {
+            "id": 4,
+            "text": "Resolver averías de automatización en sistemas de cinta transportadora, centros de mecanizado CNC o líneas de producción me conviene."
+          },
+          {
+            "id": 5,
+            "text": "Querría trabajar en la integración mecánica de sistemas de batería y motores eléctricos de vehículos híbridos o eléctricos."
+          },
+          {
+            "id": 6,
+            "text": "Me interesa dibujar esquemas de sistemas neumáticos e hidráulicos e instalarlos."
+          },
+          {
+            "id": 7,
+            "text": "Probar los coeficientes de resistencia aerodinámica de un automóvil con simulaciones en túnel de viento me entusiasma."
+          },
+          {
+            "id": 8,
+            "text": "Querría realizar en ordenador los cálculos de tuberías y mecánica de fluidos de instalaciones de climatización (HVAC)."
+          },
+          {
+            "id": 9,
+            "text": "Realizar cálculos cinemáticos de robots industriales y optimizaciones de trayectoria de movimiento me conviene."
+          },
+          {
+            "id": 10,
+            "text": "Querría detectar de forma temprana problemas de sobrecalentamiento y desgaste en cojinetes de maquinaria con cámaras térmicas."
+          }
+        ]
+      },
+      {
+        "pathCode": "R-NET",
+        "pathTitle": "Ingeniería Cloud, Redes e Infraestructura / DevOps",
+        "pathDescription": "Arquitectura de sistemas, servidores de red e infraestructura de hardware cibernético.",
+        "questions": [
+          {
+            "id": 11,
+            "text": "Querría configurar conmutadores de red físicos (switch) y sistemas de cableado de fibra óptica en salas de servidores."
+          },
+          {
+            "id": 12,
+            "text": "Me interesa gestionar las fuentes de alimentación ininterrumpida y la infraestructura física de refrigeración de un gran centro de datos."
+          },
+          {
+            "id": 13,
+            "text": "Querría instalar dispositivos físicos de firewall para garantizar la seguridad de la red cableada e inalámbrica de una empresa."
+          },
+          {
+            "id": 14,
+            "text": "Querría coordinar la optimización física y sistémica de la infraestructura de cloud computing (como hardware AWS/Azure)."
+          },
+          {
+            "id": 15,
+            "text": "Disfruto instalando, manteniendo y configurando puertas de enlace (gateway) en servidores físicos basados en Linux."
+          },
+          {
+            "id": 16,
+            "text": "Querría utilizar equipos de prueba industriales como OTDR para detectar roturas en conexiones de fibra óptica."
+          },
+          {
+            "id": 17,
+            "text": "Querría configurar enrutadores troncales de empresas (Cisco/Juniper) y gestionar bloques de IP."
+          },
+          {
+            "id": 18,
+            "text": "Instalar y gestionar unidades de respaldo (almacenamiento SAN/NAS) y configuraciones RAID me conviene."
+          },
+          {
+            "id": 19,
+            "text": "Disfruto realizando análisis de paquetes (con Wireshark) en redes a gran escala durante ciberataques o picos de tráfico."
+          },
+          {
+            "id": 20,
+            "text": "Construir desde cero topologías de red física y virtual de servidores DNS, DHCP y de correo electrónico me conviene."
+          }
+        ]
+      },
+      {
+        "pathCode": "R-CIV",
+        "pathTitle": "Ingeniería Civil y Especialización en Estructuras Estáticas",
+        "pathDescription": "Grandes obras, diseño de estructuras de hormigón/armado y supervisión de obra.",
+        "questions": [
+          {
+            "id": 21,
+            "text": "Disfruto realizando cálculos de resistencia sísmica (estática) de un rascacielos o un puente."
+          },
+          {
+            "id": 22,
+            "text": "Querría supervisar en obra las normas de seguridad laboral y controlar in situ la calidad del hormigonado."
+          },
+          {
+            "id": 23,
+            "text": "Me interesa realizar análisis de mecánica de suelos y estudios geotécnicos para carreteras, presas o túneles."
+          },
+          {
+            "id": 24,
+            "text": "Querría llevar a cabo análisis de laboratorio de materiales de construcción como hormigón preparado y pruebas de resistencia del acero."
+          },
+          {
+            "id": 25,
+            "text": "Gestionar en obra trabajos de refuerzo de muros portantes en proyectos de restauración de edificios históricos me conviene."
+          },
+          {
+            "id": 26,
+            "text": "Revisar planos estructurales de un proyecto arquitectónico y calcular la cantidad de armadura y los costes me conviene."
+          },
+          {
+            "id": 27,
+            "text": "Planificar el montaje en obra de elementos prefabricados y coordinar operaciones de grúa me conviene."
+          },
+          {
+            "id": 28,
+            "text": "Querría realizar análisis de resistencia de uniones (soldadura, pernos) en estructuras de acero."
+          },
+          {
+            "id": 29,
+            "text": "Querría supervisar los parámetros de funcionamiento de tuneladoras (TBM) y la seguridad de operaciones de excavación subterránea."
+          },
+          {
+            "id": 30,
+            "text": "Me interesa realizar diseños hidráulicos y estructurales de obras costeras como puertos, muelles o diques."
+          }
+        ]
+      },
+      {
+        "pathCode": "R-AGRI",
+        "pathTitle": "Ingeniería Agrícola, Medio Ambiente y Agricultura Inteligente",
+        "pathDescription": "Tecnologías agrícolas, protección ecológica y gestión de biosistemas.",
+        "questions": [
+          {
+            "id": 31,
+            "text": "Querría realizar estudios experimentales sobre automatización de agricultura sin suelo y sistemas de riego inteligente."
+          },
+          {
+            "id": 32,
+            "text": "Desarrollar métodos de control biológico de plagas agrícolas y analizar la productividad de cultivos en campo me conviene."
+          },
+          {
+            "id": 33,
+            "text": "Querría trabajar activamente en campo en proyectos de rehabilitación forestal y control de erosión."
+          },
+          {
+            "id": 34,
+            "text": "Me interesa programar dispositivos de control climático en invernaderos e investigar la fisiología vegetal."
+          },
+          {
+            "id": 35,
+            "text": "Querría cartografiar con sistemas de información geográfica (SIG/GIS) tierras agrícolas y recursos hídricos."
+          },
+          {
+            "id": 36,
+            "text": "Querría realizar análisis de imágenes aéreas de cultivos con drones para predecir la cosecha."
+          },
+          {
+            "id": 37,
+            "text": "Me interesa diseñar plantas de tratamiento de aguas residuales y desarrollar soluciones de ingeniería que minimicen la contaminación ambiental."
+          },
+          {
+            "id": 38,
+            "text": "Me interesa diseñar sistemas de gestión de residuos y unidades de producción de biogás en explotaciones ganaderas sostenibles."
+          },
+          {
+            "id": 39,
+            "text": "Me interesa diseñar proyectos de drenaje para reducir la salinidad del suelo e implementarlos en campo."
+          },
+          {
+            "id": 40,
+            "text": "Querría trabajar en la mejora de semillas locales de patrimonio genético y en la producción de nuevas variedades resistentes a enfermedades."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dimension": "investigative",
+    "paths": [
+      {
+        "pathCode": "I-AI",
+        "pathTitle": "Inteligencia Artificial, Aprendizaje Automático y Ciencia de Datos",
+        "pathDescription": "Diseño de algoritmos, modelos predictivos y aprendizaje profundo.",
+        "questions": [
+          {
+            "id": 41,
+            "text": "Diseñar redes neuronales y optimizar hiperparámetros de modelos de inteligencia artificial me entusiasma."
+          },
+          {
+            "id": 42,
+            "text": "Me interesa desarrollar algoritmos de procesamiento del lenguaje natural (PLN) para que los ordenadores comprendan el lenguaje humano."
+          },
+          {
+            "id": 43,
+            "text": "Querría escribir algoritmos en Python/R para limpiar datos perdidos o ruidosos en grandes conjuntos de datos (Big Data)."
+          },
+          {
+            "id": 44,
+            "text": "Me interesa desarrollar algoritmos de visión por ordenador (Computer Vision) para que vehículos autónomos perciban el entorno."
+          },
+          {
+            "id": 45,
+            "text": "Querría utilizar aprendizaje por refuerzo profundo (Reinforcement Learning) para que sistemas autónomos tomen decisiones por sí mismos."
+          },
+          {
+            "id": 46,
+            "text": "Me interesa diseñar sistemas de recomendación (como los algoritmos de Netflix o Spotify) para predecir el comportamiento de usuarios."
+          },
+          {
+            "id": 47,
+            "text": "Querría desarrollar métodos de aprendizaje no supervisado (unsupervised learning) para mejorar la calidad de datos en el entrenamiento de LLM (Grandes Modelos de Lenguaje)."
+          },
+          {
+            "id": 48,
+            "text": "Querría trabajar en algoritmos de inteligencia artificial generativa (Generative AI) que produzcan obras de arte o imágenes realistas."
+          },
+          {
+            "id": 49,
+            "text": "Querría trabajar en técnicas de compresión de modelos para aumentar la velocidad de inferencia de modelos de IA en la nube."
+          },
+          {
+            "id": 50,
+            "text": "Querría reducir al mínimo el margen de error de algoritmos de detección de objetos (YOLO, etc.) en cámaras de seguridad en zonas fronterizas."
+          }
+        ]
+      },
+      {
+        "pathCode": "I-MED",
+        "pathTitle": "Medicina, Patología e Investigación Clínica",
+        "pathDescription": "Diagnóstico de enfermedades, farmacología, cirugía e inmunología.",
+        "questions": [
+          {
+            "id": 51,
+            "text": "Querría analizar los resultados analíticos y valores bioquímicos de un paciente para diagnosticar la causa raíz de su enfermedad."
+          },
+          {
+            "id": 52,
+            "text": "Querría estudiar a nivel molecular los mecanismos de diseminación de células cancerosas (metástasis) y desarrollar nuevos protocolos de tratamiento."
+          },
+          {
+            "id": 53,
+            "text": "Querría analizar científicamente los efectos anatómicos y fisiológicos de las intervenciones quirúrgicas durante operaciones médicas."
+          },
+          {
+            "id": 54,
+            "text": "Querría predecir la velocidad de propagación de epidemias con modelos matemático-epidemiológicos y desarrollar medidas preventivas."
+          },
+          {
+            "id": 55,
+            "text": "Diseñar ensayos clínicos de nuevos medicamentos (Fase 1-2-3) y elaborar informes científicos de estadísticas de efectos secundarios me conviene."
+          },
+          {
+            "id": 56,
+            "text": "Querría examinar las huellas y anomalías en datos de neuroimagen (fMRI) de enfermedades neurológicas como Alzheimer o Parkinson."
+          },
+          {
+            "id": 57,
+            "text": "Me interesa investigar los efectos terapéuticos de tecnologías de edición genética como el mapeo genético y CRISPR en enfermedades hereditarias."
+          },
+          {
+            "id": 58,
+            "text": "Me interesa estudiar la dinámica del flujo sanguíneo en el sistema cardiovascular con principios hemodinámicos y modelos biofísicos."
+          },
+          {
+            "id": 59,
+            "text": "Querría investigar a nivel celular por qué el sistema inmunitario ataca tejidos sanos propios en enfermedades autoinmunes."
+          },
+          {
+            "id": 60,
+            "text": "Querría demostrar con investigaciones experimentales los efectos de las hormonas del sistema endocrino sobre el metabolismo y la obesidad."
+          }
+        ]
+      },
+      {
+        "pathCode": "I-SCI",
+        "pathTitle": "Investigador en Ciencias Teóricas y Básicas",
+        "pathDescription": "Experimentos de laboratorio, física cuántica y química molecular.",
+        "questions": [
+          {
+            "id": 61,
+            "text": "Querría realizar demostraciones matemáticas sobre las leyes físicas más fundamentales del universo, como el entrelazamiento cuántico o la teoría de cuerdas."
+          },
+          {
+            "id": 62,
+            "text": "Me interesa analizar con simulaciones informáticas las estructuras moleculares de compuestos químicos y sintetizar un nuevo material polimérico."
+          },
+          {
+            "id": 63,
+            "text": "Disfruto analizando datos de aceleradores de partículas (como el CERN) para investigar la existencia de nuevas partículas subatómicas."
+          },
+          {
+            "id": 64,
+            "text": "Querría investigar la estructura química de células solares de mayor eficiencia para tecnologías de energía renovable."
+          },
+          {
+            "id": 65,
+            "text": "Querría determinar la composición química de galaxias lejanas analizando datos espectrales de observaciones astrofísicas."
+          },
+          {
+            "id": 66,
+            "text": "Analizar el comportamiento superficial de materiales nanotecnológicos bajo microscopio de fuerza atómica (AFM) me conviene."
+          },
+          {
+            "id": 67,
+            "text": "Querría probar en laboratorios de muy baja temperatura las propiedades de conducción de corriente sin resistencia de materiales superconductores."
+          },
+          {
+            "id": 68,
+            "text": "Aclarar paso a paso los mecanismos de reacciones de síntesis orgánica con métodos espectroscópicos (RMN, IR) me conviene."
+          },
+          {
+            "id": 69,
+            "text": "Me interesa medir en laboratorios de física láser el comportamiento de refracción de haces ópticos en medios no lineales."
+          },
+          {
+            "id": 70,
+            "text": "Querría analizar las fluctuaciones de densidad del universo en el instante de su origen examinando mapas de radiación cósmica de fondo."
+          }
+        ]
+      },
+      {
+        "pathCode": "I-QUANT",
+        "pathTitle": "Finanzas Cuantitativas, Econometría y Analítica de Datos",
+        "pathDescription": "Modelización financiera, simulaciones de riesgo y análisis estadístico.",
+        "questions": [
+          {
+            "id": 71,
+            "text": "Querría construir modelos matemáticos estocásticos para predecir las fluctuaciones de precios en mercados de acciones o criptomonedas."
+          },
+          {
+            "id": 72,
+            "text": "Probar con modelos econométricos las relaciones entre inflación, tipos de interés y tasas de crecimiento en la economía de un país me conviene."
+          },
+          {
+            "id": 73,
+            "text": "Querría utilizar métodos estadísticos avanzados como simulaciones de Monte Carlo para la optimización de carteras."
+          },
+          {
+            "id": 74,
+            "text": "Me interesa mejorar los sistemas de puntuación de riesgo crediticio (credit scoring) de bancos con modelos de aprendizaje automático."
+          },
+          {
+            "id": 75,
+            "text": "Querría aplicar fórmulas matemáticas como Black-Scholes para calcular el valor justo de opciones y productos financieros derivados."
+          },
+          {
+            "id": 76,
+            "text": "Querría diseñar robots de trading algorítmico (algorithmic trading) que ejecuten operaciones en mercados en milisegundos."
+          },
+          {
+            "id": 77,
+            "text": "Querría modelar con métodos de teoría de redes el efecto de contagio (systemic risk) de crisis macroeconómicas en mercados financieros."
+          },
+          {
+            "id": 78,
+            "text": "Querría analizar datos de mercado a gran escala para optimizar índices de precios al consumidor (IPC) y ponderaciones de la cesta."
+          },
+          {
+            "id": 79,
+            "text": "Construir modelos de valoración (DCF) y previsiones de flujos de caja futuros de empresas con datos financieros me conviene."
+          },
+          {
+            "id": 80,
+            "text": "Querría probar con análisis VAR (Autorregresión Vectorial) las variables macro que influyen en los movimientos de paridad de tipos de cambio internacionales."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dimension": "artistic",
+    "paths": [
+      {
+        "pathCode": "A-UIX",
+        "pathTitle": "Experiencia de Usuario / UI-UX y Arte Digital",
+        "pathDescription": "Diseño de interfaces, flujos de usuario, dibujo digital y animación.",
+        "questions": [
+          {
+            "id": 81,
+            "text": "Querría diseñar la disposición de botones, la paleta de colores y los flujos de transición entre pantallas de una aplicación móvil."
+          },
+          {
+            "id": 82,
+            "text": "Crear con Figma la jerarquía visual que presente información sin abrumar al usuario en diseños de páginas principales de sitios web me conviene."
+          },
+          {
+            "id": 83,
+            "text": "Disfruto dibujando con tabletas digitales personajes de videojuegos y ilustraciones de universos fantásticos (Concept Art)."
+          },
+          {
+            "id": 84,
+            "text": "Me interesa diseñar microinteracciones en aplicaciones móviles (por ejemplo, la animación al pulsar el botón de me gusta)."
+          },
+          {
+            "id": 85,
+            "text": "Querría detectar y resolver con pruebas de usuario los puntos de fricción (pain points) que experimentan los usuarios al pagar en un sitio de comercio electrónico."
+          },
+          {
+            "id": 86,
+            "text": "Me interesa dotar de movimientos realistas a personajes digitales con software de animación 2D y 3D."
+          },
+          {
+            "id": 87,
+            "text": "Disfruto diseñando estéticamente sitios web conforme a la teoría del color y a los estándares de accesibilidad (W3C)."
+          },
+          {
+            "id": 88,
+            "text": "Querría diseñar las interfaces que retienen al usuario en juegos móviles y los paneles HUD (Heads-Up Display)."
+          },
+          {
+            "id": 89,
+            "text": "Definir el lenguaje visual (styleguide) de marcas en el mundo digital y crear plantillas de diseño me conviene."
+          },
+          {
+            "id": 90,
+            "text": "Querría optimizar continuamente diseños de interfaces web analizando encuestas de investigación de usuarios y mapas de calor (hotjar)."
+          }
+        ]
+      },
+      {
+        "pathCode": "A-WRITE",
+        "pathTitle": "Escritura Creativa, Redacción y Guion",
+        "pathDescription": "Novela, guion publicitario, contenido creativo y literatura.",
+        "questions": [
+          {
+            "id": 91,
+            "text": "Me interesa escribir como guion cinematográfico los conflictos internos y diálogos de un personaje de forma impactante."
+          },
+          {
+            "id": 92,
+            "text": "Querría escribir eslóganes creativos que conecten emocionalmente con el público objetivo para campañas publicitarias digitales de una marca."
+          },
+          {
+            "id": 93,
+            "text": "Querría escribir una novela policíaca o de ciencia ficción absorbente que enganche al lector desde la primera página."
+          },
+          {
+            "id": 94,
+            "text": "Querría producir entrevistas en profundidad, ensayos filosóficos o textos literarios para revistas y plataformas digitales."
+          },
+          {
+            "id": 95,
+            "text": "Me interesa preparar textos para vídeos centrados en narración (storytelling) con potencial viral en redes sociales."
+          },
+          {
+            "id": 96,
+            "text": "Me considero capaz de escribir diálogos fluidos, realistas y con subtexto potente para obras de teatro o cortometrajes."
+          },
+          {
+            "id": 97,
+            "text": "Redactar textos manifiesto que cuenten la historia corporativa de una marca y refuercen el vínculo emocional me conviene."
+          },
+          {
+            "id": 98,
+            "text": "Escribir el universo narrativo (lore), el diseño de misiones y las historias de fondo (backstory) de personajes de videojuegos me conviene."
+          },
+          {
+            "id": 99,
+            "text": "Querría escribir libros infantiles, crear cuentos y producir historias que estimulen la imaginación de los niños."
+          },
+          {
+            "id": 100,
+            "text": "Transformar conceptos técnicos complejos en entradas de blog entretenidas y comprensibles para una empresa tecnológica me conviene."
+          }
+        ]
+      },
+      {
+        "pathCode": "A-DIR",
+        "pathTitle": "Dirección Cinematográfica, Escenografía y Teatro",
+        "pathDescription": "Ángulos de cámara, montaje dramático, dirección escénica y dirección de actores.",
+        "questions": [
+          {
+            "id": 101,
+            "text": "Querría determinar el encuadre y el efecto dramático que crearán la luz, el decorado y la posición de los actores en una escena cinematográfica."
+          },
+          {
+            "id": 102,
+            "text": "Me interesa dirigir los gestos y expresiones faciales de actores de teatro en escena y transmitirles la emoción del personaje."
+          },
+          {
+            "id": 103,
+            "text": "Determinar el ritmo de las escenas y la armonía musical en la fase de montaje (sala de edición) de un proyecto documental me conviene."
+          },
+          {
+            "id": 104,
+            "text": "Querría concebir un concepto artístico con metáforas visuales acordes al ritmo y la letra de una canción en un videoclip musical."
+          },
+          {
+            "id": 105,
+            "text": "Diseñar secuencias visuales impactantes que capten la atención del espectador en los primeros 5 segundos de un anuncio me conviene."
+          },
+          {
+            "id": 106,
+            "text": "Querría asumir la coordinación artística de escenografías (scenography) que reflejen fielmente el espíritu de la época de una obra."
+          },
+          {
+            "id": 107,
+            "text": "Me interesa realizar análisis de personajes con actores antes de la función para sacar al máximo su interpretación."
+          },
+          {
+            "id": 108,
+            "text": "Querría asumir la dirección de fotografía de una película independiente y decidir qué objetivo y ángulo de cámara utilizar."
+          },
+          {
+            "id": 109,
+            "text": "Me interesa gestionar el efecto psicológico de efectos de sonido y música sobre las escenas de una película."
+          },
+          {
+            "id": 110,
+            "text": "Querría transmitir al espectador sensaciones de tensión o euforia mediante movimientos de cámara (paneo, inclinación, travelling)."
+          }
+        ]
+      },
+      {
+        "pathCode": "A-ARCH",
+        "pathTitle": "Arquitectura y Diseño de Producto Industrial",
+        "pathDescription": "Estética de edificios, diseño de mobiliario, tejido urbano y productos ergonómicos.",
+        "questions": [
+          {
+            "id": 111,
+            "text": "Mi mayor sueño es diseñar un edificio museístico estético e integrado con el entorno que transforme el perfil de una ciudad."
+          },
+          {
+            "id": 112,
+            "text": "Querría diseñar carcasas exteriores de smartphones o tecnología wearable que sean ergonómicas y elegantes."
+          },
+          {
+            "id": 113,
+            "text": "Querría diseñar un espacio de oficina con conceptos de color, luz y mobiliario (diseño de interiores) que aumenten la productividad y la energía de los empleados."
+          },
+          {
+            "id": 114,
+            "text": "Diseñar la ergonomía del habitáculo interior y la estética del panel de instrumentos de futuros automóviles eléctricos minimalistas me conviene."
+          },
+          {
+            "id": 115,
+            "text": "Querría planificar en un proyecto de diseño urbano de una plaza histórica las zonas de circulación peatonal y la estética de espacios sociales."
+          },
+          {
+            "id": 116,
+            "text": "Querría diseñar proyectos de villas integradas con la naturaleza utilizando materiales de construcción innovadores y respetuosos con el medio ambiente (biocomposites)."
+          },
+          {
+            "id": 117,
+            "text": "Querría diseñar objetos cotidianos icónicos y atemporales como sillas, mesas o luminarias."
+          },
+          {
+            "id": 118,
+            "text": "Me interesa diseñar los detalles técnicos y estéticos de proyectos de casas pasivas que generen su propia energía en el marco de la arquitectura sostenible."
+          },
+          {
+            "id": 119,
+            "text": "Querría diseñar proyectos arquitectónicos de reconversión que transformen una antigua fábrica en un centro artístico y cultural."
+          },
+          {
+            "id": 120,
+            "text": "Querría crear diseños de mobiliario modular que ofrezcan soluciones estéticas de máximo aprovechamiento del espacio en viviendas pequeñas (tiny house)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dimension": "social",
+    "paths": [
+      {
+        "pathCode": "S-PSY",
+        "pathTitle": "Psicología Clínica y Salud Mental",
+        "pathDescription": "Terapia individual, psicoterapia, gestión de ansiedad y trauma.",
+        "questions": [
+          {
+            "id": 121,
+            "text": "Querría realizar entrevistas clínicas y ofrecer apoyo terapéutico a personas que sufren ataques de pánico, trastornos de ansiedad o depresión."
+          },
+          {
+            "id": 122,
+            "text": "Querría aplicar métodos terapéuticos científicos como la Terapia Cognitivo-Conductual (TCC) para mejorar los patrones de pensamiento de las personas."
+          },
+          {
+            "id": 123,
+            "text": "Ofrecer a mis consultantes un espacio terapéutico emocionalmente seguro durante procesos de duelo o trastorno de estrés postraumático me conviene."
+          },
+          {
+            "id": 124,
+            "text": "Querría ayudar a adolescentes a afrontar la búsqueda de identidad y problemas como el acoso entre iguales."
+          },
+          {
+            "id": 125,
+            "text": "Querría orientar en consejería familiar para resolver bloqueos de comunicación entre parejas y establecer límites saludables."
+          },
+          {
+            "id": 126,
+            "text": "Me interesa planificar y gestionar procesos de rehabilitación psicológica de víctimas de violencia en refugios."
+          },
+          {
+            "id": 127,
+            "text": "Me interesa aplicar terapia de aceptación y compromiso (ACT) para ayudar a pacientes con trastorno obsesivo-compulsivo (TOC) a gestionar su ansiedad."
+          },
+          {
+            "id": 128,
+            "text": "Querría aplicar pruebas neuropsicológicas para diagnosticar daños en funciones cognitivas como memoria, atención y percepción."
+          },
+          {
+            "id": 129,
+            "text": "Querría llevar a cabo procesos de psicoterapia psicodinámica en profundidad con consultantes con trastornos de personalidad (como personalidad límite)."
+          },
+          {
+            "id": 130,
+            "text": "Gestionar terapias de grupo de pacientes en tratamiento de adicciones (alcohol, sustancias, juego) y apoyar su reintegración social me conviene."
+          }
+        ]
+      },
+      {
+        "pathCode": "S-EDU",
+        "pathTitle": "Educación, Enseñanza y Mentoría Académica",
+        "pathDescription": "Pedagogía, diseño de clases, tecnologías educativas y orientación.",
+        "questions": [
+          {
+            "id": 131,
+            "text": "Me interesa analizar los estilos de aprendizaje de jóvenes que se preparan para la ESO o la universidad y elaborar programas de estudio personalizados."
+          },
+          {
+            "id": 132,
+            "text": "Querría explicar asignaturas difíciles como matemáticas, ciencias o literatura enriqueciéndolas con herramientas educativas digitales divertidas (Gamification)."
+          },
+          {
+            "id": 133,
+            "text": "Querría diseñar actividades grupales con enfoques pedagógicos en el aula que desarrollen la autoestima y la empatía de los estudiantes."
+          },
+          {
+            "id": 134,
+            "text": "Me interesa diseñar currículos escolares modernos adaptados a las tecnologías educativas del futuro como especialista en desarrollo curricular."
+          },
+          {
+            "id": 135,
+            "text": "Querría elaborar planes educativos individualizados (PEI) que faciliten el aprendizaje de niños con dificultades específicas (dislexia, TDAH)."
+          },
+          {
+            "id": 136,
+            "text": "Querría aumentar la motivación de los estudiantes utilizando métodos de disciplina positiva en lugar de sistemas de castigo y recompensa en la gestión del aula."
+          },
+          {
+            "id": 137,
+            "text": "Querría crear redes de voluntariado que lleven material didáctico a profesores de escuelas rurales para garantizar la igualdad de oportunidades educativas."
+          },
+          {
+            "id": 138,
+            "text": "Me interesa impartir formación a docentes en evaluación entre pares y comunicación en el aula para mejorar su formación pedagógica."
+          },
+          {
+            "id": 139,
+            "text": "Querría diseñar modelos que optimicen el equilibrio entre formación en línea y presencial en modelos de educación híbrida (Flipped Classroom)."
+          },
+          {
+            "id": 140,
+            "text": "Querría coordinar servicios de orientación y consejería psicológica (PDR) en centros educativos para reducir la ansiedad vocacional de los estudiantes."
+          }
+        ]
+      },
+      {
+        "pathCode": "S-NGO",
+        "pathTitle": "Sociedad Civil y Desarrollo Social",
+        "pathDescription": "Responsabilidad social, defensa de derechos humanos y proyectos comunitarios.",
+        "questions": [
+          {
+            "id": 141,
+            "text": "Querría trabajar en el tercer sector para mejorar las condiciones de vida de grupos desfavorecidos (personas sin hogar, refugiados, huérfanos)."
+          },
+          {
+            "id": 142,
+            "text": "Me interesa organizar campañas de sensibilización para resolver problemas sociales como la violencia de género o el trabajo infantil."
+          },
+          {
+            "id": 143,
+            "text": "Me interesa proporcionar apoyo psicosocial a personas en zonas de desastres naturales y organizar la logística de ayuda humanitaria."
+          },
+          {
+            "id": 144,
+            "text": "Querría gestionar como trabajador social el seguimiento legal de procesos de reintegración, vivienda y empleo de personas sin hogar."
+          },
+          {
+            "id": 145,
+            "text": "Realizar actividades de lobby por la protección del medio ambiente y la justicia climática, presentando informes a organismos legislativos me conviene."
+          },
+          {
+            "id": 146,
+            "text": "Querría coordinar a nivel global proyectos de lucha contra el hambre en el marco de los Objetivos de Desarrollo Sostenible de las Naciones Unidas."
+          },
+          {
+            "id": 147,
+            "text": "Querría montar carpas de terapia de juego para la integración de niños refugiados víctimas de guerra y gestionar la operación en campo."
+          },
+          {
+            "id": 148,
+            "text": "Diseñar proyectos de cooperativismo para que mujeres de zonas rurales alcancen independencia económica me conviene."
+          },
+          {
+            "id": 149,
+            "text": "Me interesa gestionar la financiación y las relaciones con donantes en proyectos de perforación de pozos en regiones sin acceso a agua potable."
+          },
+          {
+            "id": 150,
+            "text": "Me interesa crear coaliciones de ONG que exijan reformas legales por los derechos de los animales y supervisen las condiciones de los refugios."
+          }
+        ]
+      },
+      {
+        "pathCode": "S-HR",
+        "pathTitle": "Gestión de Talento en RR. HH. y Coaching Corporativo",
+        "pathDescription": "Adquisición de talento, coaching de liderazgo, compromiso y desarrollo de empleados.",
+        "questions": [
+          {
+            "id": 151,
+            "text": "Ayudar a empleados de empresas a definir sus objetivos profesionales y ofrecerles coaching de liderazgo individual me conviene."
+          },
+          {
+            "id": 152,
+            "text": "Querría diseñar actividades de trabajo en equipo que resuelvan conflictos internos y fortalezcan la comunicación entre departamentos."
+          },
+          {
+            "id": 153,
+            "text": "Querría evaluar en entrevistas de selección no solo las competencias técnicas de candidatos, sino también su adaptación a la cultura corporativa e inteligencia emocional."
+          },
+          {
+            "id": 154,
+            "text": "Diseñar programas corporativos de bienestar (wellness) y apoyo a la salud mental para prevenir el agotamiento (burnout) de empleados me conviene."
+          },
+          {
+            "id": 155,
+            "text": "Querría organizar formaciones en empatía corporativa y feedback para que los líderes de empresas se acerquen con más empatía a sus empleados."
+          },
+          {
+            "id": 156,
+            "text": "Redactar políticas de RR. HH. que hagan transparentes y justos los procesos de evaluación del desempeño y aumenten la satisfacción laboral me conviene."
+          },
+          {
+            "id": 157,
+            "text": "Crear academias de formación interna para que los empleados aprendan de forma continua y se adapten a la transformación digital me conviene."
+          },
+          {
+            "id": 158,
+            "text": "Querría diseñar estrategias de gestión del talento para descubrir empleados de alto potencial (HiPo) y prepararlos para el futuro."
+          },
+          {
+            "id": 159,
+            "text": "Querría analizar entrevistas de salida (Exit Interview) para identificar áreas de gestión tóxica en empresas y proponer soluciones."
+          },
+          {
+            "id": 160,
+            "text": "Querría diseñar programas de diversidad, equidad e inclusión (DEI) que garanticen una representación justa de empleados de todos los orígenes."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dimension": "enterprising",
+    "paths": [
+      {
+        "pathCode": "E-FOUNDER",
+        "pathTitle": "Emprendimiento Tecnológico y Fundación de Startups",
+        "pathDescription": "Asunción de riesgos, product-market fit, procesos de inversión y escalado.",
+        "questions": [
+          {
+            "id": 161,
+            "text": "Querría asumir riesgos creando una startup tecnológica (SaaS) que cubra un nicho de mercado aún no explorado."
+          },
+          {
+            "id": 162,
+            "text": "Disfruto presentando (pitching) ante inversores de capital riesgo (VC) para obtener rondas de financiación semilla de millones de dólares para mi empresa."
+          },
+          {
+            "id": 163,
+            "text": "Lanzar rápidamente un producto con la lógica de Producto Mínimo Viable (MVP) y medir la respuesta del mercado encaja totalmente conmigo."
+          },
+          {
+            "id": 164,
+            "text": "Organizar el organigrama y gestionar el crecimiento acelerado (hypergrowth) en la fase de expansión (Serie A/B) de mi startup me entusiasma."
+          },
+          {
+            "id": 165,
+            "text": "Probar varios modelos de negocio distintos al año sin miedo al fracaso para sondear el mercado encaja totalmente conmigo."
+          },
+          {
+            "id": 166,
+            "text": "Me interesa seleccionar cofundadores adecuados para mi startup y diseñar de forma justa modelos de reparto de acciones (vesting)."
+          },
+          {
+            "id": 167,
+            "text": "Me interesa preparar landing pages para validar una idea de aplicación móvil en el mercado y recopilar demanda previa."
+          },
+          {
+            "id": 168,
+            "text": "Querría gestionar personalmente procesos de venta (Exit) de mi startup a una empresa tecnológica global y negociaciones de valoración."
+          },
+          {
+            "id": 169,
+            "text": "Fundar una startup que produzca hardware con IA y gestionar la cadena de suministro y las fases de prototipo me conviene."
+          },
+          {
+            "id": 170,
+            "text": "Me interesa calcular el punto de equilibrio (break-even) de mi startup y controlar la tasa de consumo de capital (burn rate)."
+          }
+        ]
+      },
+      {
+        "pathCode": "E-CONSULT",
+        "pathTitle": "Consultoría de Gestión y Estrategia Corporativa",
+        "pathDescription": "Rescate empresarial, análisis de crecimiento, fusiones y adquisiciones.",
+        "questions": [
+          {
+            "id": 171,
+            "text": "Querría analizar un gran holding en dificultades financieras y presentar informes de reducción y crecimiento radical para devolverlo a la rentabilidad."
+          },
+          {
+            "id": 172,
+            "text": "Asesorar a grandes empresas sobre cómo cerrar o fusionar departamentos ineficientes tras examinar sus procesos operativos me conviene."
+          },
+          {
+            "id": 173,
+            "text": "Querría presentar al CEO de una empresa una hoja de ruta de transformación digital y posicionamiento de mercado a cinco años."
+          },
+          {
+            "id": 174,
+            "text": "Querría planificar pasos estratégicos que aumenten el valor de mercado auditando estructuras financieras en procesos de salida a bolsa (IPO)."
+          },
+          {
+            "id": 175,
+            "text": "Querría elaborar informes de análisis de riesgo operativo para resolver crisis en cadenas de suministro de empresas globales."
+          },
+          {
+            "id": 176,
+            "text": "Querría resolver problemas corporativos con metodologías analíticas de estudios de casos (case study) de firmas como McKinsey/BCG en consultoría de gestión."
+          },
+          {
+            "id": 177,
+            "text": "Querría coordinar la gestión del cambio organizacional (Change Management) en la transición de un gigante automotriz a la producción de vehículos eléctricos."
+          },
+          {
+            "id": 178,
+            "text": "Me interesa elaborar estrategias corporativas verdes e informes de criterios ESG para que empresas alcancen objetivos de emisiones netas cero."
+          },
+          {
+            "id": 179,
+            "text": "Me interesa asesorar en la institucionalización de empresas familiares y su transición sin conflictos a las generaciones siguientes mediante una Constitución Familiar."
+          },
+          {
+            "id": 180,
+            "text": "Querría ofrecer soluciones estratégicas que automaticen procesos empresariales con integración de IA y reduzcan costes de mano de obra."
+          }
+        ]
+      },
+      {
+        "pathCode": "E-MKT",
+        "pathTitle": "Growth Marketing y Liderazgo Comercial Global",
+        "pathDescription": "Marketing digital, análisis de mercados globales y cierre de ventas agresivo.",
+        "questions": [
+          {
+            "id": 181,
+            "text": "Me interesa optimizar el retorno de la inversión publicitaria (ROAS) para multiplicar tráfico web y ventas de una marca."
+          },
+          {
+            "id": 182,
+            "text": "Querría gestionar la estrategia global de Google Ads y Meta de una marca de comercio electrónico que quiera entrar en un mercado extranjero."
+          },
+          {
+            "id": 183,
+            "text": "Querría sentarme a negociar con directores de compras para cerrar acuerdos de gran presupuesto en procesos de venta B2B (entre empresas)."
+          },
+          {
+            "id": 184,
+            "text": "Querría construir embudos de crecimiento (growth) que reduzcan el coste por instalación (CPI) de un juego móvil e incrementen el valor de vida del usuario (LTV)."
+          },
+          {
+            "id": 185,
+            "text": "Querría diseñar tácticas de marketing de guerrilla para atraer la base de clientes de la competencia tras analizar a los rivales."
+          },
+          {
+            "id": 186,
+            "text": "Gestionar la notoriedad orgánica y el volumen de ventas de marcas mediante colaboraciones con influencers y alianzas de contenido me conviene."
+          },
+          {
+            "id": 187,
+            "text": "Querría resolver cuellos de botella con datos analizando las tasas de conversión (conversion rate) en cada etapa del embudo de ventas (Sales Funnel)."
+          },
+          {
+            "id": 188,
+            "text": "Querría diseñar campañas creativas de ventas que conviertan rápidamente tendencias virales de redes sociales en el lenguaje comercial de la marca."
+          },
+          {
+            "id": 189,
+            "text": "Querría experimentar con modelos de precios de suscripción mediante pruebas A/B para aumentar los ingresos recurrentes mensuales (MRR) de una startup SaaS."
+          },
+          {
+            "id": 190,
+            "text": "Querría realizar precios orientados a la rentabilidad en procesos de comercio electrónico global, teniendo en cuenta aranceles aduaneros locales y costes logísticos."
+          }
+        ]
+      },
+      {
+        "pathCode": "E-LAW",
+        "pathTitle": "Derecho Corporativo y Abogacía de Arbitraje Internacional",
+        "pathDescription": "Contratos comerciales, derechos societarios y estrategias de defensa legal.",
+        "questions": [
+          {
+            "id": 191,
+            "text": "Querría redactar complejos contratos internacionales de transferencia de acciones que protejan los derechos de las partes en grandes fusiones y adquisiciones (M&A)."
+          },
+          {
+            "id": 192,
+            "text": "Me interesa defender agresivamente en tribunales los derechos de propiedad intelectual de mi cliente en demandas por infracción de patentes entre empresas."
+          },
+          {
+            "id": 193,
+            "text": "Desarrollar estrategias jurídicas para defender a la empresa en Tribunales de Arbitraje de Londres o Ginebra en disputas comerciales internacionales me conviene."
+          },
+          {
+            "id": 194,
+            "text": "Me interesa realizar auditorías jurídicas en profundidad (due diligence) para detectar corrupción o irregularidades legales dentro de empresas."
+          },
+          {
+            "id": 195,
+            "text": "Defender a un gigante tecnológico global acusado de monopolio en demandas de derecho de la competencia (Anti-Trust) me conviene."
+          },
+          {
+            "id": 196,
+            "text": "Querría establecer infraestructura jurídica que prevenga riesgos de indemnizaciones masivas en casos de violación de datos (RGPD/LOPDGDD)."
+          },
+          {
+            "id": 197,
+            "text": "Elaborar el marco legal que proteja los derechos de marca y garantice pagos de regalías en contratos internacionales de franquicia me conviene."
+          },
+          {
+            "id": 198,
+            "text": "Querría diseñar los procedimientos jurídicos y el aspecto fiscal de procesos de concesión de opciones sobre acciones (Stock Options) a empleados."
+          },
+          {
+            "id": 199,
+            "text": "Representar en tribunales a la población local y asociaciones ecologistas en demandas de indemnización contra fábricas que causan contaminación ambiental me conviene."
+          },
+          {
+            "id": 200,
+            "text": "Defender los derechos de acreedores y gestionar legalmente la mesa de liquidación en procesos de suspensión de pagos o liquidación de empresas me conviene."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dimension": "conventional",
+    "paths": [
+      {
+        "pathCode": "C-FIN",
+        "pathTitle": "Asesoría Fiscal, Auditoría Independiente y Control Financiero",
+        "pathDescription": "Leyes fiscales, análisis de balance, auditoría presupuestaria e informes financieros.",
+        "questions": [
+          {
+            "id": 201,
+            "text": "Querría auditar estados de resultados, balances y estados de flujos de efectivo de empresas conforme a las Normas Internacionales de Información Financiera (NIIF)."
+          },
+          {
+            "id": 202,
+            "text": "Preparar declaraciones fiscales de empresas y realizar planificaciones financieras que maximicen el aprovechamiento de ventajas fiscales legales me conviene."
+          },
+          {
+            "id": 203,
+            "text": "Querría seguir mensualmente los ratios de cumplimiento presupuestario (Análisis de Variaciones) de un proyecto de inversión e informar a la dirección de desviaciones."
+          },
+          {
+            "id": 204,
+            "text": "Querría trabajar en contabilidad de costes calculando y reportando al céntimo el coste unitario de cada producto fabricado."
+          },
+          {
+            "id": 205,
+            "text": "Querría descubrir con pruebas, como auditor externo independiente, si existen fraude, irregularidades o errores intencionados en registros financieros de empresas."
+          },
+          {
+            "id": 206,
+            "text": "Querría auditar la conformidad con leyes fiscales del comercio entre empresas vinculadas elaborando informes de precios de transferencia."
+          },
+          {
+            "id": 207,
+            "text": "Querría impedir sobrepasos presupuestarios de departamentos comparando objetivos anuales de presupuesto con gastos reales."
+          },
+          {
+            "id": 208,
+            "text": "Querría auditar sistemas corporativos de aprobación que controlan cadenas de autorización de facturas y límites de gasto en procesos de compra."
+          },
+          {
+            "id": 209,
+            "text": "Querría clarificar legal y financieramente activos, deudas y listas de acreedores de empresas en procesos de quiebra o concurso."
+          },
+          {
+            "id": 210,
+            "text": "Querría ejecutar sin errores cálculos de nóminas, deducciones de seguridad social y retenciones de IRPF de empleados de empresas."
+          }
+        ]
+      },
+      {
+        "pathCode": "C-DATA",
+        "pathTitle": "Arquitectura de Bases de Datos y Auditoría de Seguridad de Datos",
+        "pathDescription": "SQL, diseño de esquemas de datos, estándares de seguridad de la información y gestión de datos corporativos.",
+        "questions": [
+          {
+            "id": 211,
+            "text": "Querría optimizar el rendimiento de consultas e indexar esquemas en bases de datos de millones de filas (PostgreSQL/Oracle)."
+          },
+          {
+            "id": 212,
+            "text": "Querría establecer estructuras de autorización de control de acceso basado en roles (RBAC) que determinen quién puede acceder a datos sensibles internos."
+          },
+          {
+            "id": 213,
+            "text": "Me interesa diseñar escenarios de copia de seguridad automática (backup) y recuperación ante desastres (disaster recovery) para prevenir pérdida de datos."
+          },
+          {
+            "id": 214,
+            "text": "Escribir consultas SQL para extraer informes rápidos y coherentes de bases de datos complejas y normalizar tipos de datos (data types) me conviene."
+          },
+          {
+            "id": 215,
+            "text": "Me interesa diseñar estructuras de replicación (replication) que mantengan sincronizadas grandes bases de datos en distintos servidores."
+          },
+          {
+            "id": 216,
+            "text": "Me interesa diseñar bases de datos NoSQL (MongoDB, Redis) y coordinar el almacenamiento coherente de datos dinámicos no relacionales."
+          },
+          {
+            "id": 217,
+            "text": "Querría enmascarar/cifrar teléfonos de clientes y números de identificación en bases de datos en el marco de protección de datos personales (RGPD/LOPDGDD)."
+          },
+          {
+            "id": 218,
+            "text": "Monitorizar continuamente métricas de rendimiento de CPU, memoria y disco de servidores de bases de datos y prevenir posibles caídas me conviene."
+          },
+          {
+            "id": 219,
+            "text": "Querría auditar la coherencia transaccional (reglas ACID) en bases de datos de carrito y pago de grandes sitios de comercio electrónico."
+          },
+          {
+            "id": 220,
+            "text": "Querría auditar la coherencia de datos y el rendimiento de consultas en integraciones del módulo financiero de sistemas ERP corporativos."
+          }
+        ]
+      },
+      {
+        "pathCode": "C-ARCHIVE",
+        "pathTitle": "Archivo Digital y Especialización en Gestión Documental",
+        "pathDescription": "Biblioteconomía, archivado digital, indexación de metadatos y sistemas de memoria corporativa.",
+        "questions": [
+          {
+            "id": 221,
+            "text": "Me interesa digitalizar documentos históricos, manuscritos o actas oficiales del Estado con escáneres y archivarlos según estándares de metadatos."
+          },
+          {
+            "id": 222,
+            "text": "Catalogar y establecer un sistema para todos los recursos impresos y digitales de una biblioteca universitaria según el Sistema Decimal de Dewey me conviene."
+          },
+          {
+            "id": 223,
+            "text": "Querría archivar en un sistema de gestión documental (DMS) decisiones de consejos de administración, correspondencia oficial y documentos legales de empresas."
+          },
+          {
+            "id": 224,
+            "text": "Querría gestionar la digitalización de historiales clínicos en grandes archivos de facultades de medicina y etiquetarlos según estándares de codificación CIE-10."
+          },
+          {
+            "id": 225,
+            "text": "Querría diseñar el sistema de inventario digital de un museo registrando en ficha digital la ubicación, época, material y estado de piezas históricas."
+          },
+          {
+            "id": 226,
+            "text": "Querría clasificar correspondencia física histórica y archivarla en cajas protectoras libres de ácido para preservar la memoria corporativa."
+          },
+          {
+            "id": 227,
+            "text": "Querría gestionar procesos legales de derechos de autor, registro ISBN y entrega de ejemplares de depósito legal a organismos oficiales en el sector editorial."
+          },
+          {
+            "id": 228,
+            "text": "Querría realizar seguimiento de archivo de expedientes judiciales, actas de tribunal y carpetas probatorias en despachos de abogados conforme a plazos legales de conservación."
+          },
+          {
+            "id": 229,
+            "text": "Me interesa preparar planes de metadatos para la restauración y digitalización de obras raras en salas de fondos de bibliotecas nacionales."
+          },
+          {
+            "id": 230,
+            "text": "Querría gestionar la actualización de índices de búsqueda y la auditoría de registros de acceso en gestión documental digital."
+          }
+        ]
+      },
+      {
+        "pathCode": "C-QUAL",
+        "pathTitle": "Ingeniería de Control de Calidad y Auditoría de Estándares Regulatorios",
+        "pathDescription": "Estándares ISO, auditorías de procesos, garantía de calidad y cumplimiento normativo (compliance).",
+        "questions": [
+          {
+            "id": 231,
+            "text": "Querría auditar in situ y reportar si los procesos de producción de una fábrica cumplen la norma ISO 9001 de Sistemas de Gestión de Calidad."
+          },
+          {
+            "id": 232,
+            "text": "Querría auditar periódicamente si los procesos de higiene y esterilización de plantas farmacéuticas o alimentarias cumplen la normativa del Ministerio de Sanidad."
+          },
+          {
+            "id": 233,
+            "text": "Realizar auditorías de cumplimiento normativo (AML Compliance) para detectar sospechas de blanqueo de capitales o fraude en entidades financieras me conviene."
+          },
+          {
+            "id": 234,
+            "text": "Me interesa auditar con pruebas milimétricas si los procesos de fabricación de piezas en el sector aeronáutico cumplen estándares internacionales (AS9100)."
+          },
+          {
+            "id": 235,
+            "text": "Realizar pruebas de espesor de pintura, holgura de puertas y estanqueidad en cada vehículo que sale de la línea de montaje de una fábrica automotriz según estándares de control de calidad me conviene."
+          },
+          {
+            "id": 236,
+            "text": "Comprobar la plena conformidad de la información de ingredientes en etiquetas de productos cosméticos con la normativa de la Unión Europea (CE) me conviene."
+          },
+          {
+            "id": 237,
+            "text": "Me interesa examinar legalmente registros de emisiones de carbono y tratamiento de residuos químicos en auditorías del Sistema de Gestión Ambiental ISO 14001."
+          },
+          {
+            "id": 238,
+            "text": "Querría auditar que las pruebas de rotura, desgarro y solidez del color de tejidos en producción textil se realicen según estándares internacionales de laboratorio."
+          },
+          {
+            "id": 239,
+            "text": "Revisar informes de análisis de riesgo de accidentes laborales y auditar medidas físicas de prevención en fábricas en el marco de ISO 45001 me conviene."
+          },
+          {
+            "id": 240,
+            "text": "Querría auditar que las muestras de control de calidad en procesos de producción cumplan estándares de muestreo estadístico."
+          }
+        ]
+      }
+    ]
+  }
+]
